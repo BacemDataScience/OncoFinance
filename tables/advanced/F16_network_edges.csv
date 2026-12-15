@@ -1,0 +1,14 @@
+product_id,fda_brand,spend,any_pending,target_id,target_name
+imbruvica,Imbruvica,2266252031.7,FALSE,CHEMBL5251,Tyrosine-protein kinase BTK
+pomalyst,Pomalyst,2150231814.6,TRUE,CHEMBL3833061,CRL4(CRBN) E3 ubiquitin ligase
+ibrance,Ibrance,2035022061.3,FALSE,CHEMBL2111455,CDK6/cyclin D1
+ibrance,Ibrance,2035022061.3,FALSE,CHEMBL1907601,Cyclin-dependent kinase 4/cyclin D1
+brukinsa,Brukinsa,1724363413.8,TRUE,CHEMBL5251,Tyrosine-protein kinase BTK
+calquence,Calquence,1702539051.03,TRUE,CHEMBL5251,Tyrosine-protein kinase BTK
+tagrisso,Tagrisso,1627109177.4,FALSE,CHEMBL203,Epidermal growth factor receptor
+venclexta,Venclexta,941720712.9,FALSE,CHEMBL4860,Apoptosis regulator Bcl-2
+lenvima,Lenvima,875642918.93,FALSE,Unmapped,Unmapped / no target
+lynparza,Lynparza,593929897.65,FALSE,CHEMBL3390820,"PARP 1, 2 and 3"
+sprycel,Sprycel,518330507.46,FALSE,CHEMBL2096618,Bcr/Abl fusion protein
+tasigna,Tasigna,426961765.33,FALSE,Unmapped,Unmapped / no target
+alecensa,Alecensa,246703793.89,FALSE,Unmapped,Unmapped / no target

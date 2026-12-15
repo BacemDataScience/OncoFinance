@@ -1,0 +1,10 @@
+stage,state,message
+F21 leave-one-product-out,OK,
+F22 contribution and Pareto,OK,
+F23 target status spending heatmap,OK,
+F24 regulatory timelines,OK,
+F25 robustness scenarios,OK,
+Formulation audit | Calquence and Imbruvica,OK,
+F26 historical Part D,BLOCKED,F26 needs exactly one historical DYT2021 ZIP/CSV in Historical_inputs (or set HISTORICAL_FILE). See README.
+F27 reviewed Part B comparison,BLOCKED,No reviewed Part B economic panel matching this snapshot. Review HCPCS candidates and rerun master first.
+F28 integrated publication summary,OK,

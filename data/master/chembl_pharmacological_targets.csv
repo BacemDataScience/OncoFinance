@@ -1,0 +1,174 @@
+product_id,ingredient,chembl_id,target_id,target_name,action,mechanism,mapping
+keytruda,pembrolizumab,CHEMBL3137343,CHEMBL3307223,Programmed cell death protein 1,INHIBITOR,Programmed cell death protein 1 inhibitor,exact_preferred_name
+breyanzi,lisocabtagene maraleucel,CHEMBL4297236,CHEMBL3390821,B-lymphocyte antigen CD19,BINDING AGENT,B-lymphocyte antigen CD19 binding agent,exact_preferred_name
+tecartus,brexucabtagene autoleucel,CHEMBL4594618,CHEMBL3390821,B-lymphocyte antigen CD19,BINDING AGENT,B-lymphocyte antigen CD19 binding agent,exact_preferred_name
+retevmo,selpercatinib,CHEMBL4559134,CHEMBL2041,Proto-oncogene tyrosine-protein kinase receptor Ret,INHIBITOR,Tyrosine-protein kinase receptor RET inhibitor,exact_preferred_name
+retevmo,selpercatinib,CHEMBL4559134,CHEMBL3430888,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET,INHIBITOR,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET inhibitor,exact_preferred_name
+retevmo,selpercatinib,CHEMBL4559134,CHEMBL3430904,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET,INHIBITOR,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET inhibitor,exact_preferred_name
+opdivo,nivolumab,CHEMBL2108738,CHEMBL3307223,Programmed cell death protein 1,INHIBITOR,Programmed cell death protein 1 inhibitor,exact_preferred_name
+tecvayli,teclistamab-cqyv,NA,NA,NA,NA,NA,no_exact_name
+braftovi,encorafenib,CHEMBL3301612,CHEMBL5145,Serine/threonine-protein kinase B-raf,INHIBITOR,Serine/threonine-protein kinase B-raf inhibitor,exact_preferred_name
+rubraca,rucaparib,CHEMBL1173055,CHEMBL3390820,"PARP 1, 2 and 3",INHIBITOR,"PARP 1, 2 and 3 inhibitor",exact_preferred_name
+zynyz,retifanlimab-dlwr,NA,NA,NA,NA,NA,no_exact_name
+jayprica,pirtobrutinib,CHEMBL4650485,CHEMBL5251,Tyrosine-protein kinase BTK,INHIBITOR,Tyrosine-protein kinase BTK inhibitor,exact_preferred_name
+darzalex faspro,daratumumab and hyaluronidase-fihj,NA,NA,NA,NA,NA,unresolved_or_combination
+imdelltra,tarlatamab-dlle,NA,NA,NA,NA,NA,no_exact_name
+epkinly,epcoritamab-bysp,NA,NA,NA,NA,NA,no_exact_name
+yervoy,ipilimumab,CHEMBL1789844,CHEMBL2364164,Cytotoxic T-lymphocyte protein 4,INHIBITOR,Cytotoxic T-lymphocyte protein 4 inhibitor,exact_preferred_name
+vitrakvi,larotrectinib,CHEMBL3889654,CHEMBL3559684,Neurotrophic tyrosine kinase receptor,INHIBITOR,Neurotrophic tyrosine kinase receptor inhibitor,exact_preferred_name
+calquence,acalabrutinib,CHEMBL3707348,CHEMBL5251,Tyrosine-protein kinase BTK,INHIBITOR,Tyrosine-protein kinase BTK inhibitor,exact_preferred_name
+tivdak,tisotumab vedotin-tftv,NA,NA,NA,NA,NA,no_exact_name
+elahere,mirvetuximab soravtansine-gynx,NA,NA,NA,NA,NA,no_exact_name
+rybrevant,amivantamab-vmjw,NA,NA,NA,NA,NA,no_exact_name
+tepmetko,tepotinib,CHEMBL3402762,CHEMBL3717,Hepatocyte growth factor receptor,INHIBITOR,Hepatocyte growth factor receptor inhibitor,exact_preferred_name
+balversa,erdafitinib,CHEMBL3545376,CHEMBL2095217,Fibroblast growth factor receptor,INHIBITOR,Fibroblast growth factor receptor inhibitor,exact_preferred_name
+padcev,enfortumab vedotin-efjv,NA,NA,NA,NA,NA,no_exact_name
+bavencio,avelumab,CHEMBL3833373,CHEMBL3580522,Programmed cell death 1 ligand 1,OTHER,Programmed cell death 1 ligand 1 other,exact_preferred_name
+gavreto,pralsetinib,CHEMBL4582651,CHEMBL2041,Proto-oncogene tyrosine-protein kinase receptor Ret,INHIBITOR,Tyrosine-protein kinase receptor RET inhibitor,exact_preferred_name
+gavreto,pralsetinib,CHEMBL4582651,CHEMBL3430904,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET,INHIBITOR,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET inhibitor,exact_preferred_name
+gavreto,pralsetinib,CHEMBL4582651,CHEMBL3430888,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET,INHIBITOR,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET inhibitor,exact_preferred_name
+blincyto,blinatumomab,CHEMBL1742992,CHEMBL2364168,T cell surface glycoprotein CD3,CROSS-LINKING AGENT,T cell surface glycoprotein CD3 cross-linking agent,exact_preferred_name
+blincyto,blinatumomab,CHEMBL1742992,CHEMBL3390821,B-lymphocyte antigen CD19,CROSS-LINKING AGENT,B-lymphocyte antigen CD19 cross-linking agent,exact_preferred_name
+libtayo,cemiplimab-rwlc,NA,NA,NA,NA,NA,no_exact_name
+polivy,polatuzumab vedotin- piiq,NA,NA,NA,NA,NA,no_exact_name
+jemperli,dostarlimab-gxly,NA,NA,NA,NA,NA,no_exact_name
+scemblix,asciminib,CHEMBL4208229,CHEMBL1862,Tyrosine-protein kinase ABL1,INHIBITOR,Tyrosine-protein kinase ABL inhibitor,exact_preferred_name
+tabrecta,capmatinib,CHEMBL3188267,CHEMBL3717,Hepatocyte growth factor receptor,INHIBITOR,Hepatocyte growth factor receptor inhibitor,exact_preferred_name
+clolar,clofarabine,CHEMBL1750,CHEMBL2095215,Ribonucleoside-diphosphate reductase RR1,INHIBITOR,Ribonucleoside-diphosphate reductase RR1 inhibitor,exact_preferred_name
+clolar,clofarabine,CHEMBL1750,CHEMBL2311221,DNA,INHIBITOR,DNA inhibitor,exact_preferred_name
+clolar,clofarabine,CHEMBL1750,CHEMBL2363042,DNA polymerase (alpha/delta/epsilon),INHIBITOR,DNA polymerase (alpha/delta/epsilon) inhibitor,exact_preferred_name
+enhertu,Fam-trastuzumab deruxtecan-nxki,NA,NA,NA,NA,NA,no_exact_name
+trodelvy,sacituzumab govitecan-hziy,NA,NA,NA,NA,NA,no_exact_name
+padcev,enfortumab vedotin-ejfv,NA,NA,NA,NA,NA,no_exact_name
+lenvima,lenvatinib,CHEMBL1289601,NA,NA,NA,NA,no_mechanism
+xpovio,selinexor,CHEMBL3545185,CHEMBL5661,Exportin-1,INHIBITOR,Exportin-1 inhibitor,exact_preferred_name
+venclexta,venetoclax,CHEMBL3137309,CHEMBL4860,Apoptosis regulator Bcl-2,INHIBITOR,Apoptosis regulator Bcl-2 inhibitor,exact_preferred_name
+lorbrena,lorlatinib,CHEMBL3286830,CHEMBL4247,ALK tyrosine kinase receptor,INHIBITOR,ALK tyrosine kinase receptor inhibitor,exact_preferred_name
+lorbrena,lorlatinib,CHEMBL3286830,CHEMBL3883330,EML4-ALK,INHIBITOR,EML4-ALK inhibitor,exact_preferred_name
+alimta,pemetrexed disodium,CHEMBL2360464,CHEMBL1952,Thymidylate synthase,INHIBITOR,Thymidylate synthase inhibitor,exact_preferred_name
+alimta,pemetrexed disodium,CHEMBL2360464,CHEMBL202,Dihydrofolate reductase,INHIBITOR,Dihydrofolate reductase inhibitor,exact_preferred_name
+alimta,pemetrexed disodium,CHEMBL2360464,CHEMBL3972,Trifunctional purine biosynthetic protein adenosine-3,INHIBITOR,GAR transformylase inhibitor,exact_preferred_name
+bosulif,bosutinib,CHEMBL288441,CHEMBL1862,Tyrosine-protein kinase ABL1,INHIBITOR,Tyrosine-protein kinase ABL inhibitor,exact_preferred_name
+bosulif,bosutinib,CHEMBL288441,CHEMBL267,Proto-oncogene tyrosine-protein kinase Src,INHIBITOR,Tyrosine-protein kinase SRC inhibitor,exact_preferred_name
+bosulif,bosutinib,CHEMBL288441,CHEMBL3234,Tyrosine-protein kinase HCK,INHIBITOR,Tyrosine-protein kinase HCK inhibitor,exact_preferred_name
+bosulif,bosutinib,CHEMBL288441,CHEMBL3905,Tyrosine-protein kinase Lyn,INHIBITOR,Tyrosine-protein kinase Lyn inhibitor,exact_preferred_name
+alunbrig,brigatinib,CHEMBL3545311,CHEMBL4247,ALK tyrosine kinase receptor,INHIBITOR,ALK tyrosine kinase receptor inhibitor,exact_preferred_name
+alunbrig,brigatinib,CHEMBL3545311,CHEMBL203,Epidermal growth factor receptor,INHIBITOR,Epidermal growth factor receptor erbB1 inhibitor,exact_preferred_name
+alecensa,alectinib,CHEMBL1738797,NA,NA,NA,NA,no_mechanism
+darzalex,daratumumab,CHEMBL1743007,CHEMBL4660,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1,INHIBITOR,Lymphocyte differentiation antigen CD38 inhibitor,exact_preferred_name
+tagrisso,osimertinib,CHEMBL3353410,CHEMBL203,Epidermal growth factor receptor,INHIBITOR,Epidermal growth factor receptor erbB1 inhibitor,exact_preferred_name
+ibrance,palbociclib,CHEMBL189963,CHEMBL2111455,CDK6/cyclin D1,INHIBITOR,CDK6/cyclin D1 inhibitor,exact_preferred_name
+ibrance,palbociclib,CHEMBL189963,CHEMBL1907601,Cyclin-dependent kinase 4/cyclin D1,INHIBITOR,Cyclin-dependent kinase 4/cyclin D1 inhibitor,exact_preferred_name
+lynparza,olaparib,CHEMBL521686,CHEMBL3390820,"PARP 1, 2 and 3",INHIBITOR,"PARP 1, 2 and 3 inhibitor",exact_preferred_name
+zykadia,ceritinib,CHEMBL2403108,CHEMBL4247,ALK tyrosine kinase receptor,INHIBITOR,ALK tyrosine kinase receptor inhibitor,exact_preferred_name
+zykadia,ceritinib,CHEMBL2403108,CHEMBL3883330,EML4-ALK,INHIBITOR,EML4-ALK inhibitor,exact_preferred_name
+zykadia,ceritinib,CHEMBL2403108,CHEMBL2111387,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor),INHIBITOR,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor) inhibitor,exact_preferred_name
+imbruvica,ibrutinib,CHEMBL1873475,CHEMBL5251,Tyrosine-protein kinase BTK,INHIBITOR,Tyrosine-protein kinase BTK inhibitor,exact_preferred_name
+tafinlar,dabrafenib,CHEMBL2028663,NA,NA,NA,NA,no_mechanism
+mekinist,trametinib,CHEMBL2103875,CHEMBL2111289,Dual specificity mitogen-activated protein kinase kinase; MEK1/2,INHIBITOR,Dual specificity mitogen-activated protein kinase kinase; MEK1/2 inhibitor,exact_preferred_name
+perjeta,pertuzumab,CHEMBL2007641,CHEMBL1824,Receptor tyrosine-protein kinase erbB-2,INHIBITOR,Receptor protein-tyrosine kinase erbB-2 inhibitor,exact_preferred_name
+pomalyst,pomalidomide,CHEMBL43452,CHEMBL3833061,CRL4(CRBN) E3 ubiquitin ligase,INHIBITOR,CRL4(CRBN) E3 ubiquitin ligase inhibitor,exact_preferred_name
+iclusig,ponatinib,CHEMBL1171837,NA,NA,NA,NA,no_mechanism
+synribo,omacetaxine mepesuccinate,CHEMBL46286,NA,NA,NA,Protein synthesis inhibitor,exact_preferred_name
+kyprolis,carfilzomib,CHEMBL451887,CHEMBL2364701,26S proteasome,INHIBITOR,26S proteasome inhibitor,exact_preferred_name
+afinitor,everolimus,CHEMBL1908360,CHEMBL1902,Peptidyl-prolyl cis-trans isomerase FKBP1A,INHIBITOR,FK506-binding protein 1A inhibitor,exact_preferred_name
+xalkori,crizotinib,CHEMBL601719,CHEMBL3717,Hepatocyte growth factor receptor,INHIBITOR,Hepatocyte growth factor receptor inhibitor,exact_preferred_name
+xalkori,crizotinib,CHEMBL601719,CHEMBL4247,ALK tyrosine kinase receptor,INHIBITOR,ALK tyrosine kinase receptor inhibitor,exact_preferred_name
+xalkori,crizotinib,CHEMBL601719,CHEMBL3883330,EML4-ALK,INHIBITOR,EML4-ALK inhibitor,exact_preferred_name
+xalkori,crizotinib,CHEMBL601719,CHEMBL2111387,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor),INHIBITOR,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor) inhibitor,exact_preferred_name
+xalkori,crizotinib,CHEMBL601719,CHEMBL5568,Proto-oncogene tyrosine-protein kinase ROS,INHIBITOR,Proto-oncogene tyrosine-protein kinase ROS inhibitor,exact_preferred_name
+xalkori,crizotinib,CHEMBL601719,CHEMBL2689,Macrophage-stimulating protein receptor,INHIBITOR,Macrophage-stimulating protein receptor inhibitor,exact_preferred_name
+adcetris,brentuximab vedotin,CHEMBL1742994,CHEMBL2095182,Tubulin,INHIBITOR,Tubulin inhibitor,exact_preferred_name
+adcetris,brentuximab vedotin,CHEMBL1742994,CHEMBL2364161,Tumor necrosis factor receptor superfamily member 8,BINDING AGENT,Tumor necrosis factor receptor superfamily member 8 binding agent,exact_preferred_name
+sprycel,dasatinib,CHEMBL5416410,CHEMBL2096618,Bcr/Abl fusion protein,INHIBITOR,Bcr/Abl fusion protein inhibitor,exact_preferred_name
+tasigna,nilotinib,CHEMBL255863,NA,NA,NA,NA,no_mechanism
+tykerb,lapatinib,CHEMBL554,NA,NA,NA,NA,no_mechanism
+arzerra,ofatumumab,CHEMBL1201836,CHEMBL2058,B-lymphocyte antigen CD20,BINDING AGENT,B-lymphocyte antigen CD20 binding agent,exact_preferred_name
+avastin,bevacizumab,CHEMBL1201583,CHEMBL1783,"Vascular endothelial growth factor A, long form",INHIBITOR,Vascular endothelial growth factor A inhibitor,exact_preferred_name
+gleevec,imatinib mesylate,CHEMBL1642,CHEMBL1862,Tyrosine-protein kinase ABL1,INHIBITOR,Tyrosine-protein kinase ABL inhibitor,exact_preferred_name
+gleevec,imatinib mesylate,CHEMBL1642,CHEMBL1913,Platelet-derived growth factor receptor beta,INHIBITOR,Platelet-derived growth factor receptor beta inhibitor,exact_preferred_name
+gleevec,imatinib mesylate,CHEMBL1642,CHEMBL1936,Mast/stem cell growth factor receptor Kit,INHIBITOR,Stem cell growth factor receptor inhibitor,exact_preferred_name
+gleevec,imatinib mesylate,CHEMBL1642,CHEMBL2096618,Bcr/Abl fusion protein,INHIBITOR,Bcr/Abl fusion protein inhibitor,exact_preferred_name
+vectibix,panitumumab,CHEMBL1201827,CHEMBL203,Epidermal growth factor receptor,INHIBITOR,Epidermal growth factor receptor erbB1 inhibitor,exact_preferred_name
+thalomid,thalidomide,CHEMBL468,CHEMBL3833061,CRL4(CRBN) E3 ubiquitin ligase,INHIBITOR,CRL4(CRBN) E3 ubiquitin ligase inhibitor,exact_preferred_name
+sutent,sunitinib maleate,NA,NA,NA,NA,NA,no_exact_name
+femara,letrozole,CHEMBL1444,CHEMBL1978,Aromatase,INHIBITOR,Cytochrome P450 19A1 inhibitor,exact_preferred_name
+arranon,nelarabine,CHEMBL1201112,CHEMBL2311221,DNA,INHIBITOR,DNA inhibitor,exact_preferred_name
+erbitux,cetuximab,CHEMBL1201577,CHEMBL203,Epidermal growth factor receptor,INHIBITOR,Epidermal growth factor receptor erbB1 inhibitor,exact_preferred_name
+velcade,bortezomib,CHEMBL325041,CHEMBL2364701,26S proteasome,INHIBITOR,26S proteasome inhibitor,exact_preferred_name
+arimidex,anastrozole,CHEMBL1399,CHEMBL1978,Aromatase,INHIBITOR,Cytochrome P450 19A1 inhibitor,exact_preferred_name
+eloxatin,oxaliplatin,CHEMBL414804,CHEMBL2311221,DNA,INHIBITOR,DNA inhibitor,exact_preferred_name
+zevalin,ibritumomab tiuxetan,CHEMBL1201606,NA,NA,NA,NA,no_mechanism
+campath,alemtuzumab,CHEMBL1201587,CHEMBL1912,CAMPATH-1 antigen,INHIBITOR,CAMPATH-1 antigen inhibitor,exact_preferred_name
+temodar,temozolomide,CHEMBL810,CHEMBL2311221,DNA,INHIBITOR,DNA inhibitor,exact_preferred_name
+doxil,doxorubicin hydrochloride,CHEMBL359744,CHEMBL1806,DNA topoisomerase 2-alpha,INHIBITOR,DNA topoisomerase II alpha inhibitor,exact_preferred_name
+doxil,doxorubicin hydrochloride,CHEMBL359744,CHEMBL2311221,DNA,INHIBITOR,DNA inhibitor,exact_preferred_name
+ontak,denileukin diftitox,CHEMBL1201550,CHEMBL1795108,Elongation factor 2,INHIBITOR,Elongation factor 2 inhibitor,exact_preferred_name
+ontak,denileukin diftitox,CHEMBL1201550,CHEMBL2364167,Interleukin-2 receptor,BINDING AGENT,Interleukin-2 receptor binding agent,exact_preferred_name
+depocyt,liposomal,NA,NA,NA,NA,NA,no_exact_name
+xeloda,capecitabine,CHEMBL1773,CHEMBL1952,Thymidylate synthase,INHIBITOR,Thymidylate synthase inhibitor,exact_preferred_name
+xeloda,capecitabine,CHEMBL1773,CHEMBL2311221,DNA,INHIBITOR,DNA inhibitor,exact_preferred_name
+xeloda,capecitabine,CHEMBL1773,CHEMBL2311222,RNA,INHIBITOR,RNA inhibitor,exact_preferred_name
+camptosar,irinotecan hcl trihydrote,NA,NA,NA,NA,NA,no_exact_name
+taxotere,docetaxel,CHEMBL3545252,CHEMBL2095182,Tubulin,INHIBITOR,Tubulin inhibitor,exact_preferred_name
+casodex,bicalutamide,CHEMBL409,CHEMBL1871,Androgen receptor,ANTAGONIST,Androgen Receptor antagonist,exact_preferred_name
+zepzelca,lurbinectedin,CHEMBL4297516,CHEMBL2311221,DNA,NEGATIVE MODULATOR,DNA negative modulator,exact_preferred_name
+krazati,adagrasib,CHEMBL4594350,CHEMBL2189121,GTPase KRas,INHIBITOR,GTPase KRas inhibitor,exact_preferred_name
+tazverik,tazemetostat,CHEMBL3414621,NA,NA,NA,NA,no_mechanism
+exkivity,mobocertinib,CHEMBL4650319,CHEMBL203,Epidermal growth factor receptor,INHIBITOR,Epidermal growth factor receptor erbB1 inhibitor,exact_preferred_name
+truseltiq,infigratinib,CHEMBL1852688,CHEMBL2095217,Fibroblast growth factor receptor,INHIBITOR,Fibroblast growth factor receptor inhibitor,exact_preferred_name
+aliqopa,copanlisib,CHEMBL3218576,CHEMBL4005,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",INHIBITOR,PI3-kinase p110-alpha subunit inhibitor,exact_preferred_name
+aliqopa,copanlisib,CHEMBL3218576,CHEMBL3130,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform",INHIBITOR,PI3-kinase p110-delta subunit inhibitor,exact_preferred_name
+pepaxto,melphalan flufenamide,CHEMBL4303060,NA,NA,NA,NA,no_mechanism
+blenrep,belantamab mafodotin-blmf,NA,NA,NA,NA,NA,no_exact_name
+tecentriq,atezolizumab,CHEMBL3707227,CHEMBL3580522,Programmed cell death 1 ligand 1,INHIBITOR,Programmed cell death 1 ligand 1 inhibitor,exact_preferred_name
+ukoniq,umbralisib,CHEMBL3948730,NA,NA,NA,NA,no_mechanism
+marqibo,vincristine sulfate liposomal,NA,NA,NA,NA,NA,no_exact_name
+farydak,panobinostat,CHEMBL483254,NA,NA,NA,NA,no_mechanism
+zydelig,idelalisib,CHEMBL2216870,CHEMBL3130,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform",INHIBITOR,PI3-kinase p110-delta subunit inhibitor,exact_preferred_name
+copiktra,duvelisib,CHEMBL3039502,NA,NA,NA,NA,no_mechanism
+imfinzi,durvalumab,CHEMBL3301587,CHEMBL3580522,Programmed cell death 1 ligand 1,INHIBITOR,Programmed cell death 1 ligand 1 inhibitor,exact_preferred_name
+lartruvo,olaratumab,CHEMBL1743049,CHEMBL2007,Platelet-derived growth factor receptor alpha,ANTAGONIST,Platelet-derived growth factor receptor alpha antagonist,exact_preferred_name
+istodax,romidepsin,CHEMBL343448,CHEMBL2093865,Histone deacetylase,INHIBITOR,Histone deacetylase inhibitor,exact_preferred_name
+oforta,fludarabine phosphate,CHEMBL1096882,CHEMBL2095215,Ribonucleoside-diphosphate reductase RR1,INHIBITOR,Ribonucleoside-diphosphate reductase RR1 inhibitor,exact_preferred_name
+oforta,fludarabine phosphate,CHEMBL1096882,CHEMBL2363042,DNA polymerase (alpha/delta/epsilon),INHIBITOR,DNA polymerase (alpha/delta/epsilon) inhibitor,exact_preferred_name
+bexxar,tositumomab and iodine i 131 tositumomab,NA,NA,NA,NA,NA,unresolved_or_combination
+iressa,gefitinib,CHEMBL939,CHEMBL203,Epidermal growth factor receptor,INHIBITOR,Epidermal growth factor receptor erbB1 inhibitor,exact_preferred_name
+mylotarg,gemtuzumab ozogamicin,CHEMBL1201506,CHEMBL1842,Myeloid cell surface antigen CD33,BINDING AGENT,Myeloid cell surface antigen CD33 binding agent,exact_preferred_name
+mylotarg,gemtuzumab ozogamicin,CHEMBL1201506,CHEMBL2311221,DNA,DISRUPTING AGENT,DNA disrupting agent,exact_preferred_name
+celebrex,celecoxib,CHEMBL118,CHEMBL230,Prostaglandin G/H synthase 2,INHIBITOR,Cyclooxygenase-2 inhibitor,exact_preferred_name
+bizengri,zenocutuzumab-zbco,NA,NA,NA,NA,NA,no_exact_name
+ziihera,zanidatamab-hrii,NA,NA,NA,NA,NA,no_exact_name
+tecelra,afamitresgene autoleucel,CHEMBL4802254,CHEMBL4296022,Melanoma-associated antigen 4,BINDING AGENT,Melanoma-associated antigen 4 binding agent,exact_preferred_name
+augtyro,repotrectinib,CHEMBL4298138,CHEMBL2815,High affinity nerve growth factor receptor,INHIBITOR,Nerve growth factor receptor Trk-A inhibitor,exact_preferred_name
+augtyro,repotrectinib,CHEMBL4298138,CHEMBL4898,BDNF/NT-3 growth factors receptor,INHIBITOR,Neurotrophic tyrosine kinase receptor type 2 inhibitor,exact_preferred_name
+augtyro,repotrectinib,CHEMBL4298138,CHEMBL5568,Proto-oncogene tyrosine-protein kinase ROS,INHIBITOR,Proto-oncogene tyrosine-protein kinase ROS inhibitor,exact_preferred_name
+augtyro,repotrectinib,CHEMBL4298138,CHEMBL5608,NT-3 growth factor receptor,INHIBITOR,NT-3 growth factor receptor inhibitor,exact_preferred_name
+augtyro,repotrectinib,CHEMBL4298138,CHEMBL4680046,CD74-ROS1,INHIBITOR,CD74-ROS1 inhibitor,exact_preferred_name
+augtyro,repotrectinib,CHEMBL4298138,CHEMBL5303568,ROS1-SDC4,INHIBITOR,ROS1-SDC4 inhibitor,exact_preferred_name
+ojemda,tovorafenib,CHEMBL3348923,CHEMBL3559685,RAF serine/threonine protein kinase,INHIBITOR,RAF serine/threonine protein kinase inhibitor,exact_preferred_name
+enhertu,fam-trastuzumab deruxtecan-nxki,NA,NA,NA,NA,NA,no_exact_name
+brukinsa,zanubrutinib,CHEMBL3936761,CHEMBL5251,Tyrosine-protein kinase BTK,INHIBITOR,Tyrosine-protein kinase BTK inhibitor,exact_preferred_name
+amtagvi,lifileucel,CHEMBL4298200,NA,NA,NA,Somatic cell supplemental therapy,exact_preferred_name
+elrexfio,elranatamab-bcmm,NA,NA,NA,NA,NA,no_exact_name
+talvey,talquetamab-tgvs,NA,NA,NA,NA,NA,no_exact_name
+columvi,glofitamab-gxbm,NA,NA,NA,NA,NA,no_exact_name
+jaypirca,pirtobrutinib,CHEMBL4650485,CHEMBL5251,Tyrosine-protein kinase BTK,INHIBITOR,Tyrosine-protein kinase BTK inhibitor,exact_preferred_name
+tukysa,tucatinib,CHEMBL3989868,CHEMBL1824,Receptor tyrosine-protein kinase erbB-2,INHIBITOR,Receptor protein-tyrosine kinase erbB-2 inhibitor,exact_preferred_name
+lunsumio,mosunetuzumab-axgb,NA,NA,NA,NA,NA,no_exact_name
+lytgobi,futibatinib,CHEMBL3701238,CHEMBL2095217,Fibroblast growth factor receptor,INHIBITOR,Fibroblast growth factor receptor inhibitor,exact_preferred_name
+kymriah,tisagenlecleucel,CHEMBL3301574,CHEMBL3390821,B-lymphocyte antigen CD19,BINDING AGENT,B-lymphocyte antigen CD19 binding agent,exact_preferred_name
+vijoice,alpelisib,CHEMBL2396661,CHEMBL4005,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",INHIBITOR,PI3-kinase p110-alpha subunit inhibitor,exact_preferred_name
+lumakras,sotorasib,CHEMBL4535757,CHEMBL2189121,GTPase KRas,INHIBITOR,GTPase KRas inhibitor,exact_preferred_name
+zynlonta,loncastuximab tesirine-lpyl,NA,NA,NA,NA,NA,no_exact_name
+yescarta,axicabtagene ciloleucel,CHEMBL3989989,CHEMBL3390821,B-lymphocyte antigen CD19,BINDING AGENT,B-lymphocyte antigen CD19 binding agent,exact_preferred_name
+danyelza,naxitamab-gqgk,NA,NA,NA,NA,NA,no_exact_name
+monjuvi,tafasitamab-cxix,NA,NA,NA,NA,NA,no_exact_name
+pemazyre,pemigatinib,CHEMBL4297522,CHEMBL4142,Fibroblast growth factor receptor 2,INHIBITOR,Fibroblast growth factor receptor 2 inhibitor,exact_preferred_name
+pemazyre,pemigatinib,CHEMBL4297522,CHEMBL2742,Fibroblast growth factor receptor 3,INHIBITOR,Fibroblast growth factor receptor 3 inhibitor,exact_preferred_name
+pemazyre,pemigatinib,CHEMBL4297522,CHEMBL3650,Fibroblast growth factor receptor 1,INHIBITOR,Fibroblast growth factor receptor 1 inhibitor,exact_preferred_name
+rozlytrek,entrectinib,CHEMBL1983268,CHEMBL3559684,Neurotrophic tyrosine kinase receptor,INHIBITOR,Neurotrophic tyrosine kinase receptor inhibitor,exact_preferred_name
+rozlytrek,entrectinib,CHEMBL1983268,CHEMBL5568,Proto-oncogene tyrosine-protein kinase ROS,INHIBITOR,Proto-oncogene tyrosine-protein kinase ROS inhibitor,exact_preferred_name
+rozlytrek,entrectinib,CHEMBL1983268,CHEMBL4247,ALK tyrosine kinase receptor,INHIBITOR,ALK tyrosine kinase receptor inhibitor,exact_preferred_name
+beleodaq,belinostat,CHEMBL408513,CHEMBL2093865,Histone deacetylase,INHIBITOR,Histone deacetylase inhibitor,exact_preferred_name
+folotyn,pralatrexate,CHEMBL1201746,CHEMBL202,Dihydrofolate reductase,INHIBITOR,Dihydrofolate reductase inhibitor,exact_preferred_name

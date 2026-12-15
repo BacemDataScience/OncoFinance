@@ -1,0 +1,286 @@
+cms_row,billing_code,product_id,fda_brand,cms_brand,cms_generic,rule,reviewed,accept,year,candidate_gross_spend
+63,J0202,campath,Campath,Lemtrada,Alemtuzumab,generic_only_review,FALSE,FALSE,2020,12586313.44
+63,J0202,campath,Campath,Lemtrada,Alemtuzumab,generic_only_review,FALSE,FALSE,2021,5626185.55
+63,J0202,campath,Campath,Lemtrada,Alemtuzumab,generic_only_review,FALSE,FALSE,2022,4021632.43
+63,J0202,campath,Campath,Lemtrada,Alemtuzumab,generic_only_review,FALSE,FALSE,2023,3660334.93
+63,J0202,campath,Campath,Lemtrada,Alemtuzumab,generic_only_review,FALSE,FALSE,2024,2693035.44
+204,J1323,elrexfio,Elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,FALSE,FALSE,2020,NA
+204,J1323,elrexfio,Elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,FALSE,FALSE,2021,NA
+204,J1323,elrexfio,Elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,FALSE,FALSE,2022,NA
+204,J1323,elrexfio,Elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,FALSE,FALSE,2023,NA
+204,J1323,elrexfio,Elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,FALSE,FALSE,2024,33099870.14
+383,J3055,talvey,Talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,FALSE,FALSE,2020,NA
+383,J3055,talvey,Talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,FALSE,FALSE,2021,NA
+383,J3055,talvey,Talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,FALSE,FALSE,2022,NA
+383,J3055,talvey,Talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,FALSE,FALSE,2023,NA
+383,J3055,talvey,Talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,FALSE,FALSE,2024,72228765.09
+507,J7527,afinitor,Afinitor,Everolimus*,Everolimus*,generic_only_review,FALSE,FALSE,2020,49992465.41
+507,J7527,afinitor,Afinitor,Everolimus*,Everolimus*,generic_only_review,FALSE,FALSE,2021,36869429.97
+507,J7527,afinitor,Afinitor,Everolimus*,Everolimus*,generic_only_review,FALSE,FALSE,2022,27357914.57
+507,J7527,afinitor,Afinitor,Everolimus*,Everolimus*,generic_only_review,FALSE,FALSE,2023,16611864.07
+507,J7527,afinitor,Afinitor,Everolimus*,Everolimus*,generic_only_review,FALSE,FALSE,2024,12465847.79
+525,J8522,xeloda,Xeloda,Capecitabine*,Capecitabine*,generic_only_review,FALSE,FALSE,2020,NA
+525,J8522,xeloda,Xeloda,Capecitabine*,Capecitabine*,generic_only_review,FALSE,FALSE,2021,NA
+525,J8522,xeloda,Xeloda,Capecitabine*,Capecitabine*,generic_only_review,FALSE,FALSE,2022,NA
+525,J8522,xeloda,Xeloda,Capecitabine*,Capecitabine*,generic_only_review,FALSE,FALSE,2023,NA
+525,J8522,xeloda,Xeloda,Capecitabine*,Capecitabine*,generic_only_review,FALSE,FALSE,2024,4627.39
+532,J8700,temodar,Temodar,Temodar (J8700)*,Temozolomide*,generic_only_review,FALSE,FALSE,2020,6020113.49
+532,J8700,temodar,Temodar,Temodar (J8700)*,Temozolomide*,generic_only_review,FALSE,FALSE,2021,3749179.75
+532,J8700,temodar,Temodar,Temodar (J8700)*,Temozolomide*,generic_only_review,FALSE,FALSE,2022,2396763.38
+532,J8700,temodar,Temodar,Temodar (J8700)*,Temozolomide*,generic_only_review,FALSE,FALSE,2023,1592682.13
+532,J8700,temodar,Temodar,Temodar (J8700)*,Temozolomide*,generic_only_review,FALSE,FALSE,2024,1774809.47
+537,J9022,tecentriq,Tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,FALSE,FALSE,2020,624194083.9
+537,J9022,tecentriq,Tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,FALSE,FALSE,2021,656074898.5
+537,J9022,tecentriq,Tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,FALSE,FALSE,2022,777758574.6
+537,J9022,tecentriq,Tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,FALSE,FALSE,2023,755223832.3
+537,J9022,tecentriq,Tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,FALSE,FALSE,2024,677665952
+538,J9023,bavencio,Bavencio,Bavencio,Avelumab,brand_and_generic_exact,FALSE,FALSE,2020,44264264.61
+538,J9023,bavencio,Bavencio,Bavencio,Avelumab,brand_and_generic_exact,FALSE,FALSE,2021,79095180.38
+538,J9023,bavencio,Bavencio,Bavencio,Avelumab,brand_and_generic_exact,FALSE,FALSE,2022,111862814.6
+538,J9023,bavencio,Bavencio,Bavencio,Avelumab,brand_and_generic_exact,FALSE,FALSE,2023,123396722.8
+538,J9023,bavencio,Bavencio,Bavencio,Avelumab,brand_and_generic_exact,FALSE,FALSE,2024,97907149.73
+540,J9027,clolar,Clolar,Clofarabine*,Clofarabine*,generic_only_review,FALSE,FALSE,2020,146340.5
+540,J9027,clolar,Clolar,Clofarabine*,Clofarabine*,generic_only_review,FALSE,FALSE,2021,62602.7
+540,J9027,clolar,Clolar,Clofarabine*,Clofarabine*,generic_only_review,FALSE,FALSE,2022,71036.52
+540,J9027,clolar,Clolar,Clofarabine*,Clofarabine*,generic_only_review,FALSE,FALSE,2023,119568.85
+540,J9027,clolar,Clolar,Clofarabine*,Clofarabine*,generic_only_review,FALSE,FALSE,2024,14560.62
+543,J9032,beleodaq,Beleodaq,Beleodaq,Belinostat,brand_and_generic_exact,FALSE,FALSE,2020,8653903.18
+543,J9032,beleodaq,Beleodaq,Beleodaq,Belinostat,brand_and_generic_exact,FALSE,FALSE,2021,5459426.13
+543,J9032,beleodaq,Beleodaq,Beleodaq,Belinostat,brand_and_generic_exact,FALSE,FALSE,2022,9011479.98
+543,J9032,beleodaq,Beleodaq,Beleodaq,Belinostat,brand_and_generic_exact,FALSE,FALSE,2023,10513040.23
+543,J9032,beleodaq,Beleodaq,Beleodaq,Belinostat,brand_and_generic_exact,FALSE,FALSE,2024,13460107.23
+546,J9035,avastin,Avastin,Avastin,Bevacizumab,brand_and_generic_exact,FALSE,FALSE,2020,680666967.4
+546,J9035,avastin,Avastin,Avastin,Bevacizumab,brand_and_generic_exact,FALSE,FALSE,2021,369311857.9
+546,J9035,avastin,Avastin,Avastin,Bevacizumab,brand_and_generic_exact,FALSE,FALSE,2022,252453961.6
+546,J9035,avastin,Avastin,Avastin,Bevacizumab,brand_and_generic_exact,FALSE,FALSE,2023,210023838
+546,J9035,avastin,Avastin,Avastin,Bevacizumab,brand_and_generic_exact,FALSE,FALSE,2024,161538584.4
+548,J9039,blincyto,Blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,FALSE,FALSE,2020,24174501.09
+548,J9039,blincyto,Blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,FALSE,FALSE,2021,27936546.8
+548,J9039,blincyto,Blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,FALSE,FALSE,2022,34078268.71
+548,J9039,blincyto,Blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,FALSE,FALSE,2023,73167103.26
+548,J9039,blincyto,Blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,FALSE,FALSE,2024,86227272.78
+550,J9041,velcade,Velcade,Bortezomib (J9041)*,Bortezomib*,generic_only_review,FALSE,FALSE,2020,381250143
+550,J9041,velcade,Velcade,Bortezomib (J9041)*,Bortezomib*,generic_only_review,FALSE,FALSE,2021,362797565.8
+550,J9041,velcade,Velcade,Bortezomib (J9041)*,Bortezomib*,generic_only_review,FALSE,FALSE,2022,306458971.9
+550,J9041,velcade,Velcade,Bortezomib (J9041)*,Bortezomib*,generic_only_review,FALSE,FALSE,2023,38841665.98
+550,J9041,velcade,Velcade,Bortezomib (J9041)*,Bortezomib*,generic_only_review,FALSE,FALSE,2024,13110747.67
+551,J9042,adcetris,Adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,FALSE,FALSE,2020,161368351.2
+551,J9042,adcetris,Adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,FALSE,FALSE,2021,164383359.6
+551,J9042,adcetris,Adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,FALSE,FALSE,2022,186209798.7
+551,J9042,adcetris,Adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,FALSE,FALSE,2023,193419172.7
+551,J9042,adcetris,Adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,FALSE,FALSE,2024,186976535.4
+554,J9047,kyprolis,Kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,FALSE,FALSE,2020,293479656
+554,J9047,kyprolis,Kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,FALSE,FALSE,2021,308197166.7
+554,J9047,kyprolis,Kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,FALSE,FALSE,2022,366748276.1
+554,J9047,kyprolis,Kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,FALSE,FALSE,2023,401138105.5
+554,J9047,kyprolis,Kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,FALSE,FALSE,2024,396705754.3
+555,J9049,velcade,Velcade,Bortezomib (J9049),Bortezomib,generic_only_review,FALSE,FALSE,2020,NA
+555,J9049,velcade,Velcade,Bortezomib (J9049),Bortezomib,generic_only_review,FALSE,FALSE,2021,NA
+555,J9049,velcade,Velcade,Bortezomib (J9049),Bortezomib,generic_only_review,FALSE,FALSE,2022,NA
+555,J9049,velcade,Velcade,Bortezomib (J9049),Bortezomib,generic_only_review,FALSE,FALSE,2023,610638.79
+555,J9049,velcade,Velcade,Bortezomib (J9049),Bortezomib,generic_only_review,FALSE,FALSE,2024,192196.63
+557,J9055,erbitux,Erbitux,Erbitux,Cetuximab,brand_and_generic_exact,FALSE,FALSE,2020,144722195.6
+557,J9055,erbitux,Erbitux,Erbitux,Cetuximab,brand_and_generic_exact,FALSE,FALSE,2021,138532657.5
+557,J9055,erbitux,Erbitux,Erbitux,Cetuximab,brand_and_generic_exact,FALSE,FALSE,2022,153951938.5
+557,J9055,erbitux,Erbitux,Erbitux,Cetuximab,brand_and_generic_exact,FALSE,FALSE,2023,155924992.7
+557,J9055,erbitux,Erbitux,Erbitux,Cetuximab,brand_and_generic_exact,FALSE,FALSE,2024,157636300.7
+560,J9061,rybrevant,Rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,FALSE,FALSE,2020,NA
+560,J9061,rybrevant,Rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,FALSE,FALSE,2021,NA
+560,J9061,rybrevant,Rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,FALSE,FALSE,2022,20437822.48
+560,J9061,rybrevant,Rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,FALSE,FALSE,2023,23714518.41
+560,J9061,rybrevant,Rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,FALSE,FALSE,2024,70056728.4
+561,J9063,elahere,Elahere,Elahere,Mirvetuximab Soravtansine-Gynx,brand_and_generic_exact,FALSE,FALSE,2020,NA
+561,J9063,elahere,Elahere,Elahere,Mirvetuximab Soravtansine-Gynx,brand_and_generic_exact,FALSE,FALSE,2021,NA
+561,J9063,elahere,Elahere,Elahere,Mirvetuximab Soravtansine-Gynx,brand_and_generic_exact,FALSE,FALSE,2022,NA
+561,J9063,elahere,Elahere,Elahere,Mirvetuximab Soravtansine-Gynx,brand_and_generic_exact,FALSE,FALSE,2023,88328906.01
+561,J9063,elahere,Elahere,Elahere,Mirvetuximab Soravtansine-Gynx,brand_and_generic_exact,FALSE,FALSE,2024,212956169.5
+567,J9119,libtayo,Libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,FALSE,FALSE,2020,155476304.9
+567,J9119,libtayo,Libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,FALSE,FALSE,2021,179470040.9
+567,J9119,libtayo,Libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,FALSE,FALSE,2022,203832303.9
+567,J9119,libtayo,Libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,FALSE,FALSE,2023,270188134.2
+567,J9119,libtayo,Libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,FALSE,FALSE,2024,348106558.5
+570,J9144,darzalex faspro,Darzalex Faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,FALSE,FALSE,2020,NA
+570,J9144,darzalex faspro,Darzalex Faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,FALSE,FALSE,2021,1046702030
+570,J9144,darzalex faspro,Darzalex Faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,FALSE,FALSE,2022,1576370371
+570,J9144,darzalex faspro,Darzalex Faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,FALSE,FALSE,2023,2075948084
+570,J9144,darzalex faspro,Darzalex Faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,FALSE,FALSE,2024,2530411475
+571,J9145,darzalex,Darzalex,Darzalex,Daratumumab,brand_and_generic_exact,FALSE,FALSE,2020,837409111.1
+571,J9145,darzalex,Darzalex,Darzalex,Daratumumab,brand_and_generic_exact,FALSE,FALSE,2021,478628176.1
+571,J9145,darzalex,Darzalex,Darzalex,Daratumumab,brand_and_generic_exact,FALSE,FALSE,2022,318319113.2
+571,J9145,darzalex,Darzalex,Darzalex,Daratumumab,brand_and_generic_exact,FALSE,FALSE,2023,221722229.3
+571,J9145,darzalex,Darzalex,Darzalex,Daratumumab,brand_and_generic_exact,FALSE,FALSE,2024,149876829.3
+575,J9171,taxotere,Taxotere,Docetaxel*,Docetaxel*,generic_only_review,FALSE,FALSE,2020,10346424.32
+575,J9171,taxotere,Taxotere,Docetaxel*,Docetaxel*,generic_only_review,FALSE,FALSE,2021,2777172.22
+575,J9171,taxotere,Taxotere,Docetaxel*,Docetaxel*,generic_only_review,FALSE,FALSE,2022,2051203.09
+575,J9171,taxotere,Taxotere,Docetaxel*,Docetaxel*,generic_only_review,FALSE,FALSE,2023,2890440.58
+575,J9171,taxotere,Taxotere,Docetaxel*,Docetaxel*,generic_only_review,FALSE,FALSE,2024,3356006.55
+576,J9173,imfinzi,Imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,FALSE,FALSE,2020,505845757.8
+576,J9173,imfinzi,Imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,FALSE,FALSE,2021,453544571.6
+576,J9173,imfinzi,Imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,FALSE,FALSE,2022,562741220.7
+576,J9173,imfinzi,Imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,FALSE,FALSE,2023,738581821.4
+576,J9173,imfinzi,Imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,FALSE,FALSE,2024,843071958.2
+578,J9177,padcev,Padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,FALSE,FALSE,2020,63345399.9
+578,J9177,padcev,Padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,FALSE,FALSE,2021,154355577.1
+578,J9177,padcev,Padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,FALSE,FALSE,2022,189323880.1
+578,J9177,padcev,Padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,FALSE,FALSE,2023,311587695.9
+578,J9177,padcev,Padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,FALSE,FALSE,2024,641224461.7
+582,J9185,oforta,Oforta,Fludarabine Phosphate,Fludarabine Phosphate,generic_only_review,FALSE,FALSE,2020,28361.52
+582,J9185,oforta,Oforta,Fludarabine Phosphate,Fludarabine Phosphate,generic_only_review,FALSE,FALSE,2021,50329.41
+582,J9185,oforta,Oforta,Fludarabine Phosphate,Fludarabine Phosphate,generic_only_review,FALSE,FALSE,2022,50289.06
+582,J9185,oforta,Oforta,Fludarabine Phosphate,Fludarabine Phosphate,generic_only_review,FALSE,FALSE,2023,2189070.82
+582,J9185,oforta,Oforta,Fludarabine Phosphate,Fludarabine Phosphate,generic_only_review,FALSE,FALSE,2024,1417512.18
+588,J9203,mylotarg,Mylotarg,Mylotarg,Gemtuzumab Ozogamicin,brand_and_generic_exact,FALSE,FALSE,2020,3602963.13
+588,J9203,mylotarg,Mylotarg,Mylotarg,Gemtuzumab Ozogamicin,brand_and_generic_exact,FALSE,FALSE,2021,2808759.73
+588,J9203,mylotarg,Mylotarg,Mylotarg,Gemtuzumab Ozogamicin,brand_and_generic_exact,FALSE,FALSE,2022,3169326.36
+588,J9203,mylotarg,Mylotarg,Mylotarg,Gemtuzumab Ozogamicin,brand_and_generic_exact,FALSE,FALSE,2023,2267758.68
+588,J9203,mylotarg,Mylotarg,Mylotarg,Gemtuzumab Ozogamicin,brand_and_generic_exact,FALSE,FALSE,2024,2436885.63
+591,J9206,camptosar,Camptosar,Camptosar*,Irinotecan HCL*,brand_only_review,FALSE,FALSE,2020,1970760.82
+591,J9206,camptosar,Camptosar,Camptosar*,Irinotecan HCL*,brand_only_review,FALSE,FALSE,2021,1725327.38
+591,J9206,camptosar,Camptosar,Camptosar*,Irinotecan HCL*,brand_only_review,FALSE,FALSE,2022,1632554.07
+591,J9206,camptosar,Camptosar,Camptosar*,Irinotecan HCL*,brand_only_review,FALSE,FALSE,2023,1542096.55
+591,J9206,camptosar,Camptosar,Camptosar*,Irinotecan HCL*,brand_only_review,FALSE,FALSE,2024,1645198.53
+597,J9223,zepzelca,Zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,FALSE,FALSE,2020,NA
+597,J9223,zepzelca,Zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,FALSE,FALSE,2021,88260767.99
+597,J9223,zepzelca,Zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,FALSE,FALSE,2022,91837313.21
+597,J9223,zepzelca,Zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,FALSE,FALSE,2023,105340082.7
+597,J9223,zepzelca,Zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,FALSE,FALSE,2024,114942755.8
+599,J9228,yervoy,Yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,FALSE,FALSE,2020,366039293.3
+599,J9228,yervoy,Yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,FALSE,FALSE,2021,408091302.7
+599,J9228,yervoy,Yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,FALSE,FALSE,2022,443655803
+599,J9228,yervoy,Yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,FALSE,FALSE,2023,459107359.9
+599,J9228,yervoy,Yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,FALSE,FALSE,2024,508639689.9
+604,J9261,arranon,Arranon,Arranon*,Nelarabine*,brand_and_generic_exact,FALSE,FALSE,2020,541497.09
+604,J9261,arranon,Arranon,Arranon*,Nelarabine*,brand_and_generic_exact,FALSE,FALSE,2021,563198.97
+604,J9261,arranon,Arranon,Arranon*,Nelarabine*,brand_and_generic_exact,FALSE,FALSE,2022,403824.4
+604,J9261,arranon,Arranon,Arranon*,Nelarabine*,brand_and_generic_exact,FALSE,FALSE,2023,374025
+604,J9261,arranon,Arranon,Arranon*,Nelarabine*,brand_and_generic_exact,FALSE,FALSE,2024,89434.99
+605,J9263,eloxatin,Eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,FALSE,FALSE,2020,3323009.08
+605,J9263,eloxatin,Eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,FALSE,FALSE,2021,2567585.38
+605,J9263,eloxatin,Eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,FALSE,FALSE,2022,1355841.71
+605,J9263,eloxatin,Eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,FALSE,FALSE,2023,1474308.82
+605,J9263,eloxatin,Eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,FALSE,FALSE,2024,1436225.46
+611,J9271,keytruda,Keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,FALSE,FALSE,2020,3501098225
+611,J9271,keytruda,Keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,FALSE,FALSE,2021,3966530837
+611,J9271,keytruda,Keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,FALSE,FALSE,2022,4935971049
+611,J9271,keytruda,Keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,FALSE,FALSE,2023,5433584763
+611,J9271,keytruda,Keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,FALSE,FALSE,2024,5988521233
+612,J9272,jemperli,Jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,FALSE,FALSE,2020,NA
+612,J9272,jemperli,Jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,FALSE,FALSE,2021,NA
+612,J9272,jemperli,Jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,FALSE,FALSE,2022,4502156.68
+612,J9272,jemperli,Jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,FALSE,FALSE,2023,35992091.19
+612,J9272,jemperli,Jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,FALSE,FALSE,2024,142196684.4
+613,J9273,tivdak,Tivdak,Tivdak,TIsotumab Vedotin-Tftv,brand_and_generic_exact,FALSE,FALSE,2020,NA
+613,J9273,tivdak,Tivdak,Tivdak,TIsotumab Vedotin-Tftv,brand_and_generic_exact,FALSE,FALSE,2021,NA
+613,J9273,tivdak,Tivdak,Tivdak,TIsotumab Vedotin-Tftv,brand_and_generic_exact,FALSE,FALSE,2022,6726327.71
+613,J9273,tivdak,Tivdak,Tivdak,TIsotumab Vedotin-Tftv,brand_and_generic_exact,FALSE,FALSE,2023,11221550.31
+613,J9273,tivdak,Tivdak,Tivdak,TIsotumab Vedotin-Tftv,brand_and_generic_exact,FALSE,FALSE,2024,16220712.85
+617,J9286,columvi,Columvi,Columvi,Glofitamab-Gxbm,brand_and_generic_exact,FALSE,FALSE,2020,NA
+617,J9286,columvi,Columvi,Columvi,Glofitamab-Gxbm,brand_and_generic_exact,FALSE,FALSE,2021,NA
+617,J9286,columvi,Columvi,Columvi,Glofitamab-Gxbm,brand_and_generic_exact,FALSE,FALSE,2022,NA
+617,J9286,columvi,Columvi,Columvi,Glofitamab-Gxbm,brand_and_generic_exact,FALSE,FALSE,2023,NA
+617,J9286,columvi,Columvi,Columvi,Glofitamab-Gxbm,brand_and_generic_exact,FALSE,FALSE,2024,41100316.28
+620,J9297,alimta,Alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,FALSE,FALSE,2020,NA
+620,J9297,alimta,Alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,FALSE,FALSE,2021,NA
+620,J9297,alimta,Alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,FALSE,FALSE,2022,NA
+620,J9297,alimta,Alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,FALSE,FALSE,2023,81681.5
+620,J9297,alimta,Alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,FALSE,FALSE,2024,56716.54
+622,J9299,opdivo,Opdivo,Opdivo,Nivolumab,brand_and_generic_exact,FALSE,FALSE,2020,1586651124
+622,J9299,opdivo,Opdivo,Opdivo,Nivolumab,brand_and_generic_exact,FALSE,FALSE,2021,1573611853
+622,J9299,opdivo,Opdivo,Opdivo,Nivolumab,brand_and_generic_exact,FALSE,FALSE,2022,1849938540
+622,J9299,opdivo,Opdivo,Opdivo,Nivolumab,brand_and_generic_exact,FALSE,FALSE,2023,1910233910
+622,J9299,opdivo,Opdivo,Opdivo,Nivolumab,brand_and_generic_exact,FALSE,FALSE,2024,1933800338
+624,J9303,vectibix,Vectibix,Vectibix,Panitumumab,brand_and_generic_exact,FALSE,FALSE,2020,100556796.2
+624,J9303,vectibix,Vectibix,Vectibix,Panitumumab,brand_and_generic_exact,FALSE,FALSE,2021,100065715.7
+624,J9303,vectibix,Vectibix,Vectibix,Panitumumab,brand_and_generic_exact,FALSE,FALSE,2022,118238477.6
+624,J9303,vectibix,Vectibix,Vectibix,Panitumumab,brand_and_generic_exact,FALSE,FALSE,2023,132133361.5
+624,J9303,vectibix,Vectibix,Vectibix,Panitumumab,brand_and_generic_exact,FALSE,FALSE,2024,136930118.6
+626,J9305,alimta,Alimta,Alimta*,Pemetrexed Disodium*,brand_and_generic_exact,FALSE,FALSE,2020,498510122.7
+626,J9305,alimta,Alimta,Alimta*,Pemetrexed Disodium*,brand_and_generic_exact,FALSE,FALSE,2021,477381476.1
+626,J9305,alimta,Alimta,Alimta*,Pemetrexed Disodium*,brand_and_generic_exact,FALSE,FALSE,2022,446004779.4
+626,J9305,alimta,Alimta,Alimta*,Pemetrexed Disodium*,brand_and_generic_exact,FALSE,FALSE,2023,80574518.51
+626,J9305,alimta,Alimta,Alimta*,Pemetrexed Disodium*,brand_and_generic_exact,FALSE,FALSE,2024,23045559.47
+627,J9306,perjeta,Perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,FALSE,FALSE,2020,303275857.8
+627,J9306,perjeta,Perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,FALSE,FALSE,2021,299033794.1
+627,J9306,perjeta,Perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,FALSE,FALSE,2022,317335124.4
+627,J9306,perjeta,Perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,FALSE,FALSE,2023,308718218.7
+627,J9306,perjeta,Perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,FALSE,FALSE,2024,297110320
+628,J9307,folotyn,Folotyn,Folotyn*,Pralatrexate*,brand_and_generic_exact,FALSE,FALSE,2020,21673584.68
+628,J9307,folotyn,Folotyn,Folotyn*,Pralatrexate*,brand_and_generic_exact,FALSE,FALSE,2021,21749113.36
+628,J9307,folotyn,Folotyn,Folotyn*,Pralatrexate*,brand_and_generic_exact,FALSE,FALSE,2022,20225398.36
+628,J9307,folotyn,Folotyn,Folotyn*,Pralatrexate*,brand_and_generic_exact,FALSE,FALSE,2023,23008390.69
+628,J9307,folotyn,Folotyn,Folotyn*,Pralatrexate*,brand_and_generic_exact,FALSE,FALSE,2024,21273529.66
+630,J9309,polivy,Polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,FALSE,FALSE,2020,48096602.14
+630,J9309,polivy,Polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,FALSE,FALSE,2021,42318868.11
+630,J9309,polivy,Polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,FALSE,FALSE,2022,66197898.55
+630,J9309,polivy,Polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,FALSE,FALSE,2023,118943446.8
+630,J9309,polivy,Polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,FALSE,FALSE,2024,201503836.4
+635,J9317,trodelvy,Trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,FALSE,FALSE,2020,NA
+635,J9317,trodelvy,Trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,FALSE,FALSE,2021,96029680.51
+635,J9317,trodelvy,Trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,FALSE,FALSE,2022,156284894.7
+635,J9317,trodelvy,Trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,FALSE,FALSE,2023,230777754.3
+635,J9317,trodelvy,Trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,FALSE,FALSE,2024,272318588.4
+636,J9319,istodax,Istodax,Istodax*,Romidepsin*,brand_and_generic_exact,FALSE,FALSE,2020,NA
+636,J9319,istodax,Istodax,Istodax*,Romidepsin*,brand_and_generic_exact,FALSE,FALSE,2021,6417223.04
+636,J9319,istodax,Istodax,Istodax*,Romidepsin*,brand_and_generic_exact,FALSE,FALSE,2022,25612146.3
+636,J9319,istodax,Istodax,Istodax*,Romidepsin*,brand_and_generic_exact,FALSE,FALSE,2023,27982715.84
+636,J9319,istodax,Istodax,Istodax*,Romidepsin*,brand_and_generic_exact,FALSE,FALSE,2024,25473022.62
+637,J9321,epkinly,Epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,FALSE,FALSE,2020,NA
+637,J9321,epkinly,Epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,FALSE,FALSE,2021,NA
+637,J9321,epkinly,Epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,FALSE,FALSE,2022,NA
+637,J9321,epkinly,Epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,FALSE,FALSE,2023,NA
+637,J9321,epkinly,Epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,FALSE,FALSE,2024,53618013.78
+639,J9328,temodar,Temodar,Temodar (J9328),Temozolomide,generic_only_review,FALSE,FALSE,2020,1015270.9
+639,J9328,temodar,Temodar,Temodar (J9328),Temozolomide,generic_only_review,FALSE,FALSE,2021,878178.09
+639,J9328,temodar,Temodar,Temodar (J9328),Temozolomide,generic_only_review,FALSE,FALSE,2022,467103.77
+639,J9328,temodar,Temodar,Temodar (J9328),Temozolomide,generic_only_review,FALSE,FALSE,2023,310591.85
+639,J9328,temodar,Temodar,Temodar (J9328),Temozolomide,generic_only_review,FALSE,FALSE,2024,432699.18
+646,J9345,zynyz,Zynyz,Zynyz,Retifanlimab-Dlwr,brand_and_generic_exact,FALSE,FALSE,2020,NA
+646,J9345,zynyz,Zynyz,Zynyz,Retifanlimab-Dlwr,brand_and_generic_exact,FALSE,FALSE,2021,NA
+646,J9345,zynyz,Zynyz,Zynyz,Retifanlimab-Dlwr,brand_and_generic_exact,FALSE,FALSE,2022,NA
+646,J9345,zynyz,Zynyz,Zynyz,Retifanlimab-Dlwr,brand_and_generic_exact,FALSE,FALSE,2023,229465.36
+646,J9345,zynyz,Zynyz,Zynyz,Retifanlimab-Dlwr,brand_and_generic_exact,FALSE,FALSE,2024,1041751.13
+648,J9349,monjuvi,Monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,FALSE,FALSE,2020,NA
+648,J9349,monjuvi,Monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,FALSE,FALSE,2021,32609272.19
+648,J9349,monjuvi,Monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,FALSE,FALSE,2022,47897376.83
+648,J9349,monjuvi,Monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,FALSE,FALSE,2023,46746004.52
+648,J9349,monjuvi,Monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,FALSE,FALSE,2024,43139722.86
+649,J9350,lunsumio,Lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,FALSE,FALSE,2020,NA
+649,J9350,lunsumio,Lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,FALSE,FALSE,2021,NA
+649,J9350,lunsumio,Lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,FALSE,FALSE,2022,NA
+649,J9350,lunsumio,Lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,FALSE,FALSE,2023,11542465.08
+649,J9350,lunsumio,Lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,FALSE,FALSE,2024,25569691.56
+657,J9358,enhertu,Enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,FALSE,FALSE,2020,37181509.47
+657,J9358,enhertu,Enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,FALSE,FALSE,2021,109118974.4
+657,J9358,enhertu,Enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,FALSE,FALSE,2022,257875574.7
+657,J9358,enhertu,Enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,FALSE,FALSE,2023,464747798.6
+657,J9358,enhertu,Enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,FALSE,FALSE,2024,581465185
+658,J9359,zynlonta,Zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,FALSE,FALSE,2020,NA
+658,J9359,zynlonta,Zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,FALSE,FALSE,2021,NA
+658,J9359,zynlonta,Zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,FALSE,FALSE,2022,23389056.34
+658,J9359,zynlonta,Zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,FALSE,FALSE,2023,29146424.17
+658,J9359,zynlonta,Zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,FALSE,FALSE,2024,27272264.9
+661,J9380,tecvayli,Tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,FALSE,FALSE,2020,NA
+661,J9380,tecvayli,Tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,FALSE,FALSE,2021,NA
+661,J9380,tecvayli,Tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,FALSE,FALSE,2022,NA
+661,J9380,tecvayli,Tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,FALSE,FALSE,2023,88245815.4
+661,J9380,tecvayli,Tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,FALSE,FALSE,2024,199895745.7
+676,Q2041,yescarta,Yescarta,Yescarta,Axicabtagene Ciloleucel,brand_and_generic_exact,FALSE,FALSE,2020,NA
+676,Q2041,yescarta,Yescarta,Yescarta,Axicabtagene Ciloleucel,brand_and_generic_exact,FALSE,FALSE,2021,5913470
+676,Q2041,yescarta,Yescarta,Yescarta,Axicabtagene Ciloleucel,brand_and_generic_exact,FALSE,FALSE,2022,13657223.74
+676,Q2041,yescarta,Yescarta,Yescarta,Axicabtagene Ciloleucel,brand_and_generic_exact,FALSE,FALSE,2023,17028954.92
+676,Q2041,yescarta,Yescarta,Yescarta,Axicabtagene Ciloleucel,brand_and_generic_exact,FALSE,FALSE,2024,16990614.64
+677,Q2042,kymriah,Kymriah,Kymriah,Tisagenlecleucel,brand_and_generic_exact,FALSE,FALSE,2020,14582027.5
+677,Q2042,kymriah,Kymriah,Kymriah,Tisagenlecleucel,brand_and_generic_exact,FALSE,FALSE,2021,10889993.06
+677,Q2042,kymriah,Kymriah,Kymriah,Tisagenlecleucel,brand_and_generic_exact,FALSE,FALSE,2022,7304258.92
+677,Q2042,kymriah,Kymriah,Kymriah,Tisagenlecleucel,brand_and_generic_exact,FALSE,FALSE,2023,8805085.3
+677,Q2042,kymriah,Kymriah,Kymriah,Tisagenlecleucel,brand_and_generic_exact,FALSE,FALSE,2024,10678318.77
+679,Q2050,doxil,Doxil,Doxil*,Doxorubicin HCL Peg-Liposomal*,brand_only_review,FALSE,FALSE,2020,46185364.51
+679,Q2050,doxil,Doxil,Doxil*,Doxorubicin HCL Peg-Liposomal*,brand_only_review,FALSE,FALSE,2021,39771237.14
+679,Q2050,doxil,Doxil,Doxil*,Doxorubicin HCL Peg-Liposomal*,brand_only_review,FALSE,FALSE,2022,23161977.72
+679,Q2050,doxil,Doxil,Doxil*,Doxorubicin HCL Peg-Liposomal*,brand_only_review,FALSE,FALSE,2023,13283787.04
+679,Q2050,doxil,Doxil,Doxil*,Doxorubicin HCL Peg-Liposomal*,brand_only_review,FALSE,FALSE,2024,14543274.6
+680,Q2054,breyanzi,Breyanzi,Breyanzi,LIsocabtagene Maraleucel,brand_and_generic_exact,FALSE,FALSE,2020,NA
+680,Q2054,breyanzi,Breyanzi,Breyanzi,LIsocabtagene Maraleucel,brand_and_generic_exact,FALSE,FALSE,2021,NA
+680,Q2054,breyanzi,Breyanzi,Breyanzi,LIsocabtagene Maraleucel,brand_and_generic_exact,FALSE,FALSE,2022,12004321.02
+680,Q2054,breyanzi,Breyanzi,Breyanzi,LIsocabtagene Maraleucel,brand_and_generic_exact,FALSE,FALSE,2023,29978087.48
+680,Q2054,breyanzi,Breyanzi,Breyanzi,LIsocabtagene Maraleucel,brand_and_generic_exact,FALSE,FALSE,2024,66271183.18

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and archived release when available."
+title: "OncoFinance V5: original R analysis and frozen results"
+type: software
+version: "5.0"
+authors:
+  - family-names: Saada
+    given-names: Bacem
+  - family-names: Ben Amara
+    given-names: Dhekra
+  - family-names: Ouerghi
+    given-names: Ghazoua

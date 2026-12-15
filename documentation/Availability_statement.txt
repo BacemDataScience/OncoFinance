@@ -1,0 +1,4 @@
+Data and code availability (before deposit):
+The source data are publicly available from FDA Project Confirm, CMS Medicare Part D Spending by Drug, ChEMBL, RxNorm and the US Bureau of Labor Statistics. The original V5 R analysis code, derived datasets and output tables are prepared for repository deposit.
+
+After the repository is published, replace the deposit sentence with its verified URL or DOI. The original V5 package alone does not reproduce all later coauthor-specific manuscript additions.

@@ -1,0 +1,58 @@
+cms_row,product_id,cms_brand,cms_generic,rule,identity_evidence,accept,reviewed,evidence_url,observed_years,candidate_2024,candidate_total
+611,keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,5988521233,23825706107
+570,darzalex faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,4,2530411475,7229431960
+622,opdivo,Opdivo,Nivolumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,1933800338,8854235765
+576,imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,843071958.2,3103785329.7000003
+537,tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,677665952,3490917341.3
+578,padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,641224461.7,1359837014.7
+657,enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,581465185,1450389042.17
+599,yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,508639689.9,2185533448.8
+554,kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,396705754.3,1766268958.6
+567,libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,348106558.5,1157073342.4
+627,perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,297110320,1525473315
+635,trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,4,272318588.4,755410917.91
+561,elahere,Elahere,Mirvetuximab Soravtansine-Gynx,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,2,212956169.5,301285075.51
+630,polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,201503836.4,477060652
+661,tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,2,199895745.7,288141561.1
+551,adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,186976535.4,892357217.5999999
+546,avastin,Avastin,Bevacizumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,161538584.4,1673995209.3
+557,erbitux,Erbitux,Cetuximab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,157636300.7,750768085
+571,darzalex,Darzalex,Daratumumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,149876829.3,2005955459
+612,jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,3,142196684.4,182690932.27
+624,vectibix,Vectibix,Panitumumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,136930118.6,587924469.6
+597,zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,4,114942755.8,400380919.7
+538,bavencio,Bavencio,Avelumab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,97907149.73,456526132.12
+548,blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,86227272.78,245583692.64000002
+383,talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,1,72228765.09,72228765.09
+560,rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,3,70056728.4,114209069.29
+680,breyanzi,Breyanzi,LIsocabtagene Maraleucel,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,3,66271183.18,108253591.68
+637,epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,1,53618013.78,53618013.78
+648,monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,4,43139722.86,170392376.4
+617,columvi,Columvi,Glofitamab-Gxbm,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,1,41100316.28,41100316.28
+204,elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,1,33099870.14,33099870.14
+658,zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,3,27272264.9,79807745.41
+649,lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,2,25569691.56,37112156.64
+636,istodax,Istodax*,Romidepsin*,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,4,25473022.62,85485107.8
+626,alimta,Alimta*,Pemetrexed Disodium*,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,23045559.47,1525516456.18
+628,folotyn,Folotyn*,Pralatrexate*,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,21273529.66,107930016.75
+676,yescarta,Yescarta,Axicabtagene Ciloleucel,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,4,16990614.64,53590263.300000004
+613,tivdak,Tivdak,TIsotumab Vedotin-Tftv,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,3,16220712.85,34168590.87
+679,doxil,Doxil*,Doxorubicin HCL Peg-Liposomal*,brand_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,14543274.6,136945641.01
+543,beleodaq,Beleodaq,Belinostat,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,13460107.23,47097956.75
+550,velcade,Bortezomib (J9041)*,Bortezomib*,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,13110747.67,1102459094.35
+507,afinitor,Everolimus*,Everolimus*,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,12465847.79,143297521.81
+677,kymriah,Kymriah,Tisagenlecleucel,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,10678318.77,52259683.55
+575,taxotere,Docetaxel*,Docetaxel*,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,3356006.55,21421246.76
+63,campath,Lemtrada,Alemtuzumab,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,2693035.44,28587501.79
+588,mylotarg,Mylotarg,Gemtuzumab Ozogamicin,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,2436885.63,14285693.53
+532,temodar,Temodar (J8700)*,Temozolomide*,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,1774809.47,15533548.22
+591,camptosar,Camptosar*,Irinotecan HCL*,brand_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,1645198.53,8515937.35
+605,eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,1436225.46,10156970.45
+582,oforta,Fludarabine Phosphate,Fludarabine Phosphate,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,1417512.18,3735562.9899999998
+646,zynyz,Zynyz,Retifanlimab-Dlwr,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,2,1041751.13,1271216.49
+639,temodar,Temodar (J9328),Temozolomide,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,432699.18,3103843.79
+555,velcade,Bortezomib (J9049),Bortezomib,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,2,192196.63,802835.42
+604,arranon,Arranon*,Nelarabine*,brand_and_generic_exact,HCPCS_independent_review_required,FALSE,FALSE,NA,5,89434.99,1971980.45
+620,alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,2,56716.54,138398.04
+540,clolar,Clofarabine*,Clofarabine*,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,5,14560.62,414109.19
+525,xeloda,Capecitabine*,Capecitabine*,generic_only_review,HCPCS_independent_review_required,FALSE,FALSE,NA,1,4627.39,4627.39

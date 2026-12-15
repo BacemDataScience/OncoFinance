@@ -1,0 +1,2 @@
+product_id,year,primary_date,legal_date,primary_pending_days,legal_pending_days,primary_any,legal_any,legal_fraction,source
+imbruvica,2023,2023-05-18,2023-12-18,137,351,TRUE,TRUE,0.9616438356164384,https://www.govinfo.gov/content/pkg/FR-2023-12-18/html/2023-27662.htm

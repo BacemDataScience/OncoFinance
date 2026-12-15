@@ -1,0 +1,2 @@
+indications,products,conversion_events,withdrawal_events,all_markers_reviewed,cause_specific_model_allowed,prediction_allowed,prediction_reason
+205,129,128,36,FALSE,FALSE,FALSE,"Requires separate prespecified sample-size, temporal split, grouped validation and calibration protocol"

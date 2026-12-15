@@ -1,0 +1,4 @@
+model,converged,events,parameters,events_per_parameter,pearson_dispersion
+Unadjusted,TRUE,58,4,14.5,2.6396692745695005
+Age-adjusted,TRUE,58,6,9.666666666666666,2.5118507860264936
+Age + marker adjusted,TRUE,58,7,8.285714285714286,2.5988405535658976

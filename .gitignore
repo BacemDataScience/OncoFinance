@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+00_raw/
+V5_validation/
+runs/
+*.zip

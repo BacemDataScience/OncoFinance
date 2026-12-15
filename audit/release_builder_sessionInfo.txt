@@ -1,0 +1,22 @@
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26340)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8  LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8 LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: America/Toronto
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2    cli_3.6.6         tools_4.6.2       pillar_1.11.1     glue_1.8.1       
+ [6] rstudioapi_0.19.0 vctrs_0.7.4       jsonlite_2.0.0    digest_0.6.39     zip_3.0.2        
+[11] lifecycle_1.0.5   rlang_1.3.0      

@@ -1,0 +1,3 @@
+DRAFT OUTPUTS ONLY
+No missing values are replaced with zero unless mathematically identified.
+Financial results are aggregate gross spending, not indication-specific spending, waste, or net prices.

@@ -1,0 +1,11 @@
+"metric","value"
+"cohort_indications",205
+"cohort_products",129
+"observed_nominal_total",70823152239.76
+"balanced_n",59
+"baseline_share",0.5274453262001
+"post_share",0.391742361700724
+"weight_effect",0.0892837142927548
+"status_effect",-0.22498667879213
+"total_change",-0.135702964499376
+"excluding_imbruvica_change",0.0723436677678195

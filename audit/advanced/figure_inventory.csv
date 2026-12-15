@@ -1,0 +1,16 @@
+figure,format,path,exists,bytes
+F16_molecular_network,pdf,figures/F16_molecular_network.pdf,TRUE,14788
+F17_covid_competing_risks,pdf,figures/F17_covid_competing_risks.pdf,TRUE,12611
+F18_exposure_decomposition,pdf,figures/F18_exposure_decomposition.pdf,TRUE,4819
+F19_molecular_concentration,pdf,figures/F19_molecular_concentration.pdf,TRUE,6853
+F20_adjusted_conversion,pdf,figures/F20_adjusted_conversion.pdf,TRUE,5964
+F16_molecular_network,png,figures/F16_molecular_network.png,TRUE,442324
+F17_covid_competing_risks,png,figures/F17_covid_competing_risks.png,TRUE,162116
+F18_exposure_decomposition,png,figures/F18_exposure_decomposition.png,TRUE,121488
+F19_molecular_concentration,png,figures/F19_molecular_concentration.png,TRUE,216668
+F20_adjusted_conversion,png,figures/F20_adjusted_conversion.png,TRUE,124296
+F16_molecular_network,tiff,figures/F16_molecular_network.tiff,TRUE,925230
+F17_covid_competing_risks,tiff,figures/F17_covid_competing_risks.tiff,TRUE,562358
+F18_exposure_decomposition,tiff,figures/F18_exposure_decomposition.tiff,TRUE,407734
+F19_molecular_concentration,tiff,figures/F19_molecular_concentration.tiff,TRUE,548072
+F20_adjusted_conversion,tiff,figures/F20_adjusted_conversion.tiff,TRUE,376254

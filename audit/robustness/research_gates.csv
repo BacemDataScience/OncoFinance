@@ -1,0 +1,7 @@
+gate,passed,detail
+Historical source and overlap reconciliation,FALSE,Historical exact matches still provisional
+Part B independent linkage review,FALSE,No unreviewed HCPCS spending used
+All original Part D linkage decisions reviewed,FALSE,External author review needed
+All original biomarkers reviewed,FALSE,External annotation review needed
+Causal COVID attribution,FALSE,Not identified
+Publication readiness,FALSE,Always false; independent scientific validation required

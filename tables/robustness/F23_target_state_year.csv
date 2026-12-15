@@ -1,0 +1,316 @@
+target_id,year,state,allocated,products,target_name
+CHEMBL1783,2020,None pending,19931769.48,1,"Vascular endothelial growth factor A, long form"
+CHEMBL1783,2021,None pending,19162538.59,1,"Vascular endothelial growth factor A, long form"
+CHEMBL1783,2022,None pending,13978174.81,1,"Vascular endothelial growth factor A, long form"
+CHEMBL1783,2023,None pending,11937711.54,1,"Vascular endothelial growth factor A, long form"
+CHEMBL1783,2024,None pending,9033009.17,1,"Vascular endothelial growth factor A, long form"
+CHEMBL1824,2020,None pending,7134840.26,1,Receptor tyrosine-protein kinase erbB-2
+CHEMBL1824,2021,None pending,6485758.3,1,Receptor tyrosine-protein kinase erbB-2
+CHEMBL1824,2022,None pending,9467576.22,1,Receptor tyrosine-protein kinase erbB-2
+CHEMBL1824,2023,Any pending,102384647.14,1,Receptor tyrosine-protein kinase erbB-2
+CHEMBL1824,2023,None pending,10637425.4,1,Receptor tyrosine-protein kinase erbB-2
+CHEMBL1824,2024,Any pending,139353829.59,1,Receptor tyrosine-protein kinase erbB-2
+CHEMBL1824,2024,None pending,10407108.31,1,Receptor tyrosine-protein kinase erbB-2
+CHEMBL1862,2020,Any pending,30855998.69,1,Tyrosine-protein kinase ABL1
+CHEMBL1862,2020,None pending,34086304.925,1,Tyrosine-protein kinase ABL1
+CHEMBL1862,2021,Any pending,39026323.5175,2,Tyrosine-protein kinase ABL1
+CHEMBL1862,2021,None pending,26610863.0375,1,Tyrosine-protein kinase ABL1
+CHEMBL1862,2022,Any pending,52486017.53,1,Tyrosine-protein kinase ABL1
+CHEMBL1862,2022,None pending,65209688.5175,2,Tyrosine-protein kinase ABL1
+CHEMBL1862,2023,None pending,182590710.035,3,Tyrosine-protein kinase ABL1
+CHEMBL1862,2024,Any pending,197186980,1,Tyrosine-protein kinase ABL1
+CHEMBL1862,2024,None pending,74455744.24,2,Tyrosine-protein kinase ABL1
+CHEMBL1871,2020,None pending,811316.34,1,Androgen receptor
+CHEMBL1871,2021,None pending,650582.77,1,Androgen receptor
+CHEMBL1871,2022,None pending,420766.67,1,Androgen receptor
+CHEMBL1871,2023,None pending,381413.79,1,Androgen receptor
+CHEMBL1871,2024,None pending,237332.96,1,Androgen receptor
+CHEMBL1902,2020,None pending,302356560.41,1,Peptidyl-prolyl cis-trans isomerase FKBP1A
+CHEMBL1902,2021,None pending,216178594.34,1,Peptidyl-prolyl cis-trans isomerase FKBP1A
+CHEMBL1902,2022,None pending,100030445.56,1,Peptidyl-prolyl cis-trans isomerase FKBP1A
+CHEMBL1902,2023,None pending,29755094.75,1,Peptidyl-prolyl cis-trans isomerase FKBP1A
+CHEMBL1902,2024,None pending,17726015.48,1,Peptidyl-prolyl cis-trans isomerase FKBP1A
+CHEMBL1907601,2020,None pending,1054468594.15,1,Cyclin-dependent kinase 4/cyclin D1
+CHEMBL1907601,2021,None pending,945708066.05,1,Cyclin-dependent kinase 4/cyclin D1
+CHEMBL1907601,2022,None pending,974161926.85,1,Cyclin-dependent kinase 4/cyclin D1
+CHEMBL1907601,2023,None pending,1010451802.1,1,Cyclin-dependent kinase 4/cyclin D1
+CHEMBL1907601,2024,None pending,1017511030.65,1,Cyclin-dependent kinase 4/cyclin D1
+CHEMBL1913,2020,None pending,34086304.925,1,Platelet-derived growth factor receptor beta
+CHEMBL1913,2021,None pending,26610863.0375,1,Platelet-derived growth factor receptor beta
+CHEMBL1913,2022,None pending,22704174.815,1,Platelet-derived growth factor receptor beta
+CHEMBL1913,2023,None pending,18318220.315,1,Platelet-derived growth factor receptor beta
+CHEMBL1913,2024,None pending,15627788.5525,1,Platelet-derived growth factor receptor beta
+CHEMBL1936,2020,None pending,34086304.925,1,Mast/stem cell growth factor receptor Kit
+CHEMBL1936,2021,None pending,26610863.0375,1,Mast/stem cell growth factor receptor Kit
+CHEMBL1936,2022,None pending,22704174.815,1,Mast/stem cell growth factor receptor Kit
+CHEMBL1936,2023,None pending,18318220.315,1,Mast/stem cell growth factor receptor Kit
+CHEMBL1936,2024,None pending,15627788.5525,1,Mast/stem cell growth factor receptor Kit
+CHEMBL1952,2020,None pending,3232520.9133333336,1,Thymidylate synthase
+CHEMBL1952,2021,None pending,3283199.47,1,Thymidylate synthase
+CHEMBL1952,2022,None pending,2478049.6999999997,1,Thymidylate synthase
+CHEMBL1952,2023,None pending,702407.9433333334,1,Thymidylate synthase
+CHEMBL1952,2024,None pending,242601.42666666667,1,Thymidylate synthase
+CHEMBL1978,2020,None pending,7912786.66,2,Aromatase
+CHEMBL1978,2021,None pending,6911421.44,2,Aromatase
+CHEMBL1978,2022,None pending,5829138.529999999,2,Aromatase
+CHEMBL1978,2023,None pending,5455070.49,2,Aromatase
+CHEMBL1978,2024,None pending,4849145.72,2,Aromatase
+CHEMBL202,2020,None pending,3232520.9133333336,1,Dihydrofolate reductase
+CHEMBL202,2021,None pending,3283199.47,1,Dihydrofolate reductase
+CHEMBL202,2022,None pending,2478049.6999999997,1,Dihydrofolate reductase
+CHEMBL202,2023,None pending,702407.9433333334,1,Dihydrofolate reductase
+CHEMBL202,2024,None pending,242601.42666666667,1,Dihydrofolate reductase
+CHEMBL203,2020,Any pending,7912633.855,1,Epidermal growth factor receptor
+CHEMBL203,2020,None pending,809444253.8000001,4,Epidermal growth factor receptor
+CHEMBL203,2021,Any pending,1188655.3,1,Epidermal growth factor receptor
+CHEMBL203,2021,None pending,937487978.86,5,Epidermal growth factor receptor
+CHEMBL203,2022,Any pending,9447214.9,1,Epidermal growth factor receptor
+CHEMBL203,2022,None pending,1110915176.885,5,Epidermal growth factor receptor
+CHEMBL203,2023,Any pending,10334173.62,1,Epidermal growth factor receptor
+CHEMBL203,2023,None pending,1262717524.52,5,Epidermal growth factor receptor
+CHEMBL203,2024,Any pending,1242284.94,1,Epidermal growth factor receptor
+CHEMBL203,2024,None pending,1660250585.835,5,Epidermal growth factor receptor
+CHEMBL2041,2020,Any pending,2298729.513333333,1,Proto-oncogene tyrosine-protein kinase receptor Ret
+CHEMBL2041,2021,Any pending,9634102.666666666,2,Proto-oncogene tyrosine-protein kinase receptor Ret
+CHEMBL2041,2022,Any pending,17526139.706666667,2,Proto-oncogene tyrosine-protein kinase receptor Ret
+CHEMBL2041,2023,Any pending,22893774.666666668,2,Proto-oncogene tyrosine-protein kinase receptor Ret
+CHEMBL2041,2024,Any pending,33264058.173333332,2,Proto-oncogene tyrosine-protein kinase receptor Ret
+CHEMBL2095182,2020,None pending,603837.995,1,Tubulin
+CHEMBL2095182,2021,None pending,1197919.63,1,Tubulin
+CHEMBL2095182,2022,None pending,1522382.565,1,Tubulin
+CHEMBL2095182,2023,None pending,1528362.775,1,Tubulin
+CHEMBL2095182,2024,None pending,1760531.65,1,Tubulin
+CHEMBL2095217,2020,Any pending,15867593.16,1,Fibroblast growth factor receptor
+CHEMBL2095217,2021,Any pending,14992684.51,1,Fibroblast growth factor receptor
+CHEMBL2095217,2022,Any pending,16785720.54,1,Fibroblast growth factor receptor
+CHEMBL2095217,2023,Any pending,24940219.740000002,2,Fibroblast growth factor receptor
+CHEMBL2095217,2024,Any pending,44510247.68,2,Fibroblast growth factor receptor
+CHEMBL2096618,2020,None pending,452775661.355,2,Bcr/Abl fusion protein
+CHEMBL2096618,2021,None pending,476831191.00750005,2,Bcr/Abl fusion protein
+CHEMBL2096618,2022,None pending,523188191.145,2,Bcr/Abl fusion protein
+CHEMBL2096618,2023,None pending,528552214.915,2,Bcr/Abl fusion protein
+CHEMBL2096618,2024,None pending,533958296.0125,2,Bcr/Abl fusion protein
+CHEMBL2111289,2020,None pending,113841285.61,1,Dual specificity mitogen-activated protein kinase kinase; MEK1/2
+CHEMBL2111289,2021,None pending,136778621.81,1,Dual specificity mitogen-activated protein kinase kinase; MEK1/2
+CHEMBL2111289,2022,Any pending,159068731.16,1,Dual specificity mitogen-activated protein kinase kinase; MEK1/2
+CHEMBL2111289,2023,Any pending,173398802.16,1,Dual specificity mitogen-activated protein kinase kinase; MEK1/2
+CHEMBL2111289,2024,Any pending,207005040.79,1,Dual specificity mitogen-activated protein kinase kinase; MEK1/2
+CHEMBL2111387,2020,None pending,12141983.538333334,2,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor)
+CHEMBL2111387,2021,None pending,10221899.181666667,2,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor)
+CHEMBL2111387,2022,None pending,11097862.048333334,2,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor)
+CHEMBL2111387,2023,None pending,10189144.976666667,2,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor)
+CHEMBL2111387,2024,None pending,11329773.191666666,2,NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor)
+CHEMBL2111455,2020,None pending,1054468594.15,1,CDK6/cyclin D1
+CHEMBL2111455,2021,None pending,945708066.05,1,CDK6/cyclin D1
+CHEMBL2111455,2022,None pending,974161926.85,1,CDK6/cyclin D1
+CHEMBL2111455,2023,None pending,1010451802.1,1,CDK6/cyclin D1
+CHEMBL2111455,2024,None pending,1017511030.65,1,CDK6/cyclin D1
+CHEMBL2189121,2021,Any pending,35800207.46,1,GTPase KRas
+CHEMBL2189121,2022,Any pending,123593805.66,1,GTPase KRas
+CHEMBL2189121,2023,Any pending,162982654.86,2,GTPase KRas
+CHEMBL2189121,2024,Any pending,223332755.78,2,GTPase KRas
+CHEMBL230,2020,None pending,27322326.06,1,Prostaglandin G/H synthase 2
+CHEMBL230,2021,None pending,19072505.49,1,Prostaglandin G/H synthase 2
+CHEMBL230,2022,None pending,17364534.02,1,Prostaglandin G/H synthase 2
+CHEMBL230,2023,None pending,16190429.26,1,Prostaglandin G/H synthase 2
+CHEMBL230,2024,None pending,13756065.49,1,Prostaglandin G/H synthase 2
+CHEMBL2311221,2020,Any pending,371639.01,1,DNA
+CHEMBL2311221,2021,Any pending,1211474.78,1,DNA
+CHEMBL2311221,2022,Any pending,1637629.12,1,DNA
+CHEMBL2311221,2023,Any pending,2435683.89,1,DNA
+CHEMBL2311221,2024,Any pending,2569967.24,1,DNA
+CHEMBL2364161,2020,None pending,603837.995,1,Tumor necrosis factor receptor superfamily member 8
+CHEMBL2364161,2021,None pending,1197919.63,1,Tumor necrosis factor receptor superfamily member 8
+CHEMBL2364161,2022,None pending,1522382.565,1,Tumor necrosis factor receptor superfamily member 8
+CHEMBL2364161,2023,None pending,1528362.775,1,Tumor necrosis factor receptor superfamily member 8
+CHEMBL2364161,2024,None pending,1760531.65,1,Tumor necrosis factor receptor superfamily member 8
+CHEMBL2364164,2020,Any pending,8843491.16,1,Cytotoxic T-lymphocyte protein 4
+CHEMBL2364164,2021,Any pending,9418194.8,1,Cytotoxic T-lymphocyte protein 4
+CHEMBL2364164,2022,Any pending,13426360.64,1,Cytotoxic T-lymphocyte protein 4
+CHEMBL2364164,2023,Any pending,13234453.34,1,Cytotoxic T-lymphocyte protein 4
+CHEMBL2364164,2024,Any pending,12091035.96,1,Cytotoxic T-lymphocyte protein 4
+CHEMBL2364168,2020,Any pending,559559.79,1,T cell surface glycoprotein CD3
+CHEMBL2364168,2021,Any pending,1002968.675,1,T cell surface glycoprotein CD3
+CHEMBL2364168,2022,Any pending,663841.675,1,T cell surface glycoprotein CD3
+CHEMBL2364168,2023,Any pending,761534.17,1,T cell surface glycoprotein CD3
+CHEMBL2364168,2024,None pending,852004.47,1,T cell surface glycoprotein CD3
+CHEMBL2364701,2020,None pending,22231145.25,2,26S proteasome
+CHEMBL2364701,2021,None pending,19782771,2,26S proteasome
+CHEMBL2364701,2022,None pending,19659528.78,2,26S proteasome
+CHEMBL2364701,2023,None pending,16009594.05,2,26S proteasome
+CHEMBL2364701,2024,None pending,18379468.05,2,26S proteasome
+CHEMBL267,2020,Any pending,30855998.69,1,Proto-oncogene tyrosine-protein kinase Src
+CHEMBL267,2021,Any pending,36914019.9675,1,Proto-oncogene tyrosine-protein kinase Src
+CHEMBL267,2022,None pending,42505513.7025,1,Proto-oncogene tyrosine-protein kinase Src
+CHEMBL267,2023,None pending,49784372.78,1,Proto-oncogene tyrosine-protein kinase Src
+CHEMBL267,2024,None pending,58827955.6875,1,Proto-oncogene tyrosine-protein kinase Src
+CHEMBL2689,2020,None pending,10440087.298333334,1,Macrophage-stimulating protein receptor
+CHEMBL2689,2021,None pending,8841091.091666667,1,Macrophage-stimulating protein receptor
+CHEMBL2689,2022,None pending,9764759.208333334,1,Macrophage-stimulating protein receptor
+CHEMBL2689,2023,None pending,8689503.806666667,1,Macrophage-stimulating protein receptor
+CHEMBL2689,2024,None pending,9812524.928333333,1,Macrophage-stimulating protein receptor
+CHEMBL2742,2020,Any pending,2101760.6233333335,1,Fibroblast growth factor receptor 3
+CHEMBL2742,2021,Any pending,6373165.97,1,Fibroblast growth factor receptor 3
+CHEMBL2742,2022,Any pending,8553099.576666666,1,Fibroblast growth factor receptor 3
+CHEMBL2742,2023,Any pending,8751672.52,1,Fibroblast growth factor receptor 3
+CHEMBL2742,2024,Any pending,9844018.976666667,1,Fibroblast growth factor receptor 3
+CHEMBL2815,2024,Any pending,1629824.7300000002,1,High affinity nerve growth factor receptor
+CHEMBL3130,2020,Any pending,25637314,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform"
+CHEMBL3130,2021,Any pending,20337087.81,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform"
+CHEMBL3130,2022,Any pending,15120868.08,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform"
+CHEMBL3130,2023,None pending,8060774.82,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform"
+CHEMBL3130,2024,None pending,4386598.57,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform"
+CHEMBL3234,2020,Any pending,30855998.69,1,Tyrosine-protein kinase HCK
+CHEMBL3234,2021,Any pending,36914019.9675,1,Tyrosine-protein kinase HCK
+CHEMBL3234,2022,None pending,42505513.7025,1,Tyrosine-protein kinase HCK
+CHEMBL3234,2023,None pending,49784372.78,1,Tyrosine-protein kinase HCK
+CHEMBL3234,2024,None pending,58827955.6875,1,Tyrosine-protein kinase HCK
+CHEMBL3307223,2020,Any pending,94120357.94999999,2,Programmed cell death protein 1
+CHEMBL3307223,2021,Any pending,102332256.41999999,2,Programmed cell death protein 1
+CHEMBL3307223,2022,Any pending,134996446.89,2,Programmed cell death protein 1
+CHEMBL3307223,2023,Any pending,168135225.06,2,Programmed cell death protein 1
+CHEMBL3307223,2024,Any pending,190344610.08,2,Programmed cell death protein 1
+CHEMBL3390820,2020,Any pending,70706783.92,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2020,None pending,358856237.68,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2021,Any pending,64385480.43,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2021,None pending,426649224.82,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2022,Any pending,49037919.24,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2022,None pending,460720287.23,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2023,Any pending,43036981.72,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2023,None pending,487431792.82,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2024,Any pending,31510915.91,1,"PARP 1, 2 and 3"
+CHEMBL3390820,2024,None pending,593929897.65,1,"PARP 1, 2 and 3"
+CHEMBL3390821,2020,Any pending,559559.79,1,B-lymphocyte antigen CD19
+CHEMBL3390821,2021,Any pending,1002968.675,1,B-lymphocyte antigen CD19
+CHEMBL3390821,2022,Any pending,663841.675,1,B-lymphocyte antigen CD19
+CHEMBL3390821,2023,Any pending,761534.17,1,B-lymphocyte antigen CD19
+CHEMBL3390821,2024,None pending,852004.47,1,B-lymphocyte antigen CD19
+CHEMBL3430888,2020,Any pending,2298729.513333333,1,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET
+CHEMBL3430888,2021,Any pending,9634102.666666666,2,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET
+CHEMBL3430888,2022,Any pending,17526139.706666667,2,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET
+CHEMBL3430888,2023,Any pending,22893774.666666668,2,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET
+CHEMBL3430888,2024,Any pending,33264058.173333332,2,Kinesin-1 heavy chain/ Tyrosine-protein kinase receptor RET
+CHEMBL3430904,2020,Any pending,2298729.513333333,1,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET
+CHEMBL3430904,2021,Any pending,9634102.666666666,2,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET
+CHEMBL3430904,2022,Any pending,17526139.706666667,2,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET
+CHEMBL3430904,2023,Any pending,22893774.666666668,2,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET
+CHEMBL3430904,2024,Any pending,33264058.173333332,2,Coiled-coil domain-containing protein 6/Tyrosine-protein kinase receptor RET
+CHEMBL3559684,2020,Any pending,9067567.853333334,2,Neurotrophic tyrosine kinase receptor
+CHEMBL3559684,2021,Any pending,20708747.10333333,2,Neurotrophic tyrosine kinase receptor
+CHEMBL3559684,2022,Any pending,26087909.72,2,Neurotrophic tyrosine kinase receptor
+CHEMBL3559684,2023,Any pending,34747652.11666667,2,Neurotrophic tyrosine kinase receptor
+CHEMBL3559684,2024,Any pending,47026551.61666667,2,Neurotrophic tyrosine kinase receptor
+CHEMBL3559685,2024,Any pending,704813.14,1,RAF serine/threonine protein kinase
+CHEMBL3580522,2020,Any pending,21861338.77,3,Programmed cell death 1 ligand 1
+CHEMBL3580522,2021,Any pending,24522416.77,3,Programmed cell death 1 ligand 1
+CHEMBL3580522,2022,Any pending,26545376.42,2,Programmed cell death 1 ligand 1
+CHEMBL3580522,2022,None pending,12360159.75,1,Programmed cell death 1 ligand 1
+CHEMBL3580522,2023,Any pending,2230420.99,1,Programmed cell death 1 ligand 1
+CHEMBL3580522,2023,None pending,53553485.11,2,Programmed cell death 1 ligand 1
+CHEMBL3580522,2024,None pending,51320223.04,3,Programmed cell death 1 ligand 1
+CHEMBL3650,2020,Any pending,2101760.6233333335,1,Fibroblast growth factor receptor 1
+CHEMBL3650,2021,Any pending,6373165.97,1,Fibroblast growth factor receptor 1
+CHEMBL3650,2022,Any pending,8553099.576666666,1,Fibroblast growth factor receptor 1
+CHEMBL3650,2023,Any pending,8751672.52,1,Fibroblast growth factor receptor 1
+CHEMBL3650,2024,Any pending,9844018.976666667,1,Fibroblast growth factor receptor 1
+CHEMBL3717,2020,Any pending,17063604.91,1,Hepatocyte growth factor receptor
+CHEMBL3717,2020,None pending,10440087.298333334,1,Hepatocyte growth factor receptor
+CHEMBL3717,2021,Any pending,55523345.18,2,Hepatocyte growth factor receptor
+CHEMBL3717,2021,None pending,8841091.091666667,1,Hepatocyte growth factor receptor
+CHEMBL3717,2022,Any pending,82434051.38000001,2,Hepatocyte growth factor receptor
+CHEMBL3717,2022,None pending,9764759.208333334,1,Hepatocyte growth factor receptor
+CHEMBL3717,2023,Any pending,22472803.62,1,Hepatocyte growth factor receptor
+CHEMBL3717,2023,None pending,101793910.79666667,2,Hepatocyte growth factor receptor
+CHEMBL3717,2024,Any pending,40566269.43,1,Hepatocyte growth factor receptor
+CHEMBL3717,2024,None pending,133917934.13833332,2,Hepatocyte growth factor receptor
+CHEMBL3833061,2020,Any pending,1453860766.6,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2020,None pending,33138478.09,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2021,Any pending,1595079244.8,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2021,None pending,28865933.14,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2022,Any pending,1743892720.4,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2022,None pending,24535859.18,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2023,Any pending,1709288465.2,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2023,None pending,19395778.16,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2024,Any pending,2150231814.6,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3833061,2024,None pending,19753379.84,1,CRL4(CRBN) E3 ubiquitin ligase
+CHEMBL3883330,2020,Any pending,15723130.74,1,EML4-ALK
+CHEMBL3883330,2020,None pending,12141983.538333334,2,EML4-ALK
+CHEMBL3883330,2021,Any pending,21304800.17,1,EML4-ALK
+CHEMBL3883330,2021,None pending,10221899.181666667,2,EML4-ALK
+CHEMBL3883330,2022,None pending,42065215.16833334,3,EML4-ALK
+CHEMBL3883330,2023,None pending,48001852.45666666,3,EML4-ALK
+CHEMBL3883330,2024,None pending,69696905.79166667,3,EML4-ALK
+CHEMBL3905,2020,Any pending,30855998.69,1,Tyrosine-protein kinase Lyn
+CHEMBL3905,2021,Any pending,36914019.9675,1,Tyrosine-protein kinase Lyn
+CHEMBL3905,2022,None pending,42505513.7025,1,Tyrosine-protein kinase Lyn
+CHEMBL3905,2023,None pending,49784372.78,1,Tyrosine-protein kinase Lyn
+CHEMBL3905,2024,None pending,58827955.6875,1,Tyrosine-protein kinase Lyn
+CHEMBL3972,2020,None pending,3232520.9133333336,1,Trifunctional purine biosynthetic protein adenosine-3
+CHEMBL3972,2021,None pending,3283199.47,1,Trifunctional purine biosynthetic protein adenosine-3
+CHEMBL3972,2022,None pending,2478049.6999999997,1,Trifunctional purine biosynthetic protein adenosine-3
+CHEMBL3972,2023,None pending,702407.9433333334,1,Trifunctional purine biosynthetic protein adenosine-3
+CHEMBL3972,2024,None pending,242601.42666666667,1,Trifunctional purine biosynthetic protein adenosine-3
+CHEMBL4005,2022,Any pending,1894696.84,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform"
+CHEMBL4005,2023,Any pending,5958633.34,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform"
+CHEMBL4005,2024,Any pending,8536782.45,1,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform"
+CHEMBL4142,2020,Any pending,2101760.6233333335,1,Fibroblast growth factor receptor 2
+CHEMBL4142,2021,Any pending,6373165.97,1,Fibroblast growth factor receptor 2
+CHEMBL4142,2022,Any pending,8553099.576666666,1,Fibroblast growth factor receptor 2
+CHEMBL4142,2023,Any pending,8751672.52,1,Fibroblast growth factor receptor 2
+CHEMBL4142,2024,Any pending,9844018.976666667,1,Fibroblast growth factor receptor 2
+CHEMBL4247,2020,Any pending,25302758.058333334,3,ALK tyrosine kinase receptor
+CHEMBL4247,2020,None pending,12141983.538333334,2,ALK tyrosine kinase receptor
+CHEMBL4247,2021,Any pending,24581282.593333334,2,ALK tyrosine kinase receptor
+CHEMBL4247,2021,None pending,19930384.031666666,3,ALK tyrosine kinase receptor
+CHEMBL4247,2022,Any pending,4085998.25,1,ALK tyrosine kinase receptor
+CHEMBL4247,2022,None pending,55979287.82333334,4,ALK tyrosine kinase receptor
+CHEMBL4247,2023,Any pending,5198953.156666667,1,ALK tyrosine kinase receptor
+CHEMBL4247,2023,None pending,64676793.486666664,4,ALK tyrosine kinase receptor
+CHEMBL4247,2024,Any pending,6358829.116666667,1,ALK tyrosine kinase receptor
+CHEMBL4247,2024,None pending,90640459.35666667,4,ALK tyrosine kinase receptor
+CHEMBL4660,2020,None pending,20308290.45,1,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1
+CHEMBL4660,2021,None pending,14704061.85,1,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1
+CHEMBL4660,2022,None pending,15850767.74,1,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1
+CHEMBL4660,2023,None pending,16069466.68,1,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1
+CHEMBL4660,2024,None pending,18004961.67,1,ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1
+CHEMBL4680046,2024,Any pending,1629824.7300000002,1,CD74-ROS1
+CHEMBL4860,2020,Any pending,562138427.02,1,Apoptosis regulator Bcl-2
+CHEMBL4860,2021,None pending,690959199.31,1,Apoptosis regulator Bcl-2
+CHEMBL4860,2022,None pending,757567013.05,1,Apoptosis regulator Bcl-2
+CHEMBL4860,2023,None pending,814653974.96,1,Apoptosis regulator Bcl-2
+CHEMBL4860,2024,None pending,941720712.9,1,Apoptosis regulator Bcl-2
+CHEMBL4898,2024,Any pending,1629824.7300000002,1,BDNF/NT-3 growth factors receptor
+CHEMBL5145,2024,Any pending,138103680.02,1,Serine/threonine-protein kinase B-raf
+CHEMBL5251,2020,Any pending,3325389983.0499997,3,Tyrosine-protein kinase BTK
+CHEMBL5251,2021,Any pending,4007500959.86,3,Tyrosine-protein kinase BTK
+CHEMBL5251,2022,Any pending,4350148017.82,3,Tyrosine-protein kinase BTK
+CHEMBL5251,2023,Any pending,4569154715.25,4,Tyrosine-protein kinase BTK
+CHEMBL5251,2024,Any pending,3627464490.23,3,Tyrosine-protein kinase BTK
+CHEMBL5251,2024,None pending,2266252031.7,1,Tyrosine-protein kinase BTK
+CHEMBL5303568,2024,Any pending,1629824.7300000002,1,ROS1-SDC4
+CHEMBL5568,2020,Any pending,1666993.4633333331,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2020,None pending,10440087.298333334,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2021,Any pending,3276482.4233333333,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2021,None pending,8841091.091666667,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2022,Any pending,4085998.25,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2022,None pending,9764759.208333334,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2023,Any pending,5198953.156666667,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2023,None pending,8689503.806666667,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2024,Any pending,7988653.846666668,2,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5568,2024,None pending,9812524.928333333,1,Proto-oncogene tyrosine-protein kinase ROS
+CHEMBL5608,2024,Any pending,1629824.7300000002,1,NT-3 growth factor receptor
+CHEMBL5661,2020,Any pending,48683550.49,1,Exportin-1
+CHEMBL5661,2021,Any pending,69551731.92,1,Exportin-1
+CHEMBL5661,2022,Any pending,86816590.79,1,Exportin-1
+CHEMBL5661,2023,Any pending,85562245.68,1,Exportin-1
+CHEMBL5661,2024,Any pending,98217996.64,1,Exportin-1
+Unmapped,2020,Any pending,371824441.75,4,Unmapped
+Unmapped,2020,None pending,775863969.65,6,Unmapped
+Unmapped,2021,Any pending,465512861.33,7,Unmapped
+Unmapped,2021,None pending,788712096.08,6,Unmapped
+Unmapped,2022,Any pending,161354714.49,10,Unmapped
+Unmapped,2022,None pending,1284478482,7,Unmapped
+Unmapped,2023,Any pending,183377383.14999998,11,Unmapped
+Unmapped,2023,None pending,1513128097.91,7,Unmapped
+Unmapped,2024,Any pending,376981265.9,15,Unmapped
+Unmapped,2024,None pending,1604390280.1999998,8,Unmapped

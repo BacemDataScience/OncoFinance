@@ -1,0 +1,121 @@
+part,cms_row,brand,generic,brand_key,generic_key,billing_code,year,spend_raw,spend,claims,beneficiaries,spend_state
+D,83,Afinitor Disperz,Everolimus,afinitor disperz,everolimus,NA,2020,9646174.45,9646174.45,381,53,observed
+D,190,Anastrozole,Anastrozole,anastrozole,anastrozole,NA,2020,37966046.06,37966046.06,1537822,357412,observed
+D,376,Bicalutamide,Bicalutamide,bicalutamide,bicalutamide,NA,2020,10277954.62,10277954.62,275869,80799,observed
+D,395,Bortezomib*,Bortezomib,bortezomib,bortezomib,NA,2020,2261524.67,2261524.67,410,91,observed
+D,473,Capecitabine,Capecitabine,capecitabine,capecitabine,NA,2020,87079.48,87079.48,173,63,observed
+D,530,Celecoxib,Celecoxib,celecoxib,celecoxib,NA,2020,195364879.32,195364879.32,3687379,1116211,observed
+D,771,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,NA,2020,5152437.03,5152437.03,308,83,observed
+D,772,Dasatinib,Dasatinib,dasatinib,dasatinib,NA,2020,NA,NA,NA,NA,missing_or_suppressed
+D,899,Docetaxel,Docetaxel,docetaxel,docetaxel,NA,2020,843572.18,843572.18,1093,345,observed
+D,1015,Elyxyb,Celecoxib,elyxyb,celecoxib,NA,2020,NA,NA,NA,NA,missing_or_suppressed
+D,1042,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,NA,2020,1410929.84,1410929.84,154,28,observed
+D,1131,Everolimus,Everolimus,everolimus,everolimus,NA,2020,121266135.96,121266135.96,11835,2977,observed
+D,1312,Gefitinib,Gefitinib,gefitinib,gefitinib,NA,2020,NA,NA,NA,NA,missing_or_suppressed
+D,1487,Imatinib Mesylate,Imatinib Mesylate,imatinib mesylate,imatinib mesylate,NA,2020,275218520.81,275218520.81,92766,13239,observed
+D,1652,Kesimpta Pen,Ofatumumab,kesimpta pen,ofatumumab,NA,2020,6748256.39,6748256.39,459,233,observed
+D,1734,Letrozole,Letrozole,letrozole,letrozole,NA,2020,20911062.68,20911062.68,744624,168860,observed
+D,2326,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,NA,2020,513784.32,513784.32,1710,482,observed
+D,2360,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,NA,2020,1572892.62,1572892.62,52,19,observed
+D,2386,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,NA,2020,NA,NA,NA,NA,missing_or_suppressed
+D,2446,Piqray,Alpelisib,piqray,alpelisib,NA,2020,145606866.29,145606866.29,8735,2330,observed
+D,2728,Romidepsin,Romidepsin,romidepsin,romidepsin,NA,2020,NA,NA,NA,NA,missing_or_suppressed
+D,3043,Temozolomide,Temozolomide,temozolomide,temozolomide,NA,2020,128330.18,128330.18,210,72,observed
+D,3354,Venclexta Starting Pack,Venetoclax,venclexta starting pack,venetoclax,NA,2020,8821411.5,8821411.5,3252,3227,observed
+D,3600,Zortress,Everolimus,zortress,everolimus,NA,2020,15912118.13,15912118.13,5180,948,observed
+D,83,Afinitor Disperz,Everolimus,afinitor disperz,everolimus,NA,2021,8602849.16,8602849.16,324,47,observed
+D,190,Anastrozole,Anastrozole,anastrozole,anastrozole,NA,2021,41931023.57,41931023.57,1537348,378121,observed
+D,376,Bicalutamide,Bicalutamide,bicalutamide,bicalutamide,NA,2021,9535861.48,9535861.48,251521,79209,observed
+D,395,Bortezomib*,Bortezomib,bortezomib,bortezomib,NA,2021,3209334.35,3209334.35,564,121,observed
+D,473,Capecitabine,Capecitabine,capecitabine,capecitabine,NA,2021,102192.19,102192.19,241,91,observed
+D,530,Celecoxib,Celecoxib,celecoxib,celecoxib,NA,2021,198318764.98,198318764.98,3961080,1276650,observed
+D,771,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,NA,2021,17798800.86,17798800.86,1160,201,observed
+D,772,Dasatinib,Dasatinib,dasatinib,dasatinib,NA,2021,NA,NA,NA,NA,missing_or_suppressed
+D,899,Docetaxel,Docetaxel,docetaxel,docetaxel,NA,2021,980323.78,980323.78,1385,389,observed
+D,1015,Elyxyb,Celecoxib,elyxyb,celecoxib,NA,2021,NA,NA,NA,NA,missing_or_suppressed
+D,1042,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,NA,2021,3350096.01,3350096.01,351,59,observed
+D,1131,Everolimus,Everolimus,everolimus,everolimus,NA,2021,163146468.57,163146468.57,19686,4347,observed
+D,1312,Gefitinib,Gefitinib,gefitinib,gefitinib,NA,2021,NA,NA,NA,NA,missing_or_suppressed
+D,1487,Imatinib Mesylate,Imatinib Mesylate,imatinib mesylate,imatinib mesylate,NA,2021,244799300,244799300,101428,14205,observed
+D,1652,Kesimpta Pen,Ofatumumab,kesimpta pen,ofatumumab,NA,2021,98297492.46,98297492.46,9828,1755,observed
+D,1734,Letrozole,Letrozole,letrozole,letrozole,NA,2021,22866614.06,22866614.06,747078,179561,observed
+D,2326,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,NA,2021,543879.41,543879.41,1619,505,observed
+D,2360,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,NA,2021,1634736.38,1634736.38,46,14,observed
+D,2386,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,NA,2021,NA,NA,NA,NA,missing_or_suppressed
+D,2446,Piqray,Alpelisib,piqray,alpelisib,NA,2021,124059404.14,124059404.14,6905,1779,observed
+D,2728,Romidepsin,Romidepsin,romidepsin,romidepsin,NA,2021,NA,NA,NA,NA,missing_or_suppressed
+D,3043,Temozolomide,Temozolomide,temozolomide,temozolomide,NA,2021,200881.56,200881.56,266,81,observed
+D,3354,Venclexta Starting Pack,Venetoclax,venclexta starting pack,venetoclax,NA,2021,10174088.04,10174088.04,3570,3537,observed
+D,3600,Zortress,Everolimus,zortress,everolimus,NA,2021,9443154.18,9443154.18,2797,526,observed
+D,83,Afinitor Disperz,Everolimus,afinitor disperz,everolimus,NA,2022,6393478.85,6393478.85,214,31,observed
+D,190,Anastrozole,Anastrozole,anastrozole,anastrozole,NA,2022,40541250.28,40541250.28,1571568,393569,observed
+D,376,Bicalutamide,Bicalutamide,bicalutamide,bicalutamide,NA,2022,8404304.49,8404304.49,234382,76444,observed
+D,395,Bortezomib*,Bortezomib,bortezomib,bortezomib,NA,2022,4278055.86,4278055.86,1600,400,observed
+D,473,Capecitabine,Capecitabine,capecitabine,capecitabine,NA,2022,25721.68,25721.68,199,75,observed
+D,530,Celecoxib,Celecoxib,celecoxib,celecoxib,NA,2022,220616590.73,220616590.73,4377327,1425892,observed
+D,771,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,NA,2022,41953678.12,41953678.12,2601,473,observed
+D,772,Dasatinib,Dasatinib,dasatinib,dasatinib,NA,2022,NA,NA,NA,NA,missing_or_suppressed
+D,899,Docetaxel,Docetaxel,docetaxel,docetaxel,NA,2022,1209785.78,1209785.78,1633,492,observed
+D,1015,Elyxyb,Celecoxib,elyxyb,celecoxib,NA,2022,290447.35,290447.35,265,114,observed
+D,1042,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,NA,2022,4311977.29,4311977.29,459,89,observed
+D,1131,Everolimus,Everolimus,everolimus,everolimus,NA,2022,224623478.15,224623478.15,29296,5714,observed
+D,1312,Gefitinib,Gefitinib,gefitinib,gefitinib,NA,2022,NA,NA,NA,NA,missing_or_suppressed
+D,1487,Imatinib Mesylate,Imatinib Mesylate,imatinib mesylate,imatinib mesylate,NA,2022,259177235.46,259177235.46,116862,14653,observed
+D,1652,Kesimpta Pen,Ofatumumab,kesimpta pen,ofatumumab,NA,2022,233312241.21,233312241.21,24068,3418,observed
+D,1734,Letrozole,Letrozole,letrozole,letrozole,NA,2022,22556627.16,22556627.16,771460,189074,observed
+D,2326,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,NA,2022,781540.37,781540.37,2269,595,observed
+D,2360,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,NA,2022,2790213.72,2790213.72,82,19,observed
+D,2386,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,NA,2022,1633239.95,1633239.95,660,204,observed
+D,2446,Piqray,Alpelisib,piqray,alpelisib,NA,2022,122245171.2,122245171.2,6275,1615,observed
+D,2728,Romidepsin,Romidepsin,romidepsin,romidepsin,NA,2022,NA,NA,NA,NA,missing_or_suppressed
+D,3043,Temozolomide,Temozolomide,temozolomide,temozolomide,NA,2022,87902.42,87902.42,149,55,observed
+D,3354,Venclexta Starting Pack,Venetoclax,venclexta starting pack,venetoclax,NA,2022,10293272.69,10293272.69,3397,3368,observed
+D,3600,Zortress,Everolimus,zortress,everolimus,NA,2022,4223817.04,4223817.04,1103,203,observed
+D,83,Afinitor Disperz,Everolimus,afinitor disperz,everolimus,NA,2023,5349230.05,5349230.05,151,19,observed
+D,190,Anastrozole,Anastrozole,anastrozole,anastrozole,NA,2023,44080887,44080887,1612722,409158,observed
+D,376,Bicalutamide,Bicalutamide,bicalutamide,bicalutamide,NA,2023,7496334.2,7496334.2,213595,73843,observed
+D,395,Bortezomib*,Bortezomib,bortezomib,bortezomib,NA,2023,3999339.79,3999339.79,2867,559,observed
+D,473,Capecitabine,Capecitabine,capecitabine,capecitabine,NA,2023,46644.84,46644.84,298,82,observed
+D,530,Celecoxib,Celecoxib,celecoxib,celecoxib,NA,2023,198044859.15,198044859.15,4976335,1627703,observed
+D,771,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,NA,2023,69656583.96,69656583.96,4452,695,observed
+D,772,Dasatinib,Dasatinib,dasatinib,dasatinib,NA,2023,NA,NA,NA,NA,missing_or_suppressed
+D,899,Docetaxel,Docetaxel,docetaxel,docetaxel,NA,2023,1558033.04,1558033.04,2270,639,observed
+D,1015,Elyxyb,Celecoxib,elyxyb,celecoxib,NA,2023,603807.02,603807.02,531,226,observed
+D,1042,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,NA,2023,10228153.14,10228153.14,977,144,observed
+D,1131,Everolimus,Everolimus,everolimus,everolimus,NA,2023,240732669.09,240732669.09,36226,6726,observed
+D,1312,Gefitinib,Gefitinib,gefitinib,gefitinib,NA,2023,1098472.39,1098472.39,253,74,observed
+D,1487,Imatinib Mesylate,Imatinib Mesylate,imatinib mesylate,imatinib mesylate,NA,2023,210892344.62,210892344.62,115830,14613,observed
+D,1652,Kesimpta Pen,Ofatumumab,kesimpta pen,ofatumumab,NA,2023,413095697.23,413095697.23,41253,5267,observed
+D,1734,Letrozole,Letrozole,letrozole,letrozole,NA,2023,26438314.69,26438314.69,800931,198661,observed
+D,2326,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,NA,2023,931586.88,931586.88,2856,768,observed
+D,2360,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,NA,2023,4437952.03,4437952.03,133,42,observed
+D,2386,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,NA,2023,2502312.15,2502312.15,1404,347,observed
+D,2446,Piqray,Alpelisib,piqray,alpelisib,NA,2023,138440780.52,138440780.52,6641,1673,observed
+D,2728,Romidepsin,Romidepsin,romidepsin,romidepsin,NA,2023,NA,NA,NA,NA,missing_or_suppressed
+D,3043,Temozolomide,Temozolomide,temozolomide,temozolomide,NA,2023,70583.69,70583.69,122,41,observed
+D,3354,Venclexta Starting Pack,Venetoclax,venclexta starting pack,venetoclax,NA,2023,11230452.55,11230452.55,3427,3396,observed
+D,3600,Zortress,Everolimus,zortress,everolimus,NA,2023,1994087.95,1994087.95,544,110,observed
+D,83,Afinitor Disperz,Everolimus,afinitor disperz,everolimus,NA,2024,2791429.97,2791429.97,64,12,observed
+D,190,Anastrozole,Anastrozole,anastrozole,anastrozole,NA,2024,32072892.96,32072892.96,1702914,434294,observed
+D,376,Bicalutamide,Bicalutamide,bicalutamide,bicalutamide,NA,2024,6782670.92,6782670.92,209938,74436,observed
+D,395,Bortezomib*,Bortezomib,bortezomib,bortezomib,NA,2024,3104837.03,3104837.03,4286,719,observed
+D,473,Capecitabine,Capecitabine,capecitabine,capecitabine,NA,2024,34971.84,34971.84,162,50,observed
+D,530,Celecoxib,Celecoxib,celecoxib,celecoxib,NA,2024,164709869,164709869,5701064,1859646,observed
+D,771,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,NA,2024,102716642.36,102716642.36,7367,1125,observed
+D,772,Dasatinib,Dasatinib,dasatinib,dasatinib,NA,2024,50195100.38,50195100.38,5485,2385,observed
+D,899,Docetaxel,Docetaxel,docetaxel,docetaxel,NA,2024,1247440.75,1247440.75,2598,752,observed
+D,1015,Elyxyb,Celecoxib,elyxyb,celecoxib,NA,2024,1713049.85,1713049.85,1462,479,observed
+D,1042,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,NA,2024,10639778.63,10639778.63,1011,171,observed
+D,1131,Everolimus,Everolimus,everolimus,everolimus,NA,2024,143489366.22,143489366.22,40638,7309,observed
+D,1312,Gefitinib,Gefitinib,gefitinib,gefitinib,NA,2024,2485233.46,2485233.46,670,114,observed
+D,1487,Imatinib Mesylate,Imatinib Mesylate,imatinib mesylate,imatinib mesylate,NA,2024,156909422.99,156909422.99,123463,15807,observed
+D,1652,Kesimpta Pen,Ofatumumab,kesimpta pen,ofatumumab,NA,2024,582607939.91,582607939.91,59976,7188,observed
+D,1734,Letrozole,Letrozole,letrozole,letrozole,NA,2024,19192674.67,19192674.67,860689,213551,observed
+D,2326,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,NA,2024,943032.07,943032.07,3282,941,observed
+D,2360,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,NA,2024,9438057.92,9438057.92,381,75,observed
+D,2386,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,NA,2024,2363306.43,2363306.43,1858,411,observed
+D,2446,Piqray,Alpelisib,piqray,alpelisib,NA,2024,109761431.63,109761431.63,5211,1177,observed
+D,2728,Romidepsin,Romidepsin,romidepsin,romidepsin,NA,2024,386131.7,386131.7,27,NA,observed
+D,3043,Temozolomide,Temozolomide,temozolomide,temozolomide,NA,2024,39088.41,39088.41,58,18,observed
+D,3354,Venclexta Starting Pack,Venetoclax,venclexta starting pack,venetoclax,NA,2024,14240446.4,14240446.4,4431,4389,observed
+D,3600,Zortress,Everolimus,zortress,everolimus,NA,2024,1366474.06,1366474.06,382,75,observed

@@ -1,0 +1,10 @@
+V5 exploratory validation only. Not submission ready.
+Master run: D:/Papers/2027/OncoFinance_Q1/V5_validation/runs/20261210_102634_40132
+Prior run: D:/Papers/2027/OncoFinance_Q1/runs/20261210_083934_17064
+Advanced run: D:/Papers/2027/OncoFinance_Q1/V5_validation/Advanced_extension/20261210_102841_40132
+Inspect nested ZIP audit/stage_status.csv, review candidates, and formulation conservation.
+Historical and Part B remain conditional. No signatures were generated automatically.
+CMS methodology: https://data.cms.gov/resources/medicare-part-d-spending-by-drug-methodology
+RxNorm exact name/ingredient API: https://lhncbc.nlm.nih.gov/RxNav/APIs/api-RxNorm.findRxcuiByString.html
+Historical archive: https://doi.org/10.3886/E227922V1
+FDA Project Confirm dates are the primary endpoint definition. Federal Register legal withdrawal date is tested separately.

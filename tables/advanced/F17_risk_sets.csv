@@ -1,0 +1,13 @@
+era,day,at_risk,n,products
+Pre,0,42,42,25
+Pre,365,41,42,25
+Pre,730,34,42,25
+Emergency,0,54,54,42
+Emergency,365,51,54,42
+Emergency,730,47,54,42
+Transition,0,10,10,10
+Transition,365,8,10,10
+Transition,730,8,10,10
+Post-emergency,0,17,17,15
+Post-emergency,365,17,17,15
+Post-emergency,730,13,17,15

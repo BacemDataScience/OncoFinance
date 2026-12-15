@@ -1,0 +1,3 @@
+part,cms_row,brand,generic,brand_key,generic_key,billing_code,year,spend_raw,spend,claims,beneficiaries,spend_state,product_id,rule,reviewed,identity_evidence,first_market_year
+D,463,Calquence,Acalabrutinib Maleate,calquence,acalabrutinib maleate,NA,2020,NA,NA,NA,NA,missing_or_suppressed,calquence,brand_only_review,FALSE,label_same_active_moiety,2022
+D,463,Calquence,Acalabrutinib Maleate,calquence,acalabrutinib maleate,NA,2021,NA,NA,NA,NA,missing_or_suppressed,calquence,brand_only_review,FALSE,label_same_active_moiety,2022

@@ -1,0 +1,23 @@
+cms_row,cms_brand,cms_generic,billing_code,product_id,fda_brand,fda_ingredients,brand_exact,generic_exact,rule,cms_generic_key,fda_ingredient_key,evidence_url,first_market_year,identity_evidence,rxnorm_cms_id,rxnorm_fda_id,rxnorm_base_id,rxnorm_state,identity_provisional,decision,reviewer,reason,reviewed,accept,multirow_hold,conflict,quarantine_affected
+83,Afinitor Disperz,Everolimus,NA,afinitor,Afinitor,everolimus,FALSE,TRUE,generic_only_review,everolimus,everolimus,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+190,Anastrozole,Anastrozole,NA,arimidex,Arimidex,anastrozole,FALSE,TRUE,generic_only_review,anastrozole,anastrozole,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+376,Bicalutamide,Bicalutamide,NA,casodex,Casodex,bicalutamide,FALSE,TRUE,generic_only_review,bicalutamide,bicalutamide,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+395,Bortezomib*,Bortezomib,NA,velcade,Velcade,bortezomib,FALSE,TRUE,generic_only_review,bortezomib,bortezomib,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+473,Capecitabine,Capecitabine,NA,xeloda,Xeloda,capecitabine,FALSE,TRUE,generic_only_review,capecitabine,capecitabine,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+530,Celecoxib,Celecoxib,NA,celebrex,Celebrex,celecoxib,FALSE,TRUE,generic_only_review,celecoxib,celecoxib,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+772,Dasatinib,Dasatinib,NA,sprycel,Sprycel,dasatinib,FALSE,TRUE,generic_only_review,dasatinib,dasatinib,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+899,Docetaxel,Docetaxel,NA,taxotere,Taxotere,docetaxel,FALSE,TRUE,generic_only_review,docetaxel,docetaxel,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+1015,Elyxyb,Celecoxib,NA,celebrex,Celebrex,celecoxib,FALSE,TRUE,generic_only_review,celecoxib,celecoxib,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+1131,Everolimus,Everolimus,NA,afinitor,Afinitor,everolimus,FALSE,TRUE,generic_only_review,everolimus,everolimus,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+1312,Gefitinib,Gefitinib,NA,iressa,Iressa,gefitinib,FALSE,TRUE,generic_only_review,gefitinib,gefitinib,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+1487,Imatinib Mesylate,Imatinib Mesylate,NA,gleevec,Gleevec,imatinib mesylate,FALSE,TRUE,generic_only_review,imatinib mesylate,imatinib mesylate,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+1606,Jaypirca,Pirtobrutinib,NA,jayprica,Jayprica,pirtobrutinib,FALSE,TRUE,generic_only_review,pirtobrutinib,pirtobrutinib,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+1652,Kesimpta Pen,Ofatumumab,NA,arzerra,Arzerra,ofatumumab,FALSE,TRUE,generic_only_review,ofatumumab,ofatumumab,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+1734,Letrozole,Letrozole,NA,femara,Femara,letrozole,FALSE,TRUE,generic_only_review,letrozole,letrozole,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+2326,Oxaliplatin,Oxaliplatin,NA,eloxatin,Eloxatin,oxaliplatin,FALSE,TRUE,generic_only_review,oxaliplatin,oxaliplatin,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+2386,Pemetrexed Disodium,Pemetrexed Disodium,NA,alimta,Alimta,pemetrexed disodium,FALSE,TRUE,generic_only_review,pemetrexed disodium,pemetrexed disodium,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+2446,Piqray,Alpelisib,NA,vijoice,Vijoice,alpelisib,FALSE,TRUE,generic_only_review,alpelisib,alpelisib,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+2728,Romidepsin,Romidepsin,NA,istodax,Istodax,romidepsin,FALSE,TRUE,generic_only_review,romidepsin,romidepsin,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+3043,Temozolomide,Temozolomide,NA,temodar,Temodar,temozolomide,FALSE,TRUE,generic_only_review,temozolomide,temozolomide,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+3354,Venclexta Starting Pack,Venetoclax,NA,venclexta,Venclexta,venetoclax,FALSE,TRUE,generic_only_review,venetoclax,venetoclax,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE
+3600,Zortress,Everolimus,NA,afinitor,Afinitor,everolimus,FALSE,TRUE,generic_only_review,everolimus,everolimus,NA,NA,unresolved,,,,not_needed,FALSE,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE

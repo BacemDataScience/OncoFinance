@@ -1,0 +1,4 @@
+input,md5
+01_data/fda_annotated.csv,6a0500378794f9edef4f7de272abc284
+01_data/economic_panel_D.csv,dcc421aaa86ee383327143f61d9ac305
+01_data/chembl_pharmacological_targets.csv,73c2d29deb26ce576f14f41b4d6c5e7c

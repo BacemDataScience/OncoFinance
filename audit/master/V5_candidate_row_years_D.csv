@@ -1,0 +1,556 @@
+cms_row,year,spend,product_id,cms_brand,cms_generic,rule,identity_evidence,accept,reviewed,evidence_url
+60,2020,1207675.99,adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+82,2020,302356560.41,afinitor,Afinitor,Everolimus,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+83,2020,9646174.45,afinitor,Afinitor Disperz,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+117,2020,105142346.49,alecensa,Alecensa,Alectinib HCl,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb
+120,2020,9697562.74,alimta,Alimta,Pemetrexed Disodium,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+141,2020,15825267.71,alunbrig,Alunbrig,Brigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+190,2020,37966046.06,arimidex,Anastrozole,Anastrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+223,2020,5560785.65,arimidex,Arimidex,Anastrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+269,2020,NA,augtyro,Augtyro,Repotrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+282,2020,19931769.48,avastin,Avastin,Bevacizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+322,2020,15867593.16,balversa,Balversa,Erdafitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+330,2020,793201.47,bavencio,Bavencio,Avelumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+376,2020,10277954.62,casodex,Bicalutamide,Bicalutamide,generic_only_review,unresolved,FALSE,FALSE,NA
+390,2020,1119119.58,blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+395,2020,2261524.67,velcade,Bortezomib*,Bortezomib,generic_only_review,unresolved,FALSE,FALSE,NA
+397,2020,123423994.76,bosulif,Bosulif,Bosutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+399,2020,55947004.78,braftovi,Braftovi,Encorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+417,2020,12508806.89,brukinsa,Brukinsa,Zanubrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+462,2020,349971872.56,calquence,Calquence,Acalabrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+463,2020,NA,calquence,Calquence,Acalabrutinib Maleate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1
+473,2020,87079.48,xeloda,Capecitabine,Capecitabine,generic_only_review,unresolved,FALSE,FALSE,NA
+507,2020,811316.34,casodex,Casodex,Bicalutamide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+529,2020,27322326.06,celebrex,Celebrex,Celecoxib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+530,2020,195364879.32,celebrex,Celecoxib,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+688,2020,NA,copiktra,Copiktra,Duvelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+770,2020,20308290.45,darzalex,Darzalex,Daratumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+771,2020,5152437.03,darzalex faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,unresolved,FALSE,FALSE,NA
+772,2020,NA,sprycel,Dasatinib,Dasatinib,generic_only_review,unresolved,FALSE,FALSE,NA
+899,2020,843572.18,taxotere,Docetaxel,Docetaxel,generic_only_review,unresolved,FALSE,FALSE,NA
+1013,2020,NA,elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1015,2020,NA,celebrex,Elyxyb,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+1042,2020,1410929.84,enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,unresolved,FALSE,FALSE,NA
+1070,2020,NA,epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1079,2020,4866226.05,erbitux,Erbitux,Cetuximab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1131,2020,121266135.96,afinitor,Everolimus,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+1144,2020,NA,exkivity,Exkivity,Mobocertinib Succinate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2570737/related.json?tty=IN
+1172,2020,2352001.01,femara,Femara,Letrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1310,2020,NA,gavreto,Gavreto,Pralsetinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1312,2020,NA,iressa,Gefitinib,Gefitinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1335,2020,136345219.7,gleevec,Gleevec,Imatinib Mesylate,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1472,2020,2108937188.3,ibrance,Ibrance,Palbociclib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1478,2020,83013331.22,iclusig,Iclusig,Ponatinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1364953/related.json?tty=IN
+1487,2020,275218520.81,gleevec,Imatinib Mesylate,Imatinib Mesylate,generic_only_review,unresolved,FALSE,FALSE,NA
+1488,2020,2962909303.6,imbruvica,Imbruvica,Ibrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1489,2020,NA,imdelltra,Imdelltra,Tarlatamab-Dlle,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1490,2020,8125802.15,imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1571,2020,9962994.28,iressa,Iressa,Gefitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2020,NA,jaypirca,Jaypirca,Pirtobrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2020,NA,jayprica,Jaypirca,Pirtobrutinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1607,2020,NA,jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1652,2020,6748256.39,arzerra,Kesimpta Pen,Ofatumumab,generic_only_review,unresolved,FALSE,FALSE,NA
+1659,2020,57022095.4,keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1682,2020,NA,krazati,Krazati,Adagrasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1688,2020,7258003.25,kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1728,2020,367767778.97,lenvima,Lenvima,Lenvatinib Mesylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e
+1734,2020,20911062.68,femara,Letrozole,Letrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+1772,2020,1875102.31,libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1831,2020,31446261.48,lorbrena,Lorbrena,Lorlatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1853,2020,NA,lumakras,Lumakras,Sotorasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1858,2020,NA,lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1868,2020,358856237.68,lynparza,Lynparza,Olaparib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1872,2020,NA,lytgobi,Lytgobi,Futibatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1912,2020,113841285.61,mekinist,Mekinist,Trametinib Dimethyl Sulfoxide,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1
+2026,2020,NA,monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2245,2020,NA,ojemda,Ojemda,Tovorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2284,2020,37098262.55,opdivo,Opdivo,Nivolumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2326,2020,513784.32,eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,unresolved,FALSE,FALSE,NA
+2360,2020,1572892.62,padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,unresolved,FALSE,FALSE,NA
+2384,2020,6305281.87,pemazyre,Pemazyre,Pemigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2386,2020,NA,alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,unresolved,FALSE,FALSE,NA
+2409,2020,7134840.26,perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2446,2020,145606866.29,vijoice,Piqray,Alpelisib,generic_only_review,unresolved,FALSE,FALSE,NA
+2459,2020,388010.44,polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2463,2020,1453860766.6,pomalyst,Pomalyst,Pomalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2679,2020,6896188.54,retevmo,Retevmo,Selpercatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2728,2020,NA,istodax,Romidepsin,Romidepsin,generic_only_review,unresolved,FALSE,FALSE,NA
+2738,2020,5000980.39,rozlytrek,Rozlytrek,Entrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2739,2020,70706783.92,rubraca,Rubraca,Rucaparib Camsylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0295d202-1cfe-7659-e063-6294a90a476e
+2746,2020,NA,rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2780,2020,NA,scemblix,Scemblix,Asciminib Hydrochloride,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2584303/related.json?tty=IN
+2905,2020,418689356.43,sprycel,Sprycel,Dasatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2966,2020,120222573.77,sutent,Sutent,Sunitinib Malate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/616275/related.json?tty=IN
+2985,2020,17063604.91,tabrecta,Tabrecta,Capmatinib Hydrochloride,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d
+2990,2020,100077167.11,tafinlar,Tafinlar,Dabrafenib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1425222/related.json?tty=IN
+2992,2020,793479171.97,tagrisso,Tagrisso,Osimertinib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1721559/related.json?tty=IN
+2999,2020,NA,talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3012,2020,339500199.22,tasigna,Tasigna,Nilotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1804015/related.json?tty=IN
+3023,2020,2816559.88,tazverik,Tazverik,Tazemetostat Hydrobromide,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2274379/related.json?tty=IN
+3025,2020,12942335.15,tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3032,2020,NA,tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3043,2020,128330.18,temodar,Temozolomide,Temozolomide,generic_only_review,unresolved,FALSE,FALSE,NA
+3050,2020,NA,tepmetko,Tepmetko,Tepotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2477104/related.json?tty=IN
+3070,2020,33138478.09,thalomid,Thalomid,Thalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3099,2020,NA,tivdak,Tivdak,Tisotumab Vedotin-Tftv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3200,2020,852092.46,trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3226,2020,30675582.48,tukysa,Tukysa,Tucatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3236,2020,27908351.84,tykerb,Tykerb,Lapatinib Ditosylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/481474/related.json?tty=IN
+3342,2020,1135861.5,vectibix,Vectibix,Panitumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3346,2020,14973142,velcade,Velcade,Bortezomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3353,2020,562138427.02,venclexta,Venclexta,Venetoclax,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3354,2020,8821411.5,venclexta,Venclexta Starting Pack,Venetoclax,generic_only_review,unresolved,FALSE,FALSE,NA
+3394,2020,NA,vijoice,Vijoice,Alpelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3418,2020,7400574.39,vitrakvi,Vitrakvi,Larotrectinib Sulfate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9525f887-a055-4e33-8e92-898d42828cd1
+3476,2020,62640523.79,xalkori,Xalkori,Crizotinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3506,2020,48683550.49,xpovio,Xpovio,Selinexor,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3521,2020,8843491.16,yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3556,2020,371639.01,zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3600,2020,15912118.13,afinitor,Zortress,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+3611,2020,25637314,zydelig,Zydelig,Idelalisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3613,2020,5105688.72,zykadia,Zykadia,Ceritinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3618,2020,NA,zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+60,2021,2395839.26,adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+82,2021,216178594.34,afinitor,Afinitor,Everolimus,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+83,2021,8602849.16,afinitor,Afinitor Disperz,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+117,2021,125219804.23,alecensa,Alecensa,Alectinib HCl,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb
+120,2021,9849598.41,alimta,Alimta,Pemetrexed Disodium,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+141,2021,19416969.7,alunbrig,Alunbrig,Brigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+190,2021,41931023.57,arimidex,Anastrozole,Anastrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+223,2021,4961362.12,arimidex,Arimidex,Anastrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+269,2021,NA,augtyro,Augtyro,Repotrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+282,2021,19162538.59,avastin,Avastin,Bevacizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+322,2021,14992684.51,balversa,Balversa,Erdafitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+330,2021,1567111.83,bavencio,Bavencio,Avelumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+376,2021,9535861.48,casodex,Bicalutamide,Bicalutamide,generic_only_review,unresolved,FALSE,FALSE,NA
+390,2021,2005937.35,blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+395,2021,3209334.35,velcade,Bortezomib*,Bortezomib,generic_only_review,unresolved,FALSE,FALSE,NA
+397,2021,147656079.87,bosulif,Bosulif,Bosutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+399,2021,85249323.4,braftovi,Braftovi,Encorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+417,2021,82575004.94,brukinsa,Brukinsa,Zanubrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+462,2021,774700145.32,calquence,Calquence,Acalabrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+463,2021,NA,calquence,Calquence,Acalabrutinib Maleate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1
+473,2021,102192.19,xeloda,Capecitabine,Capecitabine,generic_only_review,unresolved,FALSE,FALSE,NA
+507,2021,650582.77,casodex,Casodex,Bicalutamide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+529,2021,19072505.49,celebrex,Celebrex,Celecoxib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+530,2021,198318764.98,celebrex,Celecoxib,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+688,2021,NA,copiktra,Copiktra,Duvelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+770,2021,14704061.85,darzalex,Darzalex,Daratumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+771,2021,17798800.86,darzalex faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,unresolved,FALSE,FALSE,NA
+772,2021,NA,sprycel,Dasatinib,Dasatinib,generic_only_review,unresolved,FALSE,FALSE,NA
+899,2021,980323.78,taxotere,Docetaxel,Docetaxel,generic_only_review,unresolved,FALSE,FALSE,NA
+1013,2021,NA,elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1015,2021,NA,celebrex,Elyxyb,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+1042,2021,3350096.01,enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,unresolved,FALSE,FALSE,NA
+1070,2021,NA,epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1079,2021,4928470.5,erbitux,Erbitux,Cetuximab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1131,2021,163146468.57,afinitor,Everolimus,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+1144,2021,1188655.3,exkivity,Exkivity,Mobocertinib Succinate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2570737/related.json?tty=IN
+1172,2021,1950059.32,femara,Femara,Letrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1310,2021,2558955.33,gavreto,Gavreto,Pralsetinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1312,2021,NA,iressa,Gefitinib,Gefitinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1335,2021,106443452.15,gleevec,Gleevec,Imatinib Mesylate,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1472,2021,1891416132.1,ibrance,Ibrance,Palbociclib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1478,2021,89035993.85,iclusig,Iclusig,Ponatinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1364953/related.json?tty=IN
+1487,2021,244799300,gleevec,Imatinib Mesylate,Imatinib Mesylate,generic_only_review,unresolved,FALSE,FALSE,NA
+1488,2021,3150225809.6,imbruvica,Imbruvica,Ibrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1489,2021,NA,imdelltra,Imdelltra,Tarlatamab-Dlle,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1490,2021,8420171.45,imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1571,2021,7349915.32,iressa,Iressa,Gefitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2021,NA,jaypirca,Jaypirca,Pirtobrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2021,NA,jayprica,Jaypirca,Pirtobrutinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1607,2021,NA,jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1652,2021,98297492.46,arzerra,Kesimpta Pen,Ofatumumab,generic_only_review,unresolved,FALSE,FALSE,NA
+1659,2021,68680805.63,keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1682,2021,NA,krazati,Krazati,Adagrasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1688,2021,7637479.66,kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1728,2021,452132406.25,lenvima,Lenvima,Lenvatinib Mesylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e
+1734,2021,22866614.06,femara,Letrozole,Letrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+1772,2021,1897142.02,libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1831,2021,42609600.34,lorbrena,Lorbrena,Lorlatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1853,2021,35800207.46,lumakras,Lumakras,Sotorasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1858,2021,NA,lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1868,2021,426649224.82,lynparza,Lynparza,Olaparib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1872,2021,NA,lytgobi,Lytgobi,Futibatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1912,2021,136778621.81,mekinist,Mekinist,Trametinib Dimethyl Sulfoxide,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1
+2026,2021,808990.23,monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2245,2021,NA,ojemda,Ojemda,Tovorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2284,2021,33651450.79,opdivo,Opdivo,Nivolumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2326,2021,543879.41,eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,unresolved,FALSE,FALSE,NA
+2360,2021,1634736.38,padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,unresolved,FALSE,FALSE,NA
+2384,2021,19119497.91,pemazyre,Pemazyre,Pemigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2386,2021,NA,alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,unresolved,FALSE,FALSE,NA
+2409,2021,6485758.3,perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2446,2021,124059404.14,vijoice,Piqray,Alpelisib,generic_only_review,unresolved,FALSE,FALSE,NA
+2459,2021,327833.4,polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2463,2021,1595079244.8,pomalyst,Pomalyst,Pomalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2679,2021,26343352.67,retevmo,Retevmo,Selpercatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2728,2021,NA,istodax,Romidepsin,Romidepsin,generic_only_review,unresolved,FALSE,FALSE,NA
+2738,2021,9829447.27,rozlytrek,Rozlytrek,Entrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2739,2021,64385480.43,rubraca,Rubraca,Rucaparib Camsylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0295d202-1cfe-7659-e063-6294a90a476e
+2746,2021,287542.8,rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2780,2021,2112303.55,scemblix,Scemblix,Asciminib Hydrochloride,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2584303/related.json?tty=IN
+2905,2021,450220327.97,sprycel,Sprycel,Dasatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2966,2021,96954409.84,sutent,Sutent,Sunitinib Malate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/616275/related.json?tty=IN
+2985,2021,50107244.39,tabrecta,Tabrecta,Capmatinib Hydrochloride,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d
+2990,2021,117905873.26,tafinlar,Tafinlar,Dabrafenib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1425222/related.json?tty=IN
+2992,2021,913265969.7,tagrisso,Tagrisso,Osimertinib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1721559/related.json?tty=IN
+2999,2021,NA,talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3012,2021,352216339.08,tasigna,Tasigna,Nilotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1804015/related.json?tty=IN
+3023,2021,8150727.15,tazverik,Tazverik,Tazemetostat Hydrobromide,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2274379/related.json?tty=IN
+3025,2021,14535133.49,tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3032,2021,NA,tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3043,2021,200881.56,temodar,Temozolomide,Temozolomide,generic_only_review,unresolved,FALSE,FALSE,NA
+3050,2021,5416100.79,tepmetko,Tepmetko,Tepotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2477104/related.json?tty=IN
+3070,2021,28865933.14,thalomid,Thalomid,Thalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3099,2021,NA,tivdak,Tivdak,Tisotumab Vedotin-Tftv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3200,2021,1908219.48,trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3226,2021,81591015.41,tukysa,Tukysa,Tucatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3236,2021,7379675.82,tykerb,Tykerb,Lapatinib Ditosylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/481474/related.json?tty=IN
+3342,2021,2235138.49,vectibix,Vectibix,Panitumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3346,2021,12145291.34,velcade,Velcade,Bortezomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3353,2021,690959199.31,venclexta,Venclexta,Venetoclax,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3354,2021,10174088.04,venclexta,Venclexta Starting Pack,Venetoclax,generic_only_review,unresolved,FALSE,FALSE,NA
+3394,2021,NA,vijoice,Vijoice,Alpelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3418,2021,17432264.68,vitrakvi,Vitrakvi,Larotrectinib Sulfate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9525f887-a055-4e33-8e92-898d42828cd1
+3476,2021,53046546.55,xalkori,Xalkori,Crizotinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3506,2021,69551731.92,xpovio,Xpovio,Selinexor,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3521,2021,9418194.8,yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3556,2021,1211474.78,zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3600,2021,9443154.18,afinitor,Zortress,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+3611,2021,20337087.81,zydelig,Zydelig,Idelalisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3613,2021,4142424.27,zykadia,Zykadia,Ceritinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3618,2021,NA,zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+60,2022,3044765.13,adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+82,2022,100030445.56,afinitor,Afinitor,Everolimus,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+83,2022,6393478.85,afinitor,Afinitor Disperz,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+117,2022,153932232.24,alecensa,Alecensa,Alectinib HCl,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb
+120,2022,7434149.1,alimta,Alimta,Pemetrexed Disodium,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+141,2022,27828145.31,alunbrig,Alunbrig,Brigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+190,2022,40541250.28,arimidex,Anastrozole,Anastrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+223,2022,4272365.06,arimidex,Arimidex,Anastrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+269,2022,NA,augtyro,Augtyro,Repotrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+282,2022,13978174.81,avastin,Avastin,Bevacizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+322,2022,16785720.54,balversa,Balversa,Erdafitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+330,2022,1954833.28,bavencio,Bavencio,Avelumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+376,2022,8404304.49,casodex,Bicalutamide,Bicalutamide,generic_only_review,unresolved,FALSE,FALSE,NA
+390,2022,1327683.35,blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+395,2022,4278055.86,velcade,Bortezomib*,Bortezomib,generic_only_review,unresolved,FALSE,FALSE,NA
+397,2022,170022054.81,bosulif,Bosulif,Bosutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+399,2022,100513429.58,braftovi,Braftovi,Encorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+417,2022,303322612.69,brukinsa,Brukinsa,Zanubrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+462,2022,1028537751.7,calquence,Calquence,Acalabrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+463,2022,164376683.03,calquence,Calquence,Acalabrutinib Maleate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1
+473,2022,25721.68,xeloda,Capecitabine,Capecitabine,generic_only_review,unresolved,FALSE,FALSE,NA
+507,2022,420766.67,casodex,Casodex,Bicalutamide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+529,2022,17364534.02,celebrex,Celebrex,Celecoxib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+530,2022,220616590.73,celebrex,Celecoxib,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+688,2022,6678552.35,copiktra,Copiktra,Duvelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+770,2022,15850767.74,darzalex,Darzalex,Daratumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+771,2022,41953678.12,darzalex faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,unresolved,FALSE,FALSE,NA
+772,2022,NA,sprycel,Dasatinib,Dasatinib,generic_only_review,unresolved,FALSE,FALSE,NA
+899,2022,1209785.78,taxotere,Docetaxel,Docetaxel,generic_only_review,unresolved,FALSE,FALSE,NA
+1013,2022,NA,elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1015,2022,290447.35,celebrex,Elyxyb,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+1042,2022,4311977.29,enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,unresolved,FALSE,FALSE,NA
+1070,2022,NA,epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1079,2022,6811781.05,erbitux,Erbitux,Cetuximab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1131,2022,224623478.15,afinitor,Everolimus,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+1144,2022,9447214.9,exkivity,Exkivity,Mobocertinib Succinate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2570737/related.json?tty=IN
+1172,2022,1556773.47,femara,Femara,Letrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1310,2022,8399604.8,gavreto,Gavreto,Pralsetinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1312,2022,NA,iressa,Gefitinib,Gefitinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1335,2022,90816699.26,gleevec,Gleevec,Imatinib Mesylate,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1472,2022,1948323853.7,ibrance,Ibrance,Palbociclib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1478,2022,100843137.52,iclusig,Iclusig,Ponatinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1364953/related.json?tty=IN
+1487,2022,259177235.46,gleevec,Imatinib Mesylate,Imatinib Mesylate,generic_only_review,unresolved,FALSE,FALSE,NA
+1488,2022,2853910970.4,imbruvica,Imbruvica,Ibrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1489,2022,NA,imdelltra,Imdelltra,Tarlatamab-Dlle,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1490,2022,12360159.75,imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1571,2022,6625714.25,iressa,Iressa,Gefitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2022,NA,jaypirca,Jaypirca,Pirtobrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2022,NA,jayprica,Jaypirca,Pirtobrutinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1607,2022,360507.9,jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1652,2022,233312241.21,arzerra,Kesimpta Pen,Ofatumumab,generic_only_review,unresolved,FALSE,FALSE,NA
+1659,2022,91147954.99,keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1682,2022,NA,krazati,Krazati,Adagrasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1688,2022,11995372.43,kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1728,2022,625976421.39,lenvima,Lenvima,Lenvatinib Mesylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e
+1734,2022,22556627.16,femara,Letrozole,Letrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+1772,2022,2697847.19,libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1831,2022,61934706.24,lorbrena,Lorbrena,Lorlatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1853,2022,123593805.66,lumakras,Lumakras,Sotorasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1858,2022,NA,lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1868,2022,460720287.23,lynparza,Lynparza,Olaparib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1872,2022,NA,lytgobi,Lytgobi,Futibatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1912,2022,159068731.16,mekinist,Mekinist,Trametinib Dimethyl Sulfoxide,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1
+2026,2022,312554.68,monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2245,2022,NA,ojemda,Ojemda,Tovorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2284,2022,43848491.9,opdivo,Opdivo,Nivolumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2326,2022,781540.37,eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,unresolved,FALSE,FALSE,NA
+2360,2022,2790213.72,padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,unresolved,FALSE,FALSE,NA
+2384,2022,25659298.73,pemazyre,Pemazyre,Pemigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2386,2022,1633239.95,alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,unresolved,FALSE,FALSE,NA
+2409,2022,9467576.22,perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2446,2022,122245171.2,vijoice,Piqray,Alpelisib,generic_only_review,unresolved,FALSE,FALSE,NA
+2459,2022,958381.93,polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2463,2022,1743892720.4,pomalyst,Pomalyst,Pomalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2679,2022,44178814.32,retevmo,Retevmo,Selpercatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2728,2022,NA,istodax,Romidepsin,Romidepsin,generic_only_review,unresolved,FALSE,FALSE,NA
+2738,2022,12257994.75,rozlytrek,Rozlytrek,Entrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2739,2022,49037919.24,rubraca,Rubraca,Rucaparib Camsylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0295d202-1cfe-7659-e063-6294a90a476e
+2746,2022,521419.92,rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2780,2022,52486017.53,scemblix,Scemblix,Asciminib Hydrochloride,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2584303/related.json?tty=IN
+2905,2022,500484016.33,sprycel,Sprycel,Dasatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2966,2022,17597961.13,sutent,Sutent,Sunitinib Malate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/616275/related.json?tty=IN
+2985,2022,70283871.62,tabrecta,Tabrecta,Capmatinib Hydrochloride,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d
+2990,2022,137437665.34,tafinlar,Tafinlar,Dabrafenib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1425222/related.json?tty=IN
+2992,2022,1081280466.1,tagrisso,Tagrisso,Osimertinib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1721559/related.json?tty=IN
+2999,2022,NA,talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3012,2022,375995128.36,tasigna,Tasigna,Nilotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1804015/related.json?tty=IN
+3023,2022,14801231.93,tazverik,Tazverik,Tazemetostat Hydrobromide,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2274379/related.json?tty=IN
+3025,2022,24590543.14,tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3032,2022,NA,tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3043,2022,87902.42,temodar,Temozolomide,Temozolomide,generic_only_review,unresolved,FALSE,FALSE,NA
+3050,2022,12150179.76,tepmetko,Tepmetko,Tepotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2477104/related.json?tty=IN
+3070,2022,24535859.18,thalomid,Thalomid,Thalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3099,2022,400835.33,tivdak,Tivdak,Tisotumab Vedotin-Tftv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3200,2022,3041188.84,trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3226,2022,91179471.02,tukysa,Tukysa,Tucatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3236,2022,3455049.01,tykerb,Tykerb,Lapatinib Ditosylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/481474/related.json?tty=IN
+3342,2022,2283142.83,vectibix,Vectibix,Panitumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3346,2022,7664156.35,velcade,Velcade,Bortezomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3353,2022,757567013.05,venclexta,Venclexta,Venetoclax,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3354,2022,10293272.69,venclexta,Venclexta Starting Pack,Venetoclax,generic_only_review,unresolved,FALSE,FALSE,NA
+3394,2022,1894696.84,vijoice,Vijoice,Alpelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3418,2022,22001911.47,vitrakvi,Vitrakvi,Larotrectinib Sulfate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9525f887-a055-4e33-8e92-898d42828cd1
+3476,2022,58588555.25,xalkori,Xalkori,Crizotinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3506,2022,86816590.79,xpovio,Xpovio,Selinexor,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3521,2022,13426360.64,yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3556,2022,1637629.12,zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3600,2022,4223817.04,afinitor,Zortress,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+3611,2022,15120868.08,zydelig,Zydelig,Idelalisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3613,2022,3999308.52,zykadia,Zykadia,Ceritinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3618,2022,823081.43,zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+60,2023,3056725.55,adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+82,2023,29755094.75,afinitor,Afinitor,Everolimus,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+83,2023,5349230.05,afinitor,Afinitor Disperz,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+117,2023,185955638.31,alecensa,Alecensa,Alectinib HCl,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb
+120,2023,2107223.83,alimta,Alimta,Pemetrexed Disodium,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+141,2023,33349882.06,alunbrig,Alunbrig,Brigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+190,2023,44080887,arimidex,Anastrozole,Anastrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+223,2023,3989944.41,arimidex,Arimidex,Anastrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+269,2023,NA,augtyro,Augtyro,Repotrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+282,2023,11937711.54,avastin,Avastin,Bevacizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+322,2023,17690616.55,balversa,Balversa,Erdafitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+330,2023,2230420.99,bavencio,Bavencio,Avelumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+376,2023,7496334.2,casodex,Bicalutamide,Bicalutamide,generic_only_review,unresolved,FALSE,FALSE,NA
+390,2023,1523068.34,blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+395,2023,3999339.79,velcade,Bortezomib*,Bortezomib,generic_only_review,unresolved,FALSE,FALSE,NA
+397,2023,199137491.12,bosulif,Bosulif,Bosutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+399,2023,87193015.83,braftovi,Braftovi,Encorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+417,2023,801426530.79,brukinsa,Brukinsa,Zanubrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+462,2023,59763179.81,calquence,Calquence,Acalabrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+463,2023,1286819830.1,calquence,Calquence,Acalabrutinib Maleate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1
+473,2023,46644.84,xeloda,Capecitabine,Capecitabine,generic_only_review,unresolved,FALSE,FALSE,NA
+507,2023,381413.79,casodex,Casodex,Bicalutamide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+529,2023,16190429.26,celebrex,Celebrex,Celecoxib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+530,2023,198044859.15,celebrex,Celecoxib,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+688,2023,20690439.99,copiktra,Copiktra,Duvelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+770,2023,16069466.68,darzalex,Darzalex,Daratumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+771,2023,69656583.96,darzalex faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,unresolved,FALSE,FALSE,NA
+772,2023,NA,sprycel,Dasatinib,Dasatinib,generic_only_review,unresolved,FALSE,FALSE,NA
+899,2023,1558033.04,taxotere,Docetaxel,Docetaxel,generic_only_review,unresolved,FALSE,FALSE,NA
+1013,2023,NA,elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1015,2023,603807.02,celebrex,Elyxyb,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+1042,2023,10228153.14,enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,unresolved,FALSE,FALSE,NA
+1070,2023,NA,epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1079,2023,6921102.87,erbitux,Erbitux,Cetuximab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1131,2023,240732669.09,afinitor,Everolimus,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+1144,2023,10334173.62,exkivity,Exkivity,Mobocertinib Succinate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2570737/related.json?tty=IN
+1172,2023,1465126.08,femara,Femara,Letrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1310,2023,11030094.05,gavreto,Gavreto,Pralsetinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1312,2023,1098472.39,iressa,Gefitinib,Gefitinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1335,2023,73272881.26,gleevec,Gleevec,Imatinib Mesylate,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1472,2023,2020903604.2,ibrance,Ibrance,Palbociclib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1478,2023,123338680.46,iclusig,Iclusig,Ponatinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1364953/related.json?tty=IN
+1487,2023,210892344.62,gleevec,Imatinib Mesylate,Imatinib Mesylate,generic_only_review,unresolved,FALSE,FALSE,NA
+1488,2023,2371893291.7,imbruvica,Imbruvica,Ibrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1489,2023,NA,imdelltra,Imdelltra,Tarlatamab-Dlle,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1490,2023,24820993.68,imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1571,2023,3529858.32,iressa,Iressa,Gefitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2023,49251882.85,jaypirca,Jaypirca,Pirtobrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2023,49251882.85,jayprica,Jaypirca,Pirtobrutinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1607,2023,1596065.71,jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1652,2023,413095697.23,arzerra,Kesimpta Pen,Ofatumumab,generic_only_review,unresolved,FALSE,FALSE,NA
+1659,2023,116820430.15,keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1682,2023,22747939.36,krazati,Krazati,Adagrasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1688,2023,14131392.33,kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1728,2023,778834823.88,lenvima,Lenvima,Lenvatinib Mesylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e
+1734,2023,26438314.69,femara,Letrozole,Letrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+1772,2023,5887092.45,libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1831,2023,75625414.96,lorbrena,Lorbrena,Lorlatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1853,2023,140234715.5,lumakras,Lumakras,Sotorasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1858,2023,NA,lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1868,2023,487431792.82,lynparza,Lynparza,Olaparib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1872,2023,7249603.19,lytgobi,Lytgobi,Futibatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1912,2023,173398802.16,mekinist,Mekinist,Trametinib Dimethyl Sulfoxide,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1
+2026,2023,1179803.79,monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2245,2023,NA,ojemda,Ojemda,Tovorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2284,2023,51314794.91,opdivo,Opdivo,Nivolumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2326,2023,931586.88,eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,unresolved,FALSE,FALSE,NA
+2360,2023,4437952.03,padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,unresolved,FALSE,FALSE,NA
+2384,2023,26255017.56,pemazyre,Pemazyre,Pemigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2386,2023,2502312.15,alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,unresolved,FALSE,FALSE,NA
+2409,2023,10637425.4,perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2446,2023,138440780.52,vijoice,Piqray,Alpelisib,generic_only_review,unresolved,FALSE,FALSE,NA
+2459,2023,1291223.74,polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2463,2023,1709288465.2,pomalyst,Pomalyst,Pomalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2679,2023,57651229.95,retevmo,Retevmo,Selpercatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2728,2023,NA,istodax,Romidepsin,Romidepsin,generic_only_review,unresolved,FALSE,FALSE,NA
+2738,2023,15596859.47,rozlytrek,Rozlytrek,Entrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2739,2023,43036981.72,rubraca,Rubraca,Rucaparib Camsylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0295d202-1cfe-7659-e063-6294a90a476e
+2746,2023,1309711.81,rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2780,2023,114488116.94,scemblix,Scemblix,Asciminib Hydrochloride,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2584303/related.json?tty=IN
+2905,2023,510233994.6,sprycel,Sprycel,Dasatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2966,2023,7397129.05,sutent,Sutent,Sunitinib Malate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/616275/related.json?tty=IN
+2985,2023,93104406.99,tabrecta,Tabrecta,Capmatinib Hydrochloride,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d
+2990,2023,146891649.98,tafinlar,Tafinlar,Dabrafenib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1425222/related.json?tty=IN
+2992,2023,1231962204,tagrisso,Tagrisso,Osimertinib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1721559/related.json?tty=IN
+2999,2023,NA,talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3012,2023,394675625.23,tasigna,Tasigna,Nilotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1804015/related.json?tty=IN
+3023,2023,18985929.06,tazverik,Tazverik,Tazemetostat Hydrobromide,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2274379/related.json?tty=IN
+3025,2023,28732491.43,tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3032,2023,289558.05,tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3043,2023,70583.69,temodar,Temozolomide,Temozolomide,generic_only_review,unresolved,FALSE,FALSE,NA
+3050,2023,22472803.62,tepmetko,Tepmetko,Tepotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2477104/related.json?tty=IN
+3070,2023,19395778.16,thalomid,Thalomid,Thalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3099,2023,703742.3,tivdak,Tivdak,Tisotumab Vedotin-Tftv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3200,2023,4567680.32,trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3226,2023,102384647.14,tukysa,Tukysa,Tucatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3236,2023,2235760.99,tykerb,Tykerb,Lapatinib Ditosylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/481474/related.json?tty=IN
+3342,2023,3629418.3,vectibix,Vectibix,Panitumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3346,2023,1878201.72,velcade,Velcade,Bortezomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3353,2023,814653974.96,venclexta,Venclexta,Venetoclax,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3354,2023,11230452.55,venclexta,Venclexta Starting Pack,Venetoclax,generic_only_review,unresolved,FALSE,FALSE,NA
+3394,2023,5958633.34,vijoice,Vijoice,Alpelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3418,2023,29548698.96,vitrakvi,Vitrakvi,Larotrectinib Sulfate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9525f887-a055-4e33-8e92-898d42828cd1
+3476,2023,52137022.84,xalkori,Xalkori,Crizotinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3506,2023,85562245.68,xpovio,Xpovio,Selinexor,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3521,2023,13234453.34,yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3556,2023,2435683.89,zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3600,2023,1994087.95,afinitor,Zortress,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+3611,2023,8060774.82,zydelig,Zydelig,Idelalisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3613,2023,4498923.51,zykadia,Zykadia,Ceritinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3618,2023,674925.94,zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+60,2024,3521063.3,adcetris,Adcetris,Brentuximab Vedotin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+82,2024,17726015.48,afinitor,Afinitor,Everolimus,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+83,2024,2791429.97,afinitor,Afinitor Disperz,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+117,2024,246703793.89,alecensa,Alecensa,Alectinib HCl,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb
+120,2024,727804.28,alimta,Alimta,Pemetrexed Disodium,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+141,2024,41887107.13,alunbrig,Alunbrig,Brigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+190,2024,32072892.96,arimidex,Anastrozole,Anastrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+223,2024,3538425.29,arimidex,Arimidex,Anastrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+269,2024,9778948.38,augtyro,Augtyro,Repotrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+282,2024,9033009.17,avastin,Avastin,Bevacizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+322,2024,22675187.94,balversa,Balversa,Erdafitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+330,2024,2045161.22,bavencio,Bavencio,Avelumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+376,2024,6782670.92,casodex,Bicalutamide,Bicalutamide,generic_only_review,unresolved,FALSE,FALSE,NA
+390,2024,1704008.94,blincyto,Blincyto,Blinatumomab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+395,2024,3104837.03,velcade,Bortezomib*,Bortezomib,generic_only_review,unresolved,FALSE,FALSE,NA
+397,2024,235311822.75,bosulif,Bosulif,Bosutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+399,2024,138103680.02,braftovi,Braftovi,Encorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+417,2024,1724363413.8,brukinsa,Brukinsa,Zanubrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+462,2024,564130.23,calquence,Calquence,Acalabrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+463,2024,1701974920.8,calquence,Calquence,Acalabrutinib Maleate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1
+473,2024,34971.84,xeloda,Capecitabine,Capecitabine,generic_only_review,unresolved,FALSE,FALSE,NA
+507,2024,237332.96,casodex,Casodex,Bicalutamide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+529,2024,13756065.49,celebrex,Celebrex,Celecoxib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+530,2024,164709869,celebrex,Celecoxib,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+688,2024,31372840.03,copiktra,Copiktra,Duvelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+770,2024,18004961.67,darzalex,Darzalex,Daratumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+771,2024,102716642.36,darzalex faspro,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,brand_only_review,unresolved,FALSE,FALSE,NA
+772,2024,50195100.38,sprycel,Dasatinib,Dasatinib,generic_only_review,unresolved,FALSE,FALSE,NA
+899,2024,1247440.75,taxotere,Docetaxel,Docetaxel,generic_only_review,unresolved,FALSE,FALSE,NA
+1013,2024,413065.16,elrexfio,Elrexfio,Elranatamab-Bcmm,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1015,2024,1713049.85,celebrex,Elyxyb,Celecoxib,generic_only_review,unresolved,FALSE,FALSE,NA
+1042,2024,10639778.63,enhertu,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,brand_only_review,unresolved,FALSE,FALSE,NA
+1070,2024,1185684.42,epkinly,Epkinly,Epcoritamab-Bysp,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1079,2024,6684950.61,erbitux,Erbitux,Cetuximab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1131,2024,143489366.22,afinitor,Everolimus,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+1144,2024,1242284.94,exkivity,Exkivity,Mobocertinib Succinate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2570737/related.json?tty=IN
+1172,2024,1310720.43,femara,Femara,Letrozole,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1310,2024,14904520.03,gavreto,Gavreto,Pralsetinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1312,2024,2485233.46,iressa,Gefitinib,Gefitinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1335,2024,62511154.21,gleevec,Gleevec,Imatinib Mesylate,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1472,2024,2035022061.3,ibrance,Ibrance,Palbociclib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1478,2024,159531148.73,iclusig,Iclusig,Ponatinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1364953/related.json?tty=IN
+1487,2024,156909422.99,gleevec,Imatinib Mesylate,Imatinib Mesylate,generic_only_review,unresolved,FALSE,FALSE,NA
+1488,2024,2266252031.7,imbruvica,Imbruvica,Ibrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1489,2024,483436.18,imdelltra,Imdelltra,Tarlatamab-Dlle,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1490,2024,26299907.1,imfinzi,Imfinzi,Durvalumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1571,2024,1334380.37,iressa,Iressa,Gefitinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2024,200562025.4,jaypirca,Jaypirca,Pirtobrutinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1606,2024,200562025.4,jayprica,Jaypirca,Pirtobrutinib,generic_only_review,unresolved,FALSE,FALSE,NA
+1607,2024,3124278.13,jemperli,Jemperli,Dostarlimab-Gxly,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1652,2024,582607939.91,arzerra,Kesimpta Pen,Ofatumumab,generic_only_review,unresolved,FALSE,FALSE,NA
+1659,2024,140055039.83,keytruda,Keytruda,Pembrolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1682,2024,69712635.09,krazati,Krazati,Adagrasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1688,2024,17709545.35,kyprolis,Kyprolis,Carfilzomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1728,2024,875642918.93,lenvima,Lenvima,Lenvatinib Mesylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e
+1734,2024,19192674.67,femara,Letrozole,Letrozole,generic_only_review,unresolved,FALSE,FALSE,NA
+1772,2024,12570559.13,libtayo,Libtayo,Cemiplimab-Rwlc,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1831,2024,116734265.2,lorbrena,Lorbrena,Lorlatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1853,2024,153620120.69,lumakras,Lumakras,Sotorasib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1858,2024,212983.04,lunsumio,Lunsumio,Mosunetuzumab-Axgb,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1868,2024,593929897.65,lynparza,Lynparza,Olaparib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1872,2024,21835059.74,lytgobi,Lytgobi,Futibatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+1912,2024,207005040.79,mekinist,Mekinist,Trametinib Dimethyl Sulfoxide,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1
+2026,2024,1036223.3,monjuvi,Monjuvi,Tafasitamab-Cxix,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2245,2024,704813.14,ojemda,Ojemda,Tovorafenib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2284,2024,50289570.25,opdivo,Opdivo,Nivolumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2326,2024,943032.07,eloxatin,Oxaliplatin,Oxaliplatin,generic_only_review,unresolved,FALSE,FALSE,NA
+2360,2024,9438057.92,padcev,Padcev,Enfortumab Vedotin-Ejfv,brand_only_review,unresolved,FALSE,FALSE,NA
+2384,2024,29532056.93,pemazyre,Pemazyre,Pemigatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2386,2024,2363306.43,alimta,Pemetrexed Disodium,Pemetrexed Disodium,generic_only_review,unresolved,FALSE,FALSE,NA
+2409,2024,10407108.31,perjeta,Perjeta,Pertuzumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2446,2024,109761431.63,vijoice,Piqray,Alpelisib,generic_only_review,unresolved,FALSE,FALSE,NA
+2459,2024,3788411.75,polivy,Polivy,Polatuzumab Vedotin-Piiq,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2463,2024,2150231814.6,pomalyst,Pomalyst,Pomalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2679,2024,84887654.49,retevmo,Retevmo,Selpercatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2728,2024,386131.7,istodax,Romidepsin,Romidepsin,generic_only_review,unresolved,FALSE,FALSE,NA
+2738,2024,19076487.35,rozlytrek,Rozlytrek,Entrectinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2739,2024,31510915.91,rubraca,Rubraca,Rucaparib Camsylate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0295d202-1cfe-7659-e063-6294a90a476e
+2746,2024,3046904.31,rybrevant,Rybrevant,Amivantamab-Vmjw,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2780,2024,197186980,scemblix,Scemblix,Asciminib Hydrochloride,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2584303/related.json?tty=IN
+2905,2024,518330507.46,sprycel,Sprycel,Dasatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+2966,2024,4619328.2,sutent,Sutent,Sunitinib Malate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/616275/related.json?tty=IN
+2985,2024,124105409.21,tabrecta,Tabrecta,Capmatinib Hydrochloride,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d
+2990,2024,173893215.25,tafinlar,Tafinlar,Dabrafenib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1425222/related.json?tty=IN
+2992,2024,1627109177.4,tagrisso,Tagrisso,Osimertinib Mesylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1721559/related.json?tty=IN
+2999,2024,312905.06,talvey,Talvey,Talquetamab-Tgvs,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3012,2024,426961765.33,tasigna,Tasigna,Nilotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/1804015/related.json?tty=IN
+3023,2024,25134061.83,tazverik,Tazverik,Tazemetostat Hydrobromide,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2274379/related.json?tty=IN
+3025,2024,22975154.72,tecentriq,Tecentriq,Atezolizumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3032,2024,966086.91,tecvayli,Tecvayli,Teclistamab-Cqyv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3043,2024,39088.41,temodar,Temozolomide,Temozolomide,generic_only_review,unresolved,FALSE,FALSE,NA
+3050,2024,40566269.43,tepmetko,Tepmetko,Tepotinib HCl,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/2477104/related.json?tty=IN
+3070,2024,19753379.84,thalomid,Thalomid,Thalidomide,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3099,2024,1129745.91,tivdak,Tivdak,Tisotumab Vedotin-Tftv,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3200,2024,6223469.74,trodelvy,Trodelvy,Sacituzumab Govitecan-Hziy,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3226,2024,139353829.59,tukysa,Tukysa,Tucatinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3236,2024,2730662.94,tykerb,Tykerb,Lapatinib Ditosylate,brand_only_review,rxnorm_exact_shared_single_IN,TRUE,FALSE,https://rxnav.nlm.nih.gov/REST/rxcui/481474/related.json?tty=IN
+3342,2024,4178523.89,vectibix,Vectibix,Panitumumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3346,2024,669922.7,velcade,Velcade,Bortezomib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3353,2024,941720712.9,venclexta,Venclexta,Venetoclax,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3354,2024,14240446.4,venclexta,Venclexta Starting Pack,Venetoclax,generic_only_review,unresolved,FALSE,FALSE,NA
+3394,2024,8536782.45,vijoice,Vijoice,Alpelisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3418,2024,40667722.5,vitrakvi,Vitrakvi,Larotrectinib Sulfate,brand_only_review,label_same_active_moiety,TRUE,FALSE,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9525f887-a055-4e33-8e92-898d42828cd1
+3476,2024,58875149.57,xalkori,Xalkori,Crizotinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3506,2024,98217996.64,xpovio,Xpovio,Selinexor,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3521,2024,12091035.96,yervoy,Yervoy,Ipilimumab,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3556,2024,2569967.24,zepzelca,Zepzelca,Lurbinectedin,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3600,2024,1366474.06,afinitor,Zortress,Everolimus,generic_only_review,unresolved,FALSE,FALSE,NA
+3611,2024,4386598.57,zydelig,Zydelig,Idelalisib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3613,2024,4551744.79,zykadia,Zykadia,Ceritinib,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA
+3618,2024,288057.93,zynlonta,Zynlonta,Loncastuximab Tesirine-Lpyl,brand_and_generic_exact,exact_brand_ingredient,TRUE,FALSE,NA

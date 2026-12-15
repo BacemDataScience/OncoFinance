@@ -1,0 +1,7 @@
+file,md5
+audit/input_manifest.csv,dff342f2b615a5ef77cb1792b24a8897
+audit/stage_status.csv,b2c389fbd455615a772be61d5849c4c8
+tables/F18_product_decomposition.csv,f79da1f047dcf235956d0666e4859631
+tables/F18_decomposition_summary.csv,51730f41f6cf77dde4986da34264ffcd
+tables/F20_exploratory_conversion_models.csv,84229daf5077d5ad65020a296b420c7f
+tables/F17_landmark_estimates.csv,47add0466090f5d439a8166a2d572ddf

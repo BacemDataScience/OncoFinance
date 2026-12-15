@@ -1,0 +1,11 @@
+gate,passed,requirement
+FDA three tables extracted,TRUE,"Verify counts, date definitions, cohort history and official general AA crosscheck"
+FDA Other table retrieved,TRUE,Audit schedule/formulation and unusual indications
+Other records resolved by author review,FALSE,"Document decisions; if new indications are required, amend code before reporting"
+CMS Part D acquired and schema checked,TRUE,Verify hash and 2024 release; no secondary substitute
+At least one product-year financial observation,TRUE,Coverage must be reported; missing is not zero
+Every candidate linkage reviewed,FALSE,"Review exact, ambiguous, generic-only and unmatched candidates"
+All cohort biomarkers reviewed,FALSE,Independent indication-level biomarker annotation
+Independent source/cohort completeness review signed,FALSE,"Document ethics, literature novelty, all product histories and CRediT"
+Prediction protocol and validation,FALSE,"Optional; separate design required, do not claim AI results"
+Publication readiness,FALSE,Always FALSE in this draft pipeline; author and journal checks are external

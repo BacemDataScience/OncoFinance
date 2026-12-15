@@ -1,0 +1,33 @@
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26340)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8  LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8 LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] zip_3.0.2       writexl_2.0.1   broom_1.0.13    survival_3.8-13 scales_1.4.0    digest_0.6.39  
+ [7] jsonlite_2.0.0  httr2_1.3.0     xml2_1.6.0      rvest_1.0.5     tibble_3.3.1    stringr_1.6.0  
+[13] purrr_1.2.2     patchwork_1.3.2 ggplot2_4.0.5   tidyr_1.3.2     dplyr_1.2.1     readr_2.2.0    
+
+loaded via a namespace (and not attached):
+ [1] sandwich_3.1-3     utf8_1.2.6         generics_0.1.4     stringi_1.8.9      lattice_0.23-1    
+ [6] hms_1.1.4          magrittr_2.0.5     grid_4.6.2         RColorBrewer_1.1-3 Matrix_1.7-7      
+[11] backports_1.5.1    httr_1.4.9         selectr_0.8-1      viridisLite_0.4.3  textshaping_1.1.0 
+[16] cli_3.6.6          rlang_1.3.0        crayon_1.5.3       bit64_4.8.6        splines_4.6.2     
+[21] withr_3.0.3        otel_0.3.0         tools_4.6.2        parallel_4.6.2     tzdb_0.5.0        
+[26] curl_8.2.0         vctrs_0.7.3        R6_2.6.1           zoo_1.9-1          lifecycle_1.0.5   
+[31] bit_4.6.0          vroom_1.7.1        ragg_1.5.2         pkgconfig_2.0.3    pillar_1.11.1     
+[36] gtable_0.3.6       glue_1.8.1         systemfonts_1.3.5  tidyselect_1.2.1   rstudioapi_0.19.0 
+[41] farver_2.1.2       labeling_0.4.3     compiler_4.6.2     S7_1.0.1          

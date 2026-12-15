@@ -1,0 +1,4 @@
+indication_id,indication,approval_date,resolution_date,event,source_url
+f98fc64f9fb82d2da369de99e7f2de2e5078314ba0d6915e54c50d4cacf5a0de,Chronic lymphocytic leukemia after at least one prior therapy,2014-02-12,2014-07-28,1,https://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals
+77614f6130ecc497a0bb4500fa62377248cb2592dfd22ea7f076b5eebafe4668,Adult patients with mantle cell lymphoma (MCL) who have received at least one prior therapy,2013-11-13,2023-05-18,2,https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals
+2291fabdc19198be4832bfdb139a176a61ba1ca99c39bae6a6a670d6a546d2ca,Adult patients with marginal zone lymphoma (MZL) who require systemic therapy and have received at least one prior anti-CD20-based therapy,2017-01-18,2023-05-18,2,https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals

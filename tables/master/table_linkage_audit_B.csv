@@ -1,0 +1,4 @@
+rule,reviewed,accept,candidate_rows
+brand_and_generic_exact,FALSE,FALSE,40
+brand_only_review,FALSE,FALSE,5
+generic_only_review,FALSE,FALSE,12

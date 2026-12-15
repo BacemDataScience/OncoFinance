@@ -1,0 +1,286 @@
+part,cms_row,brand,generic,brand_key,generic_key,billing_code,year,spend_raw,spend,claims,beneficiaries,spend_state
+B,63,Lemtrada,Alemtuzumab,lemtrada,alemtuzumab,J0202,2020,12586313.44,12586313.44,603,148,observed
+B,204,Elrexfio,Elranatamab-Bcmm,elrexfio,elranatamab bcmm,J1323,2020,,NA,NA,NA,missing_or_suppressed
+B,383,Talvey,Talquetamab-Tgvs,talvey,talquetamab tgvs,J3055,2020,,NA,NA,NA,missing_or_suppressed
+B,507,Everolimus*,Everolimus*,everolimus,everolimus,J7527,2020,49992465.41,49992465.41,19445,2324,observed
+B,525,Capecitabine*,Capecitabine*,capecitabine,capecitabine,J8522,2020,,NA,NA,NA,missing_or_suppressed
+B,532,Temodar (J8700)*,Temozolomide*,temodar j8700,temozolomide,J8700,2020,6020113.49,6020113.49,24484,5769,observed
+B,537,Tecentriq,Atezolizumab,tecentriq,atezolizumab,J9022,2020,624194083.9,624194083.9,71233,12416,observed
+B,538,Bavencio,Avelumab,bavencio,avelumab,J9023,2020,44264264.61,44264264.61,5983,755,observed
+B,540,Clofarabine*,Clofarabine*,clofarabine,clofarabine,J9027,2020,146340.5,146340.5,50,NA,observed
+B,543,Beleodaq,Belinostat,beleodaq,belinostat,J9032,2020,8653903.18,8653903.18,1026,67,observed
+B,546,Avastin,Bevacizumab,avastin,bevacizumab,J9035,2020,680666967.4,680666967.4,679670,174190,observed
+B,548,Blincyto,Blinatumomab,blincyto,blinatumomab,J9039,2020,24174501.09,24174501.09,1607,165,observed
+B,550,Bortezomib (J9041)*,Bortezomib*,bortezomib j9041,bortezomib,J9041,2020,381250143,381250143,241147,18055,observed
+B,551,Adcetris,Brentuximab Vedotin,adcetris,brentuximab vedotin,J9042,2020,161368351.2,161368351.2,7856,1701,observed
+B,554,Kyprolis,Carfilzomib,kyprolis,carfilzomib,J9047,2020,293479656,293479656,89770,5963,observed
+B,555,Bortezomib (J9049),Bortezomib,bortezomib j9049,bortezomib,J9049,2020,,NA,NA,NA,missing_or_suppressed
+B,557,Erbitux,Cetuximab,erbitux,cetuximab,J9055,2020,144722195.6,144722195.6,36742,4430,observed
+B,560,Rybrevant,Amivantamab-Vmjw,rybrevant,amivantamab vmjw,J9061,2020,,NA,NA,NA,missing_or_suppressed
+B,561,Elahere,Mirvetuximab Soravtansine-Gynx,elahere,mirvetuximab soravtansine gynx,J9063,2020,,NA,NA,NA,missing_or_suppressed
+B,567,Libtayo,Cemiplimab-Rwlc,libtayo,cemiplimab rwlc,J9119,2020,155476304.9,155476304.9,15748,2442,observed
+B,570,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,J9144,2020,,NA,NA,NA,missing_or_suppressed
+B,571,Darzalex,Daratumumab,darzalex,daratumumab,J9145,2020,837409111.1,837409111.1,124494,12779,observed
+B,575,Docetaxel*,Docetaxel*,docetaxel,docetaxel,J9171,2020,10346424.32,10346424.32,102115,25341,observed
+B,576,Imfinzi,Durvalumab,imfinzi,durvalumab,J9173,2020,505845757.8,505845757.8,76248,9161,observed
+B,578,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,J9177,2020,63345399.9,63345399.9,6246,890,observed
+B,582,Fludarabine Phosphate,Fludarabine Phosphate,fludarabine phosphate,fludarabine phosphate,J9185,2020,28361.52,28361.52,453,99,observed
+B,588,Mylotarg,Gemtuzumab Ozogamicin,mylotarg,gemtuzumab ozogamicin,J9203,2020,3602963.13,3602963.13,274,111,observed
+B,591,Camptosar*,Irinotecan HCL*,camptosar,irinotecan hcl,J9206,2020,1970760.82,1970760.82,56071,8255,observed
+B,597,Zepzelca,Lurbinectedin,zepzelca,lurbinectedin,J9223,2020,,NA,NA,NA,missing_or_suppressed
+B,599,Yervoy,Ipilimumab,yervoy,ipilimumab,J9228,2020,366039293.3,366039293.3,17600,6929,observed
+B,604,Arranon*,Nelarabine*,arranon,nelarabine,J9261,2020,541497.09,541497.09,68,15,observed
+B,605,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,J9263,2020,3323009.08,3323009.08,74411,13962,observed
+B,611,Keytruda,Pembrolizumab,keytruda,pembrolizumab,J9271,2020,3501098225,3501098225,355708,58703,observed
+B,612,Jemperli,Dostarlimab-Gxly,jemperli,dostarlimab gxly,J9272,2020,,NA,NA,NA,missing_or_suppressed
+B,613,Tivdak,TIsotumab Vedotin-Tftv,tivdak,tisotumab vedotin tftv,J9273,2020,,NA,NA,NA,missing_or_suppressed
+B,617,Columvi,Glofitamab-Gxbm,columvi,glofitamab gxbm,J9286,2020,,NA,NA,NA,missing_or_suppressed
+B,620,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,J9297,2020,,NA,NA,NA,missing_or_suppressed
+B,622,Opdivo,Nivolumab,opdivo,nivolumab,J9299,2020,1586651124,1586651124,175305,25355,observed
+B,624,Vectibix,Panitumumab,vectibix,panitumumab,J9303,2020,100556796.2,100556796.2,18483,2686,observed
+B,626,Alimta*,Pemetrexed Disodium*,alimta,pemetrexed disodium,J9305,2020,498510122.7,498510122.7,83820,18520,observed
+B,627,Perjeta,Pertuzumab,perjeta,pertuzumab,J9306,2020,303275857.8,303275857.8,56004,7710,observed
+B,628,Folotyn*,Pralatrexate*,folotyn,pralatrexate,J9307,2020,21673584.68,21673584.68,1553,153,observed
+B,630,Polivy,Polatuzumab Vedotin-Piiq,polivy,polatuzumab vedotin piiq,J9309,2020,48096602.14,48096602.14,2685,823,observed
+B,635,Trodelvy,Sacituzumab Govitecan-Hziy,trodelvy,sacituzumab govitecan hziy,J9317,2020,,NA,NA,NA,missing_or_suppressed
+B,636,Istodax*,Romidepsin*,istodax,romidepsin,J9319,2020,,NA,NA,NA,missing_or_suppressed
+B,637,Epkinly,Epcoritamab-Bysp,epkinly,epcoritamab bysp,J9321,2020,,NA,NA,NA,missing_or_suppressed
+B,639,Temodar (J9328),Temozolomide,temodar j9328,temozolomide,J9328,2020,1015270.9,1015270.9,321,17,observed
+B,646,Zynyz,Retifanlimab-Dlwr,zynyz,retifanlimab dlwr,J9345,2020,,NA,NA,NA,missing_or_suppressed
+B,648,Monjuvi,Tafasitamab-Cxix,monjuvi,tafasitamab cxix,J9349,2020,,NA,NA,NA,missing_or_suppressed
+B,649,Lunsumio,Mosunetuzumab-Axgb,lunsumio,mosunetuzumab axgb,J9350,2020,,NA,NA,NA,missing_or_suppressed
+B,657,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,J9358,2020,37181509.47,37181509.47,4188,864,observed
+B,658,Zynlonta,Loncastuximab Tesirine-Lpyl,zynlonta,loncastuximab tesirine lpyl,J9359,2020,,NA,NA,NA,missing_or_suppressed
+B,661,Tecvayli,Teclistamab-Cqyv,tecvayli,teclistamab cqyv,J9380,2020,,NA,NA,NA,missing_or_suppressed
+B,676,Yescarta,Axicabtagene Ciloleucel,yescarta,axicabtagene ciloleucel,Q2041,2020,,NA,NA,NA,missing_or_suppressed
+B,677,Kymriah,Tisagenlecleucel,kymriah,tisagenlecleucel,Q2042,2020,14582027.5,14582027.5,34,34,observed
+B,679,Doxil*,Doxorubicin HCL Peg-Liposomal*,doxil,doxorubicin hcl peg liposomal,Q2050,2020,46185364.51,46185364.51,25690,7133,observed
+B,680,Breyanzi,LIsocabtagene Maraleucel,breyanzi,lisocabtagene maraleucel,Q2054,2020,,NA,NA,NA,missing_or_suppressed
+B,63,Lemtrada,Alemtuzumab,lemtrada,alemtuzumab,J0202,2021,5626185.55,5626185.55,285,89,observed
+B,204,Elrexfio,Elranatamab-Bcmm,elrexfio,elranatamab bcmm,J1323,2021,,NA,NA,NA,missing_or_suppressed
+B,383,Talvey,Talquetamab-Tgvs,talvey,talquetamab tgvs,J3055,2021,,NA,NA,NA,missing_or_suppressed
+B,507,Everolimus*,Everolimus*,everolimus,everolimus,J7527,2021,36869429.97,36869429.97,20383,2445,observed
+B,525,Capecitabine*,Capecitabine*,capecitabine,capecitabine,J8522,2021,,NA,NA,NA,missing_or_suppressed
+B,532,Temodar (J8700)*,Temozolomide*,temodar j8700,temozolomide,J8700,2021,3749179.75,3749179.75,25502,5465,observed
+B,537,Tecentriq,Atezolizumab,tecentriq,atezolizumab,J9022,2021,656074898.5,656074898.5,73736,12580,observed
+B,538,Bavencio,Avelumab,bavencio,avelumab,J9023,2021,79095180.38,79095180.38,11473,1323,observed
+B,540,Clofarabine*,Clofarabine*,clofarabine,clofarabine,J9027,2021,62602.7,62602.7,14,NA,observed
+B,543,Beleodaq,Belinostat,beleodaq,belinostat,J9032,2021,5459426.13,5459426.13,666,44,observed
+B,546,Avastin,Bevacizumab,avastin,bevacizumab,J9035,2021,369311857.9,369311857.9,608841,154678,observed
+B,548,Blincyto,Blinatumomab,blincyto,blinatumomab,J9039,2021,27936546.8,27936546.8,1656,176,observed
+B,550,Bortezomib (J9041)*,Bortezomib*,bortezomib j9041,bortezomib,J9041,2021,362797565.8,362797565.8,232184,17267,observed
+B,551,Adcetris,Brentuximab Vedotin,adcetris,brentuximab vedotin,J9042,2021,164383359.6,164383359.6,7501,1660,observed
+B,554,Kyprolis,Carfilzomib,kyprolis,carfilzomib,J9047,2021,308197166.7,308197166.7,84367,5799,observed
+B,555,Bortezomib (J9049),Bortezomib,bortezomib j9049,bortezomib,J9049,2021,,NA,NA,NA,missing_or_suppressed
+B,557,Erbitux,Cetuximab,erbitux,cetuximab,J9055,2021,138532657.5,138532657.5,33710,3960,observed
+B,560,Rybrevant,Amivantamab-Vmjw,rybrevant,amivantamab vmjw,J9061,2021,,NA,NA,NA,missing_or_suppressed
+B,561,Elahere,Mirvetuximab Soravtansine-Gynx,elahere,mirvetuximab soravtansine gynx,J9063,2021,,NA,NA,NA,missing_or_suppressed
+B,567,Libtayo,Cemiplimab-Rwlc,libtayo,cemiplimab rwlc,J9119,2021,179470040.9,179470040.9,17945,2704,observed
+B,570,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,J9144,2021,1046702030,1046702030,121256,12490,observed
+B,571,Darzalex,Daratumumab,darzalex,daratumumab,J9145,2021,478628176.1,478628176.1,70318,8083,observed
+B,575,Docetaxel*,Docetaxel*,docetaxel,docetaxel,J9171,2021,2777172.22,2777172.22,42446,9834,observed
+B,576,Imfinzi,Durvalumab,imfinzi,durvalumab,J9173,2021,453544571.6,453544571.6,64340,9073,observed
+B,578,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,J9177,2021,154355577.1,154355577.1,14703,1664,observed
+B,582,Fludarabine Phosphate,Fludarabine Phosphate,fludarabine phosphate,fludarabine phosphate,J9185,2021,50329.41,50329.41,521,112,observed
+B,588,Mylotarg,Gemtuzumab Ozogamicin,mylotarg,gemtuzumab ozogamicin,J9203,2021,2808759.73,2808759.73,257,118,observed
+B,591,Camptosar*,Irinotecan HCL*,camptosar,irinotecan hcl,J9206,2021,1725327.38,1725327.38,51729,7718,observed
+B,597,Zepzelca,Lurbinectedin,zepzelca,lurbinectedin,J9223,2021,88260767.99,88260767.99,6975,1878,observed
+B,599,Yervoy,Ipilimumab,yervoy,ipilimumab,J9228,2021,408091302.7,408091302.7,20802,7687,observed
+B,604,Arranon*,Nelarabine*,arranon,nelarabine,J9261,2021,563198.97,563198.97,89,15,observed
+B,605,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,J9263,2021,2567585.38,2567585.38,70127,13363,observed
+B,611,Keytruda,Pembrolizumab,keytruda,pembrolizumab,J9271,2021,3966530837,3966530837,373954,62830,observed
+B,612,Jemperli,Dostarlimab-Gxly,jemperli,dostarlimab gxly,J9272,2021,,NA,NA,NA,missing_or_suppressed
+B,613,Tivdak,TIsotumab Vedotin-Tftv,tivdak,tisotumab vedotin tftv,J9273,2021,,NA,NA,NA,missing_or_suppressed
+B,617,Columvi,Glofitamab-Gxbm,columvi,glofitamab gxbm,J9286,2021,,NA,NA,NA,missing_or_suppressed
+B,620,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,J9297,2021,,NA,NA,NA,missing_or_suppressed
+B,622,Opdivo,Nivolumab,opdivo,nivolumab,J9299,2021,1573611853,1573611853,173365,25426,observed
+B,624,Vectibix,Panitumumab,vectibix,panitumumab,J9303,2021,100065715.7,100065715.7,17571,2525,observed
+B,626,Alimta*,Pemetrexed Disodium*,alimta,pemetrexed disodium,J9305,2021,477381476.1,477381476.1,78939,17337,observed
+B,627,Perjeta,Pertuzumab,perjeta,pertuzumab,J9306,2021,299033794.1,299033794.1,53085,7456,observed
+B,628,Folotyn*,Pralatrexate*,folotyn,pralatrexate,J9307,2021,21749113.36,21749113.36,1457,155,observed
+B,630,Polivy,Polatuzumab Vedotin-Piiq,polivy,polatuzumab vedotin piiq,J9309,2021,42318868.11,42318868.11,2480,824,observed
+B,635,Trodelvy,Sacituzumab Govitecan-Hziy,trodelvy,sacituzumab govitecan hziy,J9317,2021,96029680.51,96029680.51,10881,1376,observed
+B,636,Istodax*,Romidepsin*,istodax,romidepsin,J9319,2021,6417223.04,6417223.04,774,190,observed
+B,637,Epkinly,Epcoritamab-Bysp,epkinly,epcoritamab bysp,J9321,2021,,NA,NA,NA,missing_or_suppressed
+B,639,Temodar (J9328),Temozolomide,temodar j9328,temozolomide,J9328,2021,878178.09,878178.09,289,20,observed
+B,646,Zynyz,Retifanlimab-Dlwr,zynyz,retifanlimab dlwr,J9345,2021,,NA,NA,NA,missing_or_suppressed
+B,648,Monjuvi,Tafasitamab-Cxix,monjuvi,tafasitamab cxix,J9349,2021,32609272.19,32609272.19,4864,565,observed
+B,649,Lunsumio,Mosunetuzumab-Axgb,lunsumio,mosunetuzumab axgb,J9350,2021,,NA,NA,NA,missing_or_suppressed
+B,657,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,J9358,2021,109118974.4,109118974.4,11566,1904,observed
+B,658,Zynlonta,Loncastuximab Tesirine-Lpyl,zynlonta,loncastuximab tesirine lpyl,J9359,2021,,NA,NA,NA,missing_or_suppressed
+B,661,Tecvayli,Teclistamab-Cqyv,tecvayli,teclistamab cqyv,J9380,2021,,NA,NA,NA,missing_or_suppressed
+B,676,Yescarta,Axicabtagene Ciloleucel,yescarta,axicabtagene ciloleucel,Q2041,2021,5913470,5913470,16,16,observed
+B,677,Kymriah,Tisagenlecleucel,kymriah,tisagenlecleucel,Q2042,2021,10889993.06,10889993.06,27,27,observed
+B,679,Doxil*,Doxorubicin HCL Peg-Liposomal*,doxil,doxorubicin hcl peg liposomal,Q2050,2021,39771237.14,39771237.14,24909,6898,observed
+B,680,Breyanzi,LIsocabtagene Maraleucel,breyanzi,lisocabtagene maraleucel,Q2054,2021,,NA,NA,NA,missing_or_suppressed
+B,63,Lemtrada,Alemtuzumab,lemtrada,alemtuzumab,J0202,2022,4021632.43,4021632.43,237,53,observed
+B,204,Elrexfio,Elranatamab-Bcmm,elrexfio,elranatamab bcmm,J1323,2022,,NA,NA,NA,missing_or_suppressed
+B,383,Talvey,Talquetamab-Tgvs,talvey,talquetamab tgvs,J3055,2022,,NA,NA,NA,missing_or_suppressed
+B,507,Everolimus*,Everolimus*,everolimus,everolimus,J7527,2022,27357914.57,27357914.57,21083,2419,observed
+B,525,Capecitabine*,Capecitabine*,capecitabine,capecitabine,J8522,2022,,NA,NA,NA,missing_or_suppressed
+B,532,Temodar (J8700)*,Temozolomide*,temodar j8700,temozolomide,J8700,2022,2396763.38,2396763.38,26419,5447,observed
+B,537,Tecentriq,Atezolizumab,tecentriq,atezolizumab,J9022,2022,777758574.6,777758574.6,77721,12812,observed
+B,538,Bavencio,Avelumab,bavencio,avelumab,J9023,2022,111862814.6,111862814.6,14878,1591,observed
+B,540,Clofarabine*,Clofarabine*,clofarabine,clofarabine,J9027,2022,71036.52,71036.52,19,NA,observed
+B,543,Beleodaq,Belinostat,beleodaq,belinostat,J9032,2022,9011479.98,9011479.98,965,54,observed
+B,546,Avastin,Bevacizumab,avastin,bevacizumab,J9035,2022,252453961.6,252453961.6,537232,140895,observed
+B,548,Blincyto,Blinatumomab,blincyto,blinatumomab,J9039,2022,34078268.71,34078268.71,1663,194,observed
+B,550,Bortezomib (J9041)*,Bortezomib*,bortezomib j9041,bortezomib,J9041,2022,306458971.9,306458971.9,204399,15807,observed
+B,551,Adcetris,Brentuximab Vedotin,adcetris,brentuximab vedotin,J9042,2022,186209798.7,186209798.7,7286,1569,observed
+B,554,Kyprolis,Carfilzomib,kyprolis,carfilzomib,J9047,2022,366748276.1,366748276.1,85258,5990,observed
+B,555,Bortezomib (J9049),Bortezomib,bortezomib j9049,bortezomib,J9049,2022,,NA,NA,NA,missing_or_suppressed
+B,557,Erbitux,Cetuximab,erbitux,cetuximab,J9055,2022,153951938.5,153951938.5,32364,3695,observed
+B,560,Rybrevant,Amivantamab-Vmjw,rybrevant,amivantamab vmjw,J9061,2022,20437822.48,20437822.48,2121,237,observed
+B,561,Elahere,Mirvetuximab Soravtansine-Gynx,elahere,mirvetuximab soravtansine gynx,J9063,2022,,NA,NA,NA,missing_or_suppressed
+B,567,Libtayo,Cemiplimab-Rwlc,libtayo,cemiplimab rwlc,J9119,2022,203832303.9,203832303.9,20727,3187,observed
+B,570,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,J9144,2022,1576370371,1576370371,182181,17976,observed
+B,571,Darzalex,Daratumumab,darzalex,daratumumab,J9145,2022,318319113.2,318319113.2,43743,4961,observed
+B,575,Docetaxel*,Docetaxel*,docetaxel,docetaxel,J9171,2022,2051203.09,2051203.09,39757,9375,observed
+B,576,Imfinzi,Durvalumab,imfinzi,durvalumab,J9173,2022,562741220.7,562741220.7,64254,10517,observed
+B,578,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,J9177,2022,189323880.1,189323880.1,17420,1910,observed
+B,582,Fludarabine Phosphate,Fludarabine Phosphate,fludarabine phosphate,fludarabine phosphate,J9185,2022,50289.06,50289.06,530,151,observed
+B,588,Mylotarg,Gemtuzumab Ozogamicin,mylotarg,gemtuzumab ozogamicin,J9203,2022,3169326.36,3169326.36,271,117,observed
+B,591,Camptosar*,Irinotecan HCL*,camptosar,irinotecan hcl,J9206,2022,1632554.07,1632554.07,49107,7391,observed
+B,597,Zepzelca,Lurbinectedin,zepzelca,lurbinectedin,J9223,2022,91837313.21,91837313.21,6992,1885,observed
+B,599,Yervoy,Ipilimumab,yervoy,ipilimumab,J9228,2022,443655803,443655803,21205,7733,observed
+B,604,Arranon*,Nelarabine*,arranon,nelarabine,J9261,2022,403824.4,403824.4,47,12,observed
+B,605,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,J9263,2022,1355841.71,1355841.71,65920,12706,observed
+B,611,Keytruda,Pembrolizumab,keytruda,pembrolizumab,J9271,2022,4935971049,4935971049,407389,67022,observed
+B,612,Jemperli,Dostarlimab-Gxly,jemperli,dostarlimab gxly,J9272,2022,4502156.68,4502156.68,319,79,observed
+B,613,Tivdak,TIsotumab Vedotin-Tftv,tivdak,tisotumab vedotin tftv,J9273,2022,6726327.71,6726327.71,329,98,observed
+B,617,Columvi,Glofitamab-Gxbm,columvi,glofitamab gxbm,J9286,2022,,NA,NA,NA,missing_or_suppressed
+B,620,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,J9297,2022,,NA,NA,NA,missing_or_suppressed
+B,622,Opdivo,Nivolumab,opdivo,nivolumab,J9299,2022,1849938540,1849938540,181918,26957,observed
+B,624,Vectibix,Panitumumab,vectibix,panitumumab,J9303,2022,118238477.6,118238477.6,18220,2551,observed
+B,626,Alimta*,Pemetrexed Disodium*,alimta,pemetrexed disodium,J9305,2022,446004779.4,446004779.4,72075,16239,observed
+B,627,Perjeta,Pertuzumab,perjeta,pertuzumab,J9306,2022,317335124.4,317335124.4,49800,6919,observed
+B,628,Folotyn*,Pralatrexate*,folotyn,pralatrexate,J9307,2022,20225398.36,20225398.36,1336,131,observed
+B,630,Polivy,Polatuzumab Vedotin-Piiq,polivy,polatuzumab vedotin piiq,J9309,2022,66197898.55,66197898.55,3924,1223,observed
+B,635,Trodelvy,Sacituzumab Govitecan-Hziy,trodelvy,sacituzumab govitecan hziy,J9317,2022,156284894.7,156284894.7,17309,2120,observed
+B,636,Istodax*,Romidepsin*,istodax,romidepsin,J9319,2022,25612146.3,25612146.3,2841,317,observed
+B,637,Epkinly,Epcoritamab-Bysp,epkinly,epcoritamab bysp,J9321,2022,,NA,NA,NA,missing_or_suppressed
+B,639,Temodar (J9328),Temozolomide,temodar j9328,temozolomide,J9328,2022,467103.77,467103.77,157,12,observed
+B,646,Zynyz,Retifanlimab-Dlwr,zynyz,retifanlimab dlwr,J9345,2022,,NA,NA,NA,missing_or_suppressed
+B,648,Monjuvi,Tafasitamab-Cxix,monjuvi,tafasitamab cxix,J9349,2022,47897376.83,47897376.83,7017,699,observed
+B,649,Lunsumio,Mosunetuzumab-Axgb,lunsumio,mosunetuzumab axgb,J9350,2022,,NA,NA,NA,missing_or_suppressed
+B,657,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,J9358,2022,257875574.7,257875574.7,26664,4841,observed
+B,658,Zynlonta,Loncastuximab Tesirine-Lpyl,zynlonta,loncastuximab tesirine lpyl,J9359,2022,23389056.34,23389056.34,857,254,observed
+B,661,Tecvayli,Teclistamab-Cqyv,tecvayli,teclistamab cqyv,J9380,2022,,NA,NA,NA,missing_or_suppressed
+B,676,Yescarta,Axicabtagene Ciloleucel,yescarta,axicabtagene ciloleucel,Q2041,2022,13657223.74,13657223.74,34,34,observed
+B,677,Kymriah,Tisagenlecleucel,kymriah,tisagenlecleucel,Q2042,2022,7304258.92,7304258.92,17,17,observed
+B,679,Doxil*,Doxorubicin HCL Peg-Liposomal*,doxil,doxorubicin hcl peg liposomal,Q2050,2022,23161977.72,23161977.72,23191,6399,observed
+B,680,Breyanzi,LIsocabtagene Maraleucel,breyanzi,lisocabtagene maraleucel,Q2054,2022,12004321.02,12004321.02,28,28,observed
+B,63,Lemtrada,Alemtuzumab,lemtrada,alemtuzumab,J0202,2023,3660334.93,3660334.93,158,44,observed
+B,204,Elrexfio,Elranatamab-Bcmm,elrexfio,elranatamab bcmm,J1323,2023,,NA,NA,NA,missing_or_suppressed
+B,383,Talvey,Talquetamab-Tgvs,talvey,talquetamab tgvs,J3055,2023,,NA,NA,NA,missing_or_suppressed
+B,507,Everolimus*,Everolimus*,everolimus,everolimus,J7527,2023,16611864.07,16611864.07,21464,2455,observed
+B,525,Capecitabine*,Capecitabine*,capecitabine,capecitabine,J8522,2023,,NA,NA,NA,missing_or_suppressed
+B,532,Temodar (J8700)*,Temozolomide*,temodar j8700,temozolomide,J8700,2023,1592682.13,1592682.13,27054,5480,observed
+B,537,Tecentriq,Atezolizumab,tecentriq,atezolizumab,J9022,2023,755223832.3,755223832.3,74127,11799,observed
+B,538,Bavencio,Avelumab,bavencio,avelumab,J9023,2023,123396722.8,123396722.8,15959,1559,observed
+B,540,Clofarabine*,Clofarabine*,clofarabine,clofarabine,J9027,2023,119568.85,119568.85,74,14,observed
+B,543,Beleodaq,Belinostat,beleodaq,belinostat,J9032,2023,10513040.23,10513040.23,1056,60,observed
+B,546,Avastin,Bevacizumab,avastin,bevacizumab,J9035,2023,210023838,210023838,438704,122381,observed
+B,548,Blincyto,Blinatumomab,blincyto,blinatumomab,J9039,2023,73167103.26,73167103.26,3133,331,observed
+B,550,Bortezomib (J9041)*,Bortezomib*,bortezomib j9041,bortezomib,J9041,2023,38841665.98,38841665.98,202471,15707,observed
+B,551,Adcetris,Brentuximab Vedotin,adcetris,brentuximab vedotin,J9042,2023,193419172.7,193419172.7,7029,1533,observed
+B,554,Kyprolis,Carfilzomib,kyprolis,carfilzomib,J9047,2023,401138105.5,401138105.5,85196,6061,observed
+B,555,Bortezomib (J9049),Bortezomib,bortezomib j9049,bortezomib,J9049,2023,610638.79,610638.79,4321,539,observed
+B,557,Erbitux,Cetuximab,erbitux,cetuximab,J9055,2023,155924992.7,155924992.7,30776,3649,observed
+B,560,Rybrevant,Amivantamab-Vmjw,rybrevant,amivantamab vmjw,J9061,2023,23714518.41,23714518.41,2438,276,observed
+B,561,Elahere,Mirvetuximab Soravtansine-Gynx,elahere,mirvetuximab soravtansine gynx,J9063,2023,88328906.01,88328906.01,3811,972,observed
+B,567,Libtayo,Cemiplimab-Rwlc,libtayo,cemiplimab rwlc,J9119,2023,270188134.2,270188134.2,28378,4463,observed
+B,570,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,J9144,2023,2075948084,2075948084,228937,22480,observed
+B,571,Darzalex,Daratumumab,darzalex,daratumumab,J9145,2023,221722229.3,221722229.3,29150,3293,observed
+B,575,Docetaxel*,Docetaxel*,docetaxel,docetaxel,J9171,2023,2890440.58,2890440.58,40597,9426,observed
+B,576,Imfinzi,Durvalumab,imfinzi,durvalumab,J9173,2023,738581821.4,738581821.4,75204,13192,observed
+B,578,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,J9177,2023,311587695.9,311587695.9,26559,3261,observed
+B,582,Fludarabine Phosphate,Fludarabine Phosphate,fludarabine phosphate,fludarabine phosphate,J9185,2023,2189070.82,2189070.82,3840,1682,observed
+B,588,Mylotarg,Gemtuzumab Ozogamicin,mylotarg,gemtuzumab ozogamicin,J9203,2023,2267758.68,2267758.68,202,91,observed
+B,591,Camptosar*,Irinotecan HCL*,camptosar,irinotecan hcl,J9206,2023,1542096.55,1542096.55,47158,7056,observed
+B,597,Zepzelca,Lurbinectedin,zepzelca,lurbinectedin,J9223,2023,105340082.7,105340082.7,7494,1956,observed
+B,599,Yervoy,Ipilimumab,yervoy,ipilimumab,J9228,2023,459107359.9,459107359.9,22056,8052,observed
+B,604,Arranon*,Nelarabine*,arranon,nelarabine,J9261,2023,374025,374025,54,12,observed
+B,605,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,J9263,2023,1474308.82,1474308.82,64707,12326,observed
+B,611,Keytruda,Pembrolizumab,keytruda,pembrolizumab,J9271,2023,5433584763,5433584763,431397,71411,observed
+B,612,Jemperli,Dostarlimab-Gxly,jemperli,dostarlimab gxly,J9272,2023,35992091.19,35992091.19,2657,656,observed
+B,613,Tivdak,TIsotumab Vedotin-Tftv,tivdak,tisotumab vedotin tftv,J9273,2023,11221550.31,11221550.31,566,136,observed
+B,617,Columvi,Glofitamab-Gxbm,columvi,glofitamab gxbm,J9286,2023,,NA,NA,NA,missing_or_suppressed
+B,620,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,J9297,2023,81681.5,81681.5,290,112,observed
+B,622,Opdivo,Nivolumab,opdivo,nivolumab,J9299,2023,1910233910,1910233910,181559,27383,observed
+B,624,Vectibix,Panitumumab,vectibix,panitumumab,J9303,2023,132133361.5,132133361.5,18723,2604,observed
+B,626,Alimta*,Pemetrexed Disodium*,alimta,pemetrexed disodium,J9305,2023,80574518.51,80574518.51,62237,14547,observed
+B,627,Perjeta,Pertuzumab,perjeta,pertuzumab,J9306,2023,308718218.7,308718218.7,45188,6310,observed
+B,628,Folotyn*,Pralatrexate*,folotyn,pralatrexate,J9307,2023,23008390.69,23008390.69,1415,132,observed
+B,630,Polivy,Polatuzumab Vedotin-Piiq,polivy,polatuzumab vedotin piiq,J9309,2023,118943446.8,118943446.8,6736,2008,observed
+B,635,Trodelvy,Sacituzumab Govitecan-Hziy,trodelvy,sacituzumab govitecan hziy,J9317,2023,230777754.3,230777754.3,25132,3094,observed
+B,636,Istodax*,Romidepsin*,istodax,romidepsin,J9319,2023,27982715.84,27982715.84,3218,360,observed
+B,637,Epkinly,Epcoritamab-Bysp,epkinly,epcoritamab bysp,J9321,2023,,NA,NA,NA,missing_or_suppressed
+B,639,Temodar (J9328),Temozolomide,temodar j9328,temozolomide,J9328,2023,310591.85,310591.85,89,NA,observed
+B,646,Zynyz,Retifanlimab-Dlwr,zynyz,retifanlimab dlwr,J9345,2023,229465.36,229465.36,16,NA,observed
+B,648,Monjuvi,Tafasitamab-Cxix,monjuvi,tafasitamab cxix,J9349,2023,46746004.52,46746004.52,6728,632,observed
+B,649,Lunsumio,Mosunetuzumab-Axgb,lunsumio,mosunetuzumab axgb,J9350,2023,11542465.08,11542465.08,588,119,observed
+B,657,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,J9358,2023,464747798.6,464747798.6,47184,7105,observed
+B,658,Zynlonta,Loncastuximab Tesirine-Lpyl,zynlonta,loncastuximab tesirine lpyl,J9359,2023,29146424.17,29146424.17,1077,285,observed
+B,661,Tecvayli,Teclistamab-Cqyv,tecvayli,teclistamab cqyv,J9380,2023,88245815.4,88245815.4,8957,987,observed
+B,676,Yescarta,Axicabtagene Ciloleucel,yescarta,axicabtagene ciloleucel,Q2041,2023,17028954.92,17028954.92,66,39,observed
+B,677,Kymriah,Tisagenlecleucel,kymriah,tisagenlecleucel,Q2042,2023,8805085.3,8805085.3,19,19,observed
+B,679,Doxil*,Doxorubicin HCL Peg-Liposomal*,doxil,doxorubicin hcl peg liposomal,Q2050,2023,13283787.04,13283787.04,20553,5662,observed
+B,680,Breyanzi,LIsocabtagene Maraleucel,breyanzi,lisocabtagene maraleucel,Q2054,2023,29978087.48,29978087.48,92,65,observed
+B,63,Lemtrada,Alemtuzumab,lemtrada,alemtuzumab,J0202,2024,2693035.44,2693035.44,102,25,observed
+B,204,Elrexfio,Elranatamab-Bcmm,elrexfio,elranatamab bcmm,J1323,2024,33099870.14,33099870.14,2469,277,observed
+B,383,Talvey,Talquetamab-Tgvs,talvey,talquetamab tgvs,J3055,2024,72228765.09,72228765.09,4344,692,observed
+B,507,Everolimus*,Everolimus*,everolimus,everolimus,J7527,2024,12465847.79,12465847.79,21742,2475,observed
+B,525,Capecitabine*,Capecitabine*,capecitabine,capecitabine,J8522,2024,4627.39,4627.39,113,74,observed
+B,532,Temodar (J8700)*,Temozolomide*,temodar j8700,temozolomide,J8700,2024,1774809.47,1774809.47,25265,5248,observed
+B,537,Tecentriq,Atezolizumab,tecentriq,atezolizumab,J9022,2024,677665952,677665952,63083,10191,observed
+B,538,Bavencio,Avelumab,bavencio,avelumab,J9023,2024,97907149.73,97907149.73,12217,1062,observed
+B,540,Clofarabine*,Clofarabine*,clofarabine,clofarabine,J9027,2024,14560.62,14560.62,16,NA,observed
+B,543,Beleodaq,Belinostat,beleodaq,belinostat,J9032,2024,13460107.23,13460107.23,1352,74,observed
+B,546,Avastin,Bevacizumab,avastin,bevacizumab,J9035,2024,161538584.4,161538584.4,342609,98961,observed
+B,548,Blincyto,Blinatumomab,blincyto,blinatumomab,J9039,2024,86227272.78,86227272.78,3233,357,observed
+B,550,Bortezomib (J9041)*,Bortezomib*,bortezomib j9041,bortezomib,J9041,2024,13110747.67,13110747.67,192241,15004,observed
+B,551,Adcetris,Brentuximab Vedotin,adcetris,brentuximab vedotin,J9042,2024,186976535.4,186976535.4,6255,1363,observed
+B,554,Kyprolis,Carfilzomib,kyprolis,carfilzomib,J9047,2024,396705754.3,396705754.3,79659,5806,observed
+B,555,Bortezomib (J9049),Bortezomib,bortezomib j9049,bortezomib,J9049,2024,192196.63,192196.63,4085,456,observed
+B,557,Erbitux,Cetuximab,erbitux,cetuximab,J9055,2024,157636300.7,157636300.7,28555,3387,observed
+B,560,Rybrevant,Amivantamab-Vmjw,rybrevant,amivantamab vmjw,J9061,2024,70056728.4,70056728.4,6014,839,observed
+B,561,Elahere,Mirvetuximab Soravtansine-Gynx,elahere,mirvetuximab soravtansine gynx,J9063,2024,212956169.5,212956169.5,9214,1757,observed
+B,567,Libtayo,Cemiplimab-Rwlc,libtayo,cemiplimab rwlc,J9119,2024,348106558.5,348106558.5,35522,5482,observed
+B,570,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,darzalex faspro,daratumumab hyaluronidase fihj,J9144,2024,2530411475,2530411475,270709,26517,observed
+B,571,Darzalex,Daratumumab,darzalex,daratumumab,J9145,2024,149876829.3,149876829.3,19505,2246,observed
+B,575,Docetaxel*,Docetaxel*,docetaxel,docetaxel,J9171,2024,3356006.55,3356006.55,38540,9011,observed
+B,576,Imfinzi,Durvalumab,imfinzi,durvalumab,J9173,2024,843071958.2,843071958.2,79678,14791,observed
+B,578,Padcev,Enfortumab Vedotin-Ejfv,padcev,enfortumab vedotin ejfv,J9177,2024,641224461.7,641224461.7,50610,5839,observed
+B,582,Fludarabine Phosphate,Fludarabine Phosphate,fludarabine phosphate,fludarabine phosphate,J9185,2024,1417512.18,1417512.18,4518,2046,observed
+B,588,Mylotarg,Gemtuzumab Ozogamicin,mylotarg,gemtuzumab ozogamicin,J9203,2024,2436885.63,2436885.63,194,91,observed
+B,591,Camptosar*,Irinotecan HCL*,camptosar,irinotecan hcl,J9206,2024,1645198.53,1645198.53,46104,6928,observed
+B,597,Zepzelca,Lurbinectedin,zepzelca,lurbinectedin,J9223,2024,114942755.8,114942755.8,7712,1956,observed
+B,599,Yervoy,Ipilimumab,yervoy,ipilimumab,J9228,2024,508639689.9,508639689.9,23654,8483,observed
+B,604,Arranon*,Nelarabine*,arranon,nelarabine,J9261,2024,89434.99,89434.99,30,NA,observed
+B,605,Oxaliplatin,Oxaliplatin,oxaliplatin,oxaliplatin,J9263,2024,1436225.46,1436225.46,63511,12069,observed
+B,611,Keytruda,Pembrolizumab,keytruda,pembrolizumab,J9271,2024,5988521233,5988521233,455858,75361,observed
+B,612,Jemperli,Dostarlimab-Gxly,jemperli,dostarlimab gxly,J9272,2024,142196684.4,142196684.4,9109,1770,observed
+B,613,Tivdak,TIsotumab Vedotin-Tftv,tivdak,tisotumab vedotin tftv,J9273,2024,16220712.85,16220712.85,765,189,observed
+B,617,Columvi,Glofitamab-Gxbm,columvi,glofitamab gxbm,J9286,2024,41100316.28,41100316.28,1451,280,observed
+B,620,Pemetrexed Disodium,Pemetrexed Disodium,pemetrexed disodium,pemetrexed disodium,J9297,2024,56716.54,56716.54,574,206,observed
+B,622,Opdivo,Nivolumab,opdivo,nivolumab,J9299,2024,1933800338,1933800338,176422,26951,observed
+B,624,Vectibix,Panitumumab,vectibix,panitumumab,J9303,2024,136930118.6,136930118.6,18403,2636,observed
+B,626,Alimta*,Pemetrexed Disodium*,alimta,pemetrexed disodium,J9305,2024,23045559.47,23045559.47,57657,13143,observed
+B,627,Perjeta,Pertuzumab,perjeta,pertuzumab,J9306,2024,297110320,297110320,41163,5766,observed
+B,628,Folotyn*,Pralatrexate*,folotyn,pralatrexate,J9307,2024,21273529.66,21273529.66,1459,137,observed
+B,630,Polivy,Polatuzumab Vedotin-Piiq,polivy,polatuzumab vedotin piiq,J9309,2024,201503836.4,201503836.4,10844,3042,observed
+B,635,Trodelvy,Sacituzumab Govitecan-Hziy,trodelvy,sacituzumab govitecan hziy,J9317,2024,272318588.4,272318588.4,28257,3300,observed
+B,636,Istodax*,Romidepsin*,istodax,romidepsin,J9319,2024,25473022.62,25473022.62,3031,339,observed
+B,637,Epkinly,Epcoritamab-Bysp,epkinly,epcoritamab bysp,J9321,2024,53618013.78,53618013.78,3702,403,observed
+B,639,Temodar (J9328),Temozolomide,temodar j9328,temozolomide,J9328,2024,432699.18,432699.18,146,11,observed
+B,646,Zynyz,Retifanlimab-Dlwr,zynyz,retifanlimab dlwr,J9345,2024,1041751.13,1041751.13,75,24,observed
+B,648,Monjuvi,Tafasitamab-Cxix,monjuvi,tafasitamab cxix,J9349,2024,43139722.86,43139722.86,5980,545,observed
+B,649,Lunsumio,Mosunetuzumab-Axgb,lunsumio,mosunetuzumab axgb,J9350,2024,25569691.56,25569691.56,1350,210,observed
+B,657,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,enhertu,fam trastuzumab deruxtecn nxki,J9358,2024,581465185,581465185,56172,8410,observed
+B,658,Zynlonta,Loncastuximab Tesirine-Lpyl,zynlonta,loncastuximab tesirine lpyl,J9359,2024,27272264.9,27272264.9,976,243,observed
+B,661,Tecvayli,Teclistamab-Cqyv,tecvayli,teclistamab cqyv,J9380,2024,199895745.7,199895745.7,19555,1549,observed
+B,676,Yescarta,Axicabtagene Ciloleucel,yescarta,axicabtagene ciloleucel,Q2041,2024,16990614.64,16990614.64,55,37,observed
+B,677,Kymriah,Tisagenlecleucel,kymriah,tisagenlecleucel,Q2042,2024,10678318.77,10678318.77,21,21,observed
+B,679,Doxil*,Doxorubicin HCL Peg-Liposomal*,doxil,doxorubicin hcl peg liposomal,Q2050,2024,14543274.6,14543274.6,19892,5519,observed
+B,680,Breyanzi,LIsocabtagene Maraleucel,breyanzi,lisocabtagene maraleucel,Q2054,2024,66271183.18,66271183.18,200,135,observed

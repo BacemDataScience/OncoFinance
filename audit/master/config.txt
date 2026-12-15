@@ -1,0 +1,5 @@
+list(root = "D:/Papers/2027/OncoFinance_Q1/V5_validation", years = 2020:2024, 
+    cutoff = structure(20796, class = "Date"), refresh = FALSE, 
+    chembl = TRUE, part_b = TRUE, bootstrap_B = 500L, seed = 20261209L, 
+    min_events = 30L, manual_cms_d = "", manual_cms_b = "", cms_b_url = "", 
+    include_tiff = TRUE, review_signed = FALSE)

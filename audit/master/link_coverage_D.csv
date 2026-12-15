@@ -1,0 +1,130 @@
+product_id,fda_brand,ingredients,accepted_rows
+adcetris,Adcetris,brentuximab vedotin,1
+afinitor,Afinitor,everolimus,1
+alecensa,Alecensa,alectinib,1
+alimta,Alimta,pemetrexed disodium,1
+aliqopa,Aliqopa,copanlisib,0
+alunbrig,Alunbrig,brigatinib,1
+amtagvi,Amtagvi,lifileucel,0
+arimidex,Arimidex,anastrozole,1
+arranon,Arranon,nelarabine,0
+arzerra,Arzerra,ofatumumab,0
+augtyro,Augtyro,repotrectinib,1
+avastin,Avastin,bevacizumab,1
+balversa,Balversa,erdafitinib,1
+bavencio,Bavencio,avelumab,1
+beleodaq,Beleodaq,belinostat,0
+bexxar,Bexxar,tositumomab and iodine i 131 tositumomab,0
+bizengri,Bizengri,zenocutuzumab zbco,0
+blenrep,Blenrep,belantamab mafodotin blmf,0
+blincyto,Blincyto,blinatumomab,1
+bosulif,Bosulif,bosutinib,1
+braftovi,Braftovi,encorafenib,1
+breyanzi,Breyanzi,lisocabtagene maraleucel,0
+brukinsa,Brukinsa,zanubrutinib,1
+calquence,Calquence,acalabrutinib,2
+campath,Campath,alemtuzumab,0
+camptosar,Camptosar,irinotecan hcl trihydrote,0
+casodex,Casodex,bicalutamide,1
+celebrex,Celebrex,celecoxib,1
+clolar,Clolar,clofarabine,0
+columvi,Columvi,glofitamab gxbm,0
+copiktra,Copiktra,duvelisib,1
+danyelza,Danyelza,naxitamab gqgk,0
+darzalex,Darzalex,daratumumab,1
+darzalex faspro,Darzalex Faspro,daratumumab and hyaluronidase fihj,0
+depocyt,Depocyt,liposomal,0
+doxil,Doxil,doxorubicin hydrochloride,0
+elahere,Elahere,mirvetuximab soravtansine gynx,0
+eloxatin,Eloxatin,oxaliplatin,0
+elrexfio,Elrexfio,elranatamab bcmm,1
+enhertu,Enhertu,fam trastuzumab deruxtecan nxki,0
+epkinly,Epkinly,epcoritamab bysp,1
+erbitux,Erbitux,cetuximab,1
+exkivity,Exkivity,mobocertinib,1
+farydak,Farydak,panobinostat,0
+femara,Femara,letrozole,1
+folotyn,Folotyn,pralatrexate,0
+gavreto,Gavreto,pralsetinib,1
+gleevec,Gleevec,imatinib mesylate,1
+ibrance,Ibrance,palbociclib,1
+iclusig,Iclusig,ponatinib,1
+imbruvica,Imbruvica,ibrutinib,1
+imdelltra,Imdelltra,tarlatamab dlle,1
+imfinzi,Imfinzi,durvalumab,1
+iressa,Iressa,gefitinib,1
+istodax,Istodax,romidepsin,0
+jaypirca,Jaypirca,pirtobrutinib,1
+jayprica,Jayprica,pirtobrutinib,0
+jemperli,Jemperli,dostarlimab gxly,1
+keytruda,Keytruda,pembrolizumab,1
+krazati,Krazati,adagrasib,1
+kymriah,Kymriah,tisagenlecleucel,0
+kyprolis,Kyprolis,carfilzomib,1
+lartruvo,Lartruvo,olaratumab,0
+lenvima,Lenvima,lenvatinib,1
+libtayo,Libtayo,cemiplimab rwlc,1
+lorbrena,Lorbrena,lorlatinib,1
+lumakras,Lumakras,sotorasib,1
+lunsumio,Lunsumio,mosunetuzumab axgb,1
+lynparza,Lynparza,olaparib,1
+lytgobi,Lytgobi,futibatinib,1
+marqibo,Marqibo,vincristine sulfate liposomal,0
+mekinist,Mekinist,trametinib,1
+monjuvi,Monjuvi,tafasitamab cxix,1
+mylotarg,Mylotarg,gemtuzumab ozogamicin,0
+oforta,Oforta,fludarabine phosphate,0
+ojemda,Ojemda,tovorafenib,1
+ontak,Ontak,denileukin diftitox,0
+opdivo,Opdivo,nivolumab,1
+padcev,Padcev,enfortumab vedotin efjv;enfortumab vedotin ejfv,0
+pemazyre,Pemazyre,pemigatinib,1
+pepaxto,Pepaxto,melphalan flufenamide,0
+perjeta,Perjeta,pertuzumab,1
+polivy,Polivy,polatuzumab vedotin piiq,1
+pomalyst,Pomalyst,pomalidomide,1
+retevmo,Retevmo,selpercatinib,1
+rozlytrek,Rozlytrek,entrectinib,1
+rubraca,Rubraca,rucaparib,1
+rybrevant,Rybrevant,amivantamab vmjw,1
+scemblix,Scemblix,asciminib,1
+sprycel,Sprycel,dasatinib,1
+sutent,Sutent,sunitinib maleate,1
+synribo,Synribo,omacetaxine mepesuccinate,0
+tabrecta,Tabrecta,capmatinib,1
+tafinlar,Tafinlar,dabrafenib,1
+tagrisso,Tagrisso,osimertinib,1
+talvey,Talvey,talquetamab tgvs,1
+tasigna,Tasigna,nilotinib,1
+taxotere,Taxotere,docetaxel,0
+tazverik,Tazverik,tazemetostat,1
+tecartus,Tecartus,brexucabtagene autoleucel,0
+tecelra,Tecelra,afamitresgene autoleucel,0
+tecentriq,Tecentriq,atezolizumab,1
+tecvayli,Tecvayli,teclistamab cqyv,1
+temodar,Temodar,temozolomide,0
+tepmetko,Tepmetko,tepotinib,1
+thalomid,Thalomid,thalidomide,1
+tivdak,Tivdak,tisotumab vedotin tftv,1
+trodelvy,Trodelvy,sacituzumab govitecan hziy,1
+truseltiq,Truseltiq,infigratinib,0
+tukysa,Tukysa,tucatinib,1
+tykerb,Tykerb,lapatinib,1
+ukoniq,Ukoniq,umbralisib,0
+vectibix,Vectibix,panitumumab,1
+velcade,Velcade,bortezomib,1
+venclexta,Venclexta,venetoclax,1
+vijoice,Vijoice,alpelisib,1
+vitrakvi,Vitrakvi,larotrectinib,1
+xalkori,Xalkori,crizotinib,1
+xeloda,Xeloda,capecitabine,0
+xpovio,Xpovio,selinexor,1
+yervoy,Yervoy,ipilimumab,1
+yescarta,Yescarta,axicabtagene ciloleucel,0
+zepzelca,Zepzelca,lurbinectedin,1
+zevalin,Zevalin,ibritumomab tiuxetan,0
+ziihera,Ziihera,zanidatamab hrii,0
+zydelig,Zydelig,idelalisib,1
+zykadia,Zykadia,ceritinib,1
+zynlonta,Zynlonta,loncastuximab tesirine lpyl,1
+zynyz,Zynyz,retifanlimab dlwr,0
